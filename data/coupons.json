@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T12:11:36+08:00",
+ "updated_at": "2026-11-29T11:18:30+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -748,7 +748,7 @@
    "store": "apple",
    "type": "plan",
    "title": "Apple Trade In 換購方案",
-   "desc": "拿符合資格的舊裝置換購下一部 iPhone，即可享有折抵購機優惠。",
+   "desc": "持符合條件的舊裝置換購新 iPhone，可獲享消費折抵優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -756,9 +756,9 @@
    "code": "",
    "source": "https://www.apple.com/tw/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "iPhone"
+   "item": "舊換新折抵"
   },
   {
    "id": "7438d0b14b",
@@ -827,6 +827,29 @@
    ],
    "price": 229,
    "item": "漢堡與雙份雞肉點心套餐",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "57c35f0ebb",
+   "store": "bk",
+   "type": "sale",
+   "title": "漢堡王 感雞有你套餐優惠229元起",
+   "desc": "推出辣雞腿堡或皇家華堡感雞有你套餐，搭配雞薯條、6塊雞塊及飲料特價229元起。",
+   "start": null,
+   "end": "2026-11-29",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 229,
+   "item": "感雞有你套餐",
    "via": "食尚玩家"
   },
   {
@@ -950,6 +973,31 @@
    "via": "食尚玩家"
   },
   {
+   "id": "9457be0d86",
+   "store": "bk",
+   "type": "coupon",
+   "title": "漢堡王 年終優惠券點心買一送一",
+   "desc": "憑指定優惠券享雞塊薯條等點心買一送一，1+1自由配49元起及雙堡129元起。",
+   "start": null,
+   "end": "2027-01-01",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "snack",
+    "dinner",
+    "late"
+   ],
+   "price": 49,
+   "item": "指定點心或雙堡套餐",
+   "via": "食尚玩家"
+  },
+  {
    "id": "f9352ecf9c",
    "store": "cathay",
    "type": "cashback",
@@ -1023,11 +1071,62 @@
    "origin": "demo"
   },
   {
-   "id": "3244dfc236",
+   "id": "ac8bc7d897",
    "store": "claude",
    "type": "plan",
-   "title": "Claude 大學教育方案優惠",
-   "desc": "為大學學生與教職員提供折扣費率、專用 API 點數與教育功能。",
+   "title": "Claude Team 方案年訂閱優惠",
+   "desc": "Team 方案選擇按年計費，標準席位每人每月優惠價為 20 美元。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Team 方案年繳"
+  },
+  {
+   "id": "61ab3369a9",
+   "store": "claude",
+   "type": "plan",
+   "title": "Claude Pro 年訂閱折扣",
+   "desc": "訂閱 Pro 方案選擇年繳享每月 17 美元優惠，按年一次付清 200 美元。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Claude Pro 年繳"
+  },
+  {
+   "id": "22635f0e4e",
+   "store": "claude",
+   "type": "sale",
+   "title": "Batch 批次處理 5 折優惠",
+   "desc": "使用 Batch 處理異步任務，模型 Token 費用可享 50% 折扣。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Batch 批次處理"
+  },
+  {
+   "id": "53980f33d9",
+   "store": "claude",
+   "type": "plan",
+   "title": "Claude 大學教育方案折扣",
+   "desc": "提供大學師生全校性折扣方案，包含教學研究專屬 API 點數與功能。",
    "start": null,
    "end": null,
    "aud": [
@@ -1037,67 +1136,16 @@
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "教育方案存取權"
-  },
-  {
-   "id": "c2e2d23193",
-   "store": "claude",
-   "type": "plan",
-   "title": "Claude Pro 方案年訂閱優惠",
-   "desc": "選用年繳訂閱每月只需 17 美元（一次付清 200 美元），比月繳享折扣。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "Pro 方案年訂閱"
-  },
-  {
-   "id": "ac8bc7d897",
-   "store": "claude",
-   "type": "plan",
-   "title": "Claude Team 方案年訂閱優惠",
-   "desc": "團隊方案若採用年繳訂閱，每個席位每月僅需 20 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "Team 方案年訂閱"
-  },
-  {
-   "id": "8ce5f211b9",
-   "store": "claude",
-   "type": "sale",
-   "title": "API 批次處理 5 折優惠",
-   "desc": "使用 Batch processing 處理非同步任務，可享 50% 的費用折扣。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "API 批次處理"
+   "item": "教育版方案"
   },
   {
    "id": "6705a03167",
    "store": "cosmed",
    "type": "event",
    "title": "LINE好友萌趣扭蛋機抽獎",
-   "desc": "活動期間加入康是美LINE官方帳號，即可參加萌趣扭蛋機抽獎活動。",
+   "desc": "活動期間內透過LINE好友參加萌趣扭蛋機抽獎活動。",
    "start": "2026-11-26",
    "end": "2026-11-29",
    "aud": [],
@@ -1107,15 +1155,15 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "ef9ae0743a",
+   "id": "6d499e94f7",
    "store": "cosmed",
    "type": "sale",
-   "title": "實體門市限定全店不限金額88折",
-   "desc": "活動當天於實體門市消費，享全店不限金額整單88折優惠。",
+   "title": "全店不限金額88折",
+   "desc": "實體門市限定，11/29當天消費不限金額即可享88折優惠。",
    "start": "2026-11-29",
    "end": "2026-11-29",
    "aud": [],
@@ -1125,15 +1173,15 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "04a880f19c",
+   "id": "f4d3218b0b",
    "store": "cosmed",
    "type": "cashback",
-   "title": "金卡會員實體門市享點數30倍",
-   "desc": "金卡會員於活動期間至實體門市消費，享OPENPOINT點數30倍回饋。",
+   "title": "金卡消費享點數30倍送",
+   "desc": "金卡會員於實體門市消費，享OPENPOINT點數30倍回饋。",
    "start": "2026-11-26",
    "end": "2026-11-29",
    "aud": [],
@@ -1144,15 +1192,15 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "73e669a14b",
+   "id": "cb4eeb7d2e",
    "store": "cosmed",
    "type": "sale",
-   "title": "LINE好友專屬優惠活動",
-   "desc": "活動期間康是美LINE好友享有專屬限定商品或折價優惠。",
+   "title": "LINE好友專屬優惠",
+   "desc": "加入LINE好友可領取或享有專屬優惠。",
    "start": "2026-11-20",
    "end": "2026-12-24",
    "aud": [],
@@ -1162,15 +1210,15 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "485cbb2d43",
+   "id": "106116d62f",
    "store": "cosmed",
    "type": "sale",
-   "title": "會員OPENPOINT點數加價購",
-   "desc": "活動期間會員可使用OPENPOINT點數享優惠價加購指定商品。",
+   "title": "OPENPOINT點數加購活動",
+   "desc": "活動期間可用OPENPOINT點數進行指定商品加購。",
    "start": "2026-11-20",
    "end": "2026-12-24",
    "aud": [],
@@ -1180,15 +1228,15 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "938c534638",
+   "id": "5206ad4c4f",
    "store": "cosmed",
    "type": "coupon",
-   "title": "LINE好友綁定會員贈50元",
-   "desc": "LINE官方帳號好友完成康是美會員綁定，即可獲贈50元抵用金。",
+   "title": "LINE好友綁定會員送$50",
+   "desc": "完成LINE好友與會員帳號綁定即贈送50元優惠。",
    "start": "2026-11-20",
    "end": "2026-12-24",
    "aud": [],
@@ -1199,15 +1247,15 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "14358c9cff",
+   "id": "c371e24d9d",
    "store": "cosmed",
    "type": "sale",
-   "title": "實體門市金卡會員專屬優惠",
-   "desc": "金卡會員於實體門市消費，可享指定商品專屬限定特惠。",
+   "title": "金卡專屬優惠",
+   "desc": "金卡會員於實體門市消費享有專屬優惠。",
    "start": "2026-11-20",
    "end": "2026-12-24",
    "aud": [],
@@ -1218,7 +1266,7 @@
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
@@ -1226,48 +1274,48 @@
    "store": "cosmed",
    "type": "event",
    "title": "刷星展信用卡滿額送衛生紙",
-   "desc": "門市刷星展信用卡單筆消費滿1588元，送唯潔雅抽取式衛生紙100抽6包。",
+   "desc": "門市刷星展信用卡單筆滿1588元送唯潔雅抽取式衛生紙100抽6包。",
    "start": "2026-10-01",
    "end": "2026-12-31",
    "aud": [],
    "cond": [
-    "pay",
-    "store"
+    "store",
+    "pay"
    ],
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "抽取式衛生紙6包"
+   "item": "衛生紙6包"
   },
   {
    "id": "3fa9853d22",
    "store": "cosmed",
    "type": "sale",
    "title": "台北市敬老愛心悠遊卡滿千折百",
-   "desc": "於指定門市持台北市敬老卡或愛心悠遊卡結帳，單筆滿1000元現折100元。",
-   "start": "2026-09-01",
+   "desc": "限定門市持台北市敬老或愛心悠遊卡付款，單筆滿1000元現折100元。",
+   "start": null,
    "end": null,
    "aud": [
     "senior"
    ],
    "cond": [
-    "pay",
-    "store"
+    "store",
+    "pay"
    ],
    "code": "",
    "source": "https://www.cosmed.com.tw/news.aspx",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
    "id": "75185698ea",
    "store": "elife",
    "type": "plan",
-   "title": "購買空調享8年免費延長保固",
-   "desc": "至全國電子購買指定空調產品，即可獲得8年免費延長保固服務。",
+   "title": "購買空調享 8 年免費延長保固",
+   "desc": "於全國電子購買指定空調商品可享 8 年免費延長保固服務。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1275,16 +1323,16 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "空調8年延長保固"
+   "item": "空調延長保固"
   },
   {
    "id": "5c0ca24f10",
    "store": "elife",
    "type": "plan",
-   "title": "購買冰箱享5年免費延長保固",
-   "desc": "至全國電子購買指定冰箱產品，即可獲得5年免費延長保固服務。",
+   "title": "購買冰箱享 5 年免費延長保固",
+   "desc": "於全國電子購買指定冰箱家電即享 5 年免費延長保固。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1292,16 +1340,16 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "冰箱5年延長保固"
+   "item": "冰箱延長保固"
   },
   {
    "id": "5598847735",
    "store": "elife",
    "type": "plan",
-   "title": "購買洗衣機享5年免費延長保固",
-   "desc": "至全國電子購買指定洗衣機產品，即可獲得5年免費延長保固服務。",
+   "title": "購買洗衣機享 5 年免費延長保固",
+   "desc": "於全國電子購買指定洗衣機家電即享 5 年免費延長保固。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1309,16 +1357,16 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "洗衣機5年延長保固"
+   "item": "洗衣機延長保固"
   },
   {
-   "id": "63cf2bc524",
+   "id": "9406f94dc9",
    "store": "elife",
    "type": "sale",
-   "title": "全國空調室內外機清洗特惠",
-   "desc": "預約冷氣空調室內機與室外機清洗保養服務，享優惠價2399元。",
+   "title": "全國空調清洗服務特惠",
+   "desc": "包含室內機與室外機專業清洗服務，特價 2399 元。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1326,10 +1374,28 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "price": 2399,
    "item": "空調清洗服務"
+  },
+  {
+   "id": "ce38bdd478",
+   "store": "elife",
+   "type": "sale",
+   "title": "石頭 F25 Ultra 洗地機特價",
+   "desc": "石頭 F25 Ultra Steam Gen2 洗地機限時降價至 17111 元。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.elifemall.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "price": 17111,
+   "item": "石頭洗地機"
   },
   {
    "id": "0fb0ec067b",
@@ -1421,6 +1487,32 @@
     "drink"
    ],
    "item": "指定零食泡麵冰品",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "5b38bebae8",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家便利商店 指定咖啡茶飲第2杯10元",
+   "desc": "特濃美式2杯65元、特濃拿鐵、厚奶拿鐵與柳丁橙柚綠2杯75元，同品項第2杯10元。",
+   "start": "2026-11-27",
+   "end": "2026-12-01",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "snack",
+    "drink"
+   ],
+   "price": 65,
+   "item": "指定咖啡或茶飲2杯",
    "via": "食尚玩家"
   },
   {
@@ -1541,7 +1633,7 @@
    "store": "github",
    "type": "plan",
    "title": "GitHub Pro 學生免費方案",
-   "desc": "學生身分驗證期間，可免費享有 GitHub Pro 專業版功能。",
+   "desc": "在學期間可免費享用 GitHub Pro 方案與進階開發工具。",
    "start": null,
    "end": null,
    "aud": [
@@ -1551,69 +1643,37 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "GitHub Pro"
   },
   {
-   "id": "079777b817",
-   "store": "github",
-   "type": "plan",
-   "title": "GitHub Copilot 學生免費版",
-   "desc": "通過學生驗證即可免費使用 Copilot 程式碼自動補全功能。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "10c71a0dc0",
-   "store": "github",
-   "type": "trial",
-   "title": "Azure 學生雲端服務與額度",
-   "desc": "18歲以上學生免信用卡可享免費雲端服務與100美元額度。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "64d3563ad7",
+   "id": "1f47748e9d",
    "store": "github",
    "type": "sale",
-   "title": "Namecheap 免費網域首年",
-   "desc": "學生可免費註冊首年 .me 網域以及一年 SSL 安全憑證。",
+   "title": "Name.com 免費網域名稱註冊",
+   "desc": "學生可免費註冊指定網域名稱，包含 .live、.app 等副檔名。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "免費網域名稱"
   },
   {
-   "id": "a7e499d1be",
+   "id": "ef415c581a",
    "store": "github",
-   "type": "trial",
-   "title": "1Password 密碼管理 2 年免費",
-   "desc": "學生可免費使用 1Password 密碼管理器 2 年，含開發工具。",
+   "type": "sale",
+   "title": "Namecheap .me 網域與 SSL 免費",
+   "desc": "提供 .me 網域名稱與 SSL 憑證首年免費使用。",
    "start": null,
    "end": null,
    "aud": [
@@ -1623,15 +1683,16 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": ".me網域與SSL憑證"
   },
   {
-   "id": "bfe3c3f463",
+   "id": "b89d2e3ecf",
    "store": "github",
-   "type": "trial",
-   "title": "DataCamp 3個月免費學習",
-   "desc": "綁定 GitHub 學生帳號即可免費體驗 3 個月 DataCamp 課程。",
+   "type": "sale",
+   "title": "Microsoft Azure 學生雲端優惠",
+   "desc": "18 歲以上學生可享 25 種以上免費雲端服務與 100 美元額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -1641,15 +1702,35 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Azure雲端服務與信用額"
   },
   {
-   "id": "501baf8845",
+   "id": "6ce125ba2a",
+   "store": "github",
+   "type": "sale",
+   "title": ".TECH 網域首年免費",
+   "desc": "學生可免費註冊 1 個標準 .TECH 網域名稱使用 1 年。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": ".TECH網域"
+  },
+  {
+   "id": "5738dd87b2",
    "store": "github",
    "type": "plan",
-   "title": "JetBrains 開發工具學生免費",
-   "desc": "提供學生免費訂閱 JetBrains 專業開發工具，可每年續期。",
+   "title": "Microsoft 365 學生優惠方案",
+   "desc": "提供整合 AI 功能的生產力軟體、1TB 雲端儲存與安全性防護。",
    "start": null,
    "end": null,
    "aud": [
@@ -1659,15 +1740,16 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Microsoft 365"
   },
   {
-   "id": "67d765028e",
+   "id": "ee46121ab8",
    "store": "github",
    "type": "plan",
-   "title": "Notion 教育方案與 AI 額度",
-   "desc": "免費使用 Notion 教育版 Plus 功能並包含額外 AI 回覆。",
+   "title": "Notion 教育方案免費升級",
+   "desc": "免費存取 Notion Education 方案，含 Plus 功能與 AI 回覆。",
    "start": null,
    "end": null,
    "aud": [
@@ -1677,15 +1759,303 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Notion教育方案"
   },
   {
-   "id": "de171241d0",
+   "id": "a73dc7479b",
+   "store": "github",
+   "type": "plan",
+   "title": "GitHub Copilot 學生免費",
+   "desc": "經驗證學生可免費使用 AI 輔助寫程式工具與 AI 額度。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "GitHub Copilot"
+  },
+  {
+   "id": "f3f33763a5",
+   "store": "github",
+   "type": "cashback",
+   "title": "Heroku 每月雲端點數贈送",
+   "desc": "學生可獲得連續 24 個月、每月 13 美元的平台抵用金。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Heroku點數"
+  },
+  {
+   "id": "1005439bfc",
+   "store": "github",
+   "type": "trial",
+   "title": "DataCamp 3 個月免費體驗",
+   "desc": "用 GitHub 學生帳號註冊 DataCamp，享 3 個月免費學習權限。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "DataCamp 3個月權限"
+  },
+  {
+   "id": "5befeb611a",
+   "store": "github",
+   "type": "plan",
+   "title": "JetBrains 免費學生訂閱",
+   "desc": "學生可免費訂閱 IntelliJ IDEA 等全套專業開發工具。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "JetBrains專業工具"
+  },
+  {
+   "id": "8838623533",
+   "store": "github",
+   "type": "trial",
+   "title": "Boot.dev 3 個月免費學習",
+   "desc": "獲取 3 個月免費互動會員，學習 Python 與後端開發。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Boot.dev 3個月權限"
+  },
+  {
+   "id": "9ada4c81bb",
+   "store": "github",
+   "type": "trial",
+   "title": "1Password 密碼管理免費 2 年",
+   "desc": "免費提供學生 2 年 1Password 密碼管理工具及開發者工具。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "1Password 2年服務"
+  },
+  {
+   "id": "2dd0389911",
+   "store": "github",
+   "type": "plan",
+   "title": "Termius Pro 與 Team 免費",
+   "desc": "在學期間免費使用 Termius Pro 及 Team 全部進階 SSH 功能。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Termius Pro權限"
+  },
+  {
+   "id": "d606bacfae",
+   "store": "github",
+   "type": "plan",
+   "title": "Testmail Essential 免費方案",
+   "desc": "學生身份期間可免費使用 Essential 方案進行自動化郵件測試。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Testmail Essential"
+  },
+  {
+   "id": "9858e9f0ee",
+   "store": "github",
+   "type": "plan",
+   "title": "Azure 青少年學生免費方案",
+   "desc": "13 至 17 歲學生可免費存取 App Services 與 Functions 等雲端服務。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Azure雲端服務"
+  },
+  {
+   "id": "2fa3a9a93a",
+   "store": "github",
+   "type": "sale",
+   "title": "MongoDB Atlas 點數與認證",
+   "desc": "贈送 50 美元 Atlas 點數與價值 150 美元的免費認證資格。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "MongoDB點數與認證"
+  },
+  {
+   "id": "9fbdfc35ed",
+   "store": "github",
+   "type": "trial",
+   "title": "Datadog Pro 帳號免費 2 年",
+   "desc": "學生可免費獲取 Datadog Pro 帳號 2 年，含 10 台伺服器監控。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Datadog Pro 2年"
+  },
+  {
+   "id": "0665e96394",
+   "store": "github",
+   "type": "sale",
+   "title": "Educative 6 個月免費與 7 折優惠",
+   "desc": "享 6 個月免費線上課程學習，付費訂閱方案額外再折 30%。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Educative課程與折扣"
+  },
+  {
+   "id": "b42f2c99a7",
+   "store": "github",
+   "type": "trial",
+   "title": "Codedex Club 1 個月免費會員",
+   "desc": "經驗證學生可獲得 1 個月 Codedex Club 高階會員資格。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Codedex Club 1個月"
+  },
+  {
+   "id": "079e606c88",
+   "store": "github",
+   "type": "plan",
+   "title": "Camber 學生免費方案",
+   "desc": "在學期間免費使用，每月含 40 計算小時與 50GB 儲存空間。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Camber學生方案"
+  },
+  {
+   "id": "4f49568138",
+   "store": "github",
+   "type": "plan",
+   "title": "Clerk Pro 學生免費方案",
+   "desc": "在學期間免費存取 Pro 方案，快速建立使用者驗證與訂閱系統。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "Clerk Pro方案"
+  },
+  {
+   "id": "360476bcdd",
    "store": "irent",
    "type": "coupon",
-   "title": "限時返鄉優惠 輸入「開車返鄉趣」領汽車折抵券",
-   "desc": "於 iRent App 輸入優惠碼即可獲得汽車 60 分鐘與 120 分鐘折抵券各 1 張。",
+   "title": "開車返鄉趣折抵券",
+   "desc": "輸入兌換碼可獲得汽車60分鐘及120分鐘折抵券各1張",
    "start": "2026-11-27",
    "end": "2026-11-29",
    "aud": [],
@@ -1696,15 +2066,15 @@
    "code": "開車返鄉趣",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "458162158a",
+   "id": "ef96676731",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent Pass 會員獨享 輸入「訂十一月」領折抵券",
-   "desc": "訂閱 Pass 會員於 App 輸入優惠碼，即可獲得汽車 60 分鐘及 120 分鐘折抵券各 2 張。",
+   "title": "iRent Pass會員專屬折抵券",
+   "desc": "訂閱會員輸入兌換碼可獲得汽車60分鐘與120分鐘折抵券各2張",
    "start": "2026-11-01",
    "end": "2026-11-30",
    "aud": [],
@@ -1716,15 +2086,15 @@
    "code": "訂十一月",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "cabd03c0cc",
+   "id": "6e0c537001",
    "store": "irent",
    "type": "coupon",
-   "title": "全新改版限定 輸入「全新改版」領 14 張折抵券",
-   "desc": "於 iRent App 輸入兌換碼可領取汽車 30、60、90、120 分鐘等折抵券共 14 張。",
+   "title": "全新改版汽車折抵券",
+   "desc": "輸入兌換碼可獲得多張不同時數的汽車折抵券",
    "start": "2026-11-03",
    "end": "2026-12-31",
    "aud": [],
@@ -1735,15 +2105,15 @@
    "code": "全新改版",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "71842786a4",
+   "id": "d1aa97313f",
    "store": "irent",
    "type": "coupon",
-   "title": "新會員限定 輸入「共享初體驗」領汽車折抵券",
-   "desc": "首次加入會員於 App 輸入兌換碼，可領取汽車 30 分鐘及 60 分鐘折抵券各 1 張。",
+   "title": "新會員限定折抵券",
+   "desc": "新會員輸入兌換碼可獲得汽車30分鐘與60分鐘折抵券各1張",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -1756,18 +2126,20 @@
    "code": "共享初體驗",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "3dc4a7e42f",
+   "id": "ac7903898c",
    "store": "irent",
    "type": "coupon",
-   "title": "當月壽星專屬 輸入「生日快樂」領汽車折抵券",
-   "desc": "當月壽星會員於 App 輸入兌換碼，可享汽車 30 分鐘與 60 分鐘折抵券各 1 張。",
+   "title": "當月壽星專屬折抵券",
+   "desc": "當月壽星會員輸入兌換碼可獲得汽車30分鐘與60分鐘折抵券各1張",
    "start": null,
    "end": null,
-   "aud": [],
+   "aud": [
+    "senior"
+   ],
    "cond": [
     "member",
     "app"
@@ -1775,7 +2147,7 @@
    "code": "生日快樂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
@@ -2008,19 +2380,21 @@
    "store": "kkbox",
    "type": "plan",
    "title": "KKBOX 青年學生優惠方案",
-   "desc": "25歲以下高中職與大專院校學生經上傳學生證或教育雲信箱驗證後，即可享有學生專屬方案優惠。",
+   "desc": "提供高中職及大專院校25歲以下學生專屬訂閱優惠，需通過學生身分驗證。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://help.kkbox.com/tw/zh-tw/billing/pay-types/1847?p=kkbox",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "KKBOX 青年學生方案"
+   "item": "音樂串流服務"
   },
   {
    "id": "5324d857a9",
@@ -2332,6 +2706,32 @@
    "item": "芭樂青梅綠"
   },
   {
+   "id": "4a51fdea34",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP 金選美式買一送一與套餐贈品",
+   "desc": "憑App優惠券享金選美式買一送一，買超值全餐送小薯、買早餐套餐送薯餅。",
+   "start": "2026-11-25",
+   "end": "2026-11-29",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "dinner"
+   ],
+   "item": "美式咖啡或薯條薯餅",
+   "via": "食尚玩家"
+  },
+  {
    "id": "ada999fcb9",
    "store": "mos",
    "type": "sale",
@@ -2379,11 +2779,11 @@
    "via": "食尚玩家"
   },
   {
-   "id": "477a4bf99d",
+   "id": "9e8435474f",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 免費試用一個月",
-   "desc": "訂閱 Microsoft 365 個人版、家用版或進階版可享 1 個月免費試用體驗。",
+   "title": "Microsoft 365 免費試用 1 個月",
+   "desc": "個人版、家用版與進階版方案皆提供首月免費試用，享受完整生產力軟體與 AI 功能。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2391,16 +2791,16 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "Microsoft 365 試用"
+   "item": "M365 1個月試用"
   },
   {
-   "id": "78da810944",
+   "id": "53c45d4207",
    "store": "ms365",
-   "type": "plan",
-   "title": "大專院校學生 Microsoft 365 優惠",
-   "desc": "專為大專院校學生設計的優惠方案，提供發揮最佳表現的必備工具。",
+   "type": "sale",
+   "title": "大專院校學生 Microsoft 365 專屬優惠",
+   "desc": "針對大專院校學生提供 Microsoft 365 專屬折扣價格與軟體工具。",
    "start": null,
    "end": null,
    "aud": [
@@ -2410,9 +2810,9 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "Microsoft 365 學生方案"
+   "item": "Microsoft 365"
   },
   {
    "id": "ba83882f5f",
@@ -2436,7 +2836,7 @@
    "store": "netflix",
    "type": "plan",
    "title": "Netflix 基本方案",
-   "desc": "每月 290 元，可於 1 部支援裝置上以 720p 高畫質觀賞與下載影片。",
+   "desc": "每月 290 元，提供 720p 高畫質串流，可同時在 1 部支援裝置上觀看與下載節目。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2444,17 +2844,17 @@
    "code": "",
    "source": "https://help.netflix.com/zh-tw/node/24926/tw",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "price": 290,
-   "item": "基本方案月費"
+   "item": "Netflix 基本方案"
   },
   {
    "id": "df0fc80d5e",
    "store": "netflix",
    "type": "plan",
    "title": "Netflix 標準方案",
-   "desc": "每月 380 元，提供 1080p 全高畫質與 2 部裝置同時觀賞，可另加購 1 位額外成員。",
+   "desc": "每月 380 元，享 1080p 全高畫質，可同時在 2 部裝置觀看，並可額外新增 1 位非同住成員。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2462,17 +2862,17 @@
    "code": "",
    "source": "https://help.netflix.com/zh-tw/node/24926/tw",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "price": 380,
-   "item": "標準方案月費"
+   "item": "Netflix 標準方案"
   },
   {
    "id": "55b2ae6200",
    "store": "netflix",
    "type": "plan",
    "title": "Netflix 高級方案",
-   "desc": "每月 460 元，提供 4K+HDR 畫質與 4 部裝置同時觀賞，可另加購最多 2 位額外成員。",
+   "desc": "每月 460 元，支援 4K+HDR 超高畫質與沉浸式音效，可同時在 4 部裝置觀看的最高規方案。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2480,10 +2880,10 @@
    "code": "",
    "source": "https://help.netflix.com/zh-tw/node/24926/tw",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "price": 460,
-   "item": "高級方案月費"
+   "item": "Netflix 高級方案"
   },
   {
    "id": "d5585a91aa",
@@ -2520,62 +2920,68 @@
    "origin": "demo"
   },
   {
-   "id": "69984ceafa",
-   "store": "notion",
-   "type": "plan",
-   "title": "Notion 個人學生與教師免費教育方案",
-   "desc": "認可學校之學生與教師使用教育機構 Email，即可免費升級至個人教育方案，享 10GB 儲存空間與 30 天編輯紀錄。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.notion.com/en-us/help/notion-for-education",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "教育方案"
-  },
-  {
    "id": "a5d9478959",
    "store": "notion",
    "type": "plan",
    "title": "Notion 學生社團免費教育方案",
-   "desc": "經認可大專院校之學生社團提出申請並審核通過後，可免費升級至多人教育方案，方便團體成員共同協作。",
+   "desc": "經審核通過的大專院校學生組織可申請免費教育版方案，供團隊多名成員共同協作。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "學生社團教育方案"
+   "item": "社團教育版方案"
   },
   {
-   "id": "ce3e72306b",
+   "id": "b60f833613",
    "store": "notion",
    "type": "plan",
-   "title": "新創團隊免費體驗 Notion 方案",
-   "desc": "符合條件的新創公司且為 Notion 新用戶，可申請免費使用 1 至 6 個月 Business 方案並含每月 AI 點數。",
+   "title": "Notion 學生與教師免費教育方案",
+   "desc": "大專院校學生與教職員使用學校信箱驗證，可免費升級個人工作區至教育版方案。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.notion.com/en-us/help/notion-for-education",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "個人教育版方案"
+  },
+  {
+   "id": "44815098f1",
+   "store": "notion",
+   "type": "plan",
+   "title": "Notion 新創企業免費商業版方案",
+   "desc": "符合條件的新創團隊且為 Notion 新用戶，可申請 1 至 6 個月免費商業版方案及 AI 額度。",
    "start": null,
    "end": null,
    "aud": [
     "startup",
     "newbie"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "Business 方案"
+   "item": "商業版1至6個月"
   },
   {
    "id": "bd4aa5329c",
@@ -2644,6 +3050,29 @@
    ],
    "price": 198,
    "item": "３個６吋鬆厚比薩",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "6c9f6f24ac",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "必勝客 3個6吋個人比薩特價198元",
+   "desc": "限時優惠活動，購買3個6吋個人比薩只要198元。",
+   "start": null,
+   "end": "2026-12-03",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 198,
+   "item": "3個6吋個人比薩",
    "via": "食尚玩家"
   },
   {
@@ -3938,7 +4367,7 @@
    "store": "showba",
    "type": "event",
    "title": "滿額贈2027年桌日曆",
-   "desc": "消費滿500元送桌曆或週曆，滿1500元可選贈月曆或日曆。",
+   "desc": "單筆消費滿500元或1500元，即可免費兌換指定款式桌曆或日曆。",
    "start": "2026-11-05",
    "end": null,
    "aud": [],
@@ -3946,16 +4375,16 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "2027桌日曆"
+   "item": "桌日曆"
   },
   {
-   "id": "aaf23f0871",
+   "id": "a76fe3f997",
    "store": "showba",
    "type": "sale",
-   "title": "精選收納用品7折起",
-   "desc": "換季精選24款收納用品，享最低7折起特惠。",
+   "title": "收納神器限時折扣",
+   "desc": "精選24款收納用品享特價優惠，最低可享7折。",
    "start": "2026-10-08",
    "end": null,
    "aud": [],
@@ -3963,16 +4392,16 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "item": "收納用品"
   },
   {
-   "id": "7f8fe470a6",
+   "id": "1d5c066847",
    "store": "showba",
    "type": "cashback",
-   "title": "凱基信用卡消費最高享20%回饋",
-   "desc": "速還金開額刷卡最高回饋20%，魔BUY卡綁行動支付最高4%。",
+   "title": "刷凱基信用卡享回饋",
+   "desc": "刷凱基卡最高享20%回饋；使用魔BUY卡綁定行動支付最高4%回饋。",
    "start": "2026-09-14",
    "end": null,
    "aud": [],
@@ -3982,15 +4411,15 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "8e0cef5182",
+   "id": "5977f54e88",
    "store": "showba",
    "type": "event",
-   "title": "消費滿額贈小北超好袋",
-   "desc": "活動期間消費滿額即贈送限量小北超好袋。",
+   "title": "滿額贈小北超好袋",
+   "desc": "消費滿額即贈限量小北超好袋，數量有限送完為止。",
    "start": "2026-09-11",
    "end": null,
    "aud": [],
@@ -3998,36 +4427,34 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "item": "小北超好袋"
   },
   {
-   "id": "5d959b172d",
+   "id": "4771d2db48",
    "store": "showba",
    "type": "sale",
-   "title": "門市影印列印特價半價起",
-   "desc": "黑白影印每頁特價1元，彩色影印每頁特價5元。",
+   "title": "門市影印半價優惠",
+   "desc": "黑白影印特價每頁1元，彩色影印特價每頁5元。",
    "start": "2026-09-08",
    "end": null,
    "aud": [],
-   "cond": [
-    "store"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "price": 1,
-   "item": "黑白影印"
+   "item": "黑白與彩色影印"
   },
   {
    "id": "b1ff5618c0",
    "store": "simplemart",
    "type": "event",
    "title": "美廉社集點換購活動",
-   "desc": "至美廉社消費累積點數即可加價換購指定好禮。",
+   "desc": "至美廉社消費參與集點，即可以優惠條件換購指定商品。",
    "start": null,
    "end": null,
    "aud": [],
@@ -4035,32 +4462,15 @@
    "code": "",
    "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
    "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
-  },
-  {
-   "id": "52e4ee223d",
-   "store": "simplemart",
-   "type": "event",
-   "title": "美廉社x康健抽100元購物金",
-   "desc": "參加美廉社與康健合作活動有機會抽中100元購物金。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
-   "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
-   "origin": "auto",
-   "item": "100元購物金"
   },
   {
    "id": "241195d66e",
    "store": "simplemart",
    "type": "coupon",
    "title": "冷凍火鍋滿額送折價券",
-   "desc": "購買指定冷凍火鍋商品達滿額條件即可獲得折價券。",
+   "desc": "購買指定冷凍火鍋系列商品達滿額門檻即贈送折價券。",
    "start": null,
    "end": null,
    "aud": [],
@@ -4068,20 +4478,54 @@
    "code": "",
    "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
    "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
-    "dinner"
+    "dinner",
+    "late"
    ],
    "item": "冷凍火鍋"
   },
   {
-   "id": "2d9ed628ab",
+   "id": "ea21998645",
    "store": "simplemart",
    "type": "event",
-   "title": "北市敬老愛心悠遊卡嗶卡優惠",
-   "desc": "持台北市敬老卡或愛心悠遊卡至美廉社嗶卡消費享好康優惠。",
+   "title": "美廉社與康健抽100元購物金",
+   "desc": "參與美廉社與康健合作活動，即可抽100元購物金。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "100元購物金"
+  },
+  {
+   "id": "e7a44f419d",
+   "store": "simplemart",
+   "type": "cashback",
+   "title": "美廉社環保集點合作優惠",
+   "desc": "使用環保集點服務至美廉社消費，享點數累積與相關回饋。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "75c380aafe",
+   "store": "simplemart",
+   "type": "event",
+   "title": "北市敬老愛心卡嗶卡優惠",
+   "desc": "使用台北市敬老卡或愛心悠遊卡嗶卡消費，即享有專屬優惠。",
    "start": null,
    "end": null,
    "aud": [
@@ -4093,33 +4537,15 @@
    "code": "",
    "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
    "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "330ec5c8dc",
-   "store": "simplemart",
-   "type": "event",
-   "title": "美廉社會員Go金喜活動",
-   "desc": "美廉社會員於門市消費可參加會員專屬 Go 金喜回饋活動。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.simplemart.com.tw/ec99/ushop20097/new2.asp",
-   "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "9fe26b8116",
+   "id": "1f18735d4a",
    "store": "spotify",
    "type": "trial",
-   "title": "Spotify Premium 個人方案免費試用 3 個月",
-   "desc": "未曾訂閱過 Premium 的新用戶，可享個人方案前 3 個月免費，之後每月 168 元。",
+   "title": "Premium 個人方案免費試用 3 個月",
+   "desc": "新戶訂閱享前 3 個月免費，續訂每月 168 元，可隨時取消。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -4129,9 +4555,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "Premium 個人方案"
+   "item": "Spotify 個人方案"
   },
   {
    "id": "09f1a62965",
@@ -4151,11 +4577,11 @@
    "origin": "demo"
   },
   {
-   "id": "38d79aeb9e",
+   "id": "fb3f3bb510",
    "store": "spotify",
    "type": "trial",
-   "title": "Spotify Premium 學生方案免費試用 1 個月",
-   "desc": "通過高教機構驗證且未曾試用的學生，可享前 1 個月免費，之後每月 88 元。",
+   "title": "Premium 學生方案免費試用 1 個月",
+   "desc": "通過驗證的大專院校學生新戶享首月免費，之後每月 88 元。",
    "start": null,
    "end": null,
    "aud": [
@@ -4166,9 +4592,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "Premium 學生方案"
+   "item": "Spotify 學生方案"
   },
   {
    "id": "2dc342c4f7",
@@ -4557,11 +4983,11 @@
    "origin": "auto"
   },
   {
-   "id": "8b7ba3e4d3",
+   "id": "9bb49e71ad",
    "store": "thsr",
-   "type": "sale",
-   "title": "高鐵大學生指定車次優惠",
-   "desc": "大專院校在校生搭乘高鐵指定車次標準車廂對號座，可享5折、75折或88折優惠。乘車時須攜帶實體學生證備查。",
+   "type": "plan",
+   "title": "大學生搭乘高鐵指定車次享5折起優惠",
+   "desc": "教育部認可之大專院校學生乘車時出示學生證或在學證明，搭乘指定車次標準車廂對號座享5折、75折或88折。",
    "start": null,
    "end": null,
    "aud": [
@@ -4571,69 +4997,17 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "price": 20,
-   "item": "高鐵指定車次車票"
+   "item": "高鐵車票"
   },
   {
-   "id": "19f47c1618",
-   "store": "trip",
-   "type": "sale",
-   "title": "月底救星 日本住宿優惠",
-   "desc": "月底限時特惠活動，預訂日本熱門飯店每晚最低799元起。",
-   "start": "2026-11-25",
-   "end": "2026-11-30",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "price": 799
-  },
-  {
-   "id": "e52e9ac271",
-   "store": "trip",
-   "type": "sale",
-   "title": "星宇航空台北大阪來回優惠",
-   "desc": "限時特惠期間預訂星宇航空台北往返大阪機票，超值一口價。",
-   "start": "2026-11-25",
-   "end": "2026-11-30",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "price": 6999
-  },
-  {
-   "id": "1e1b438ba6",
+   "id": "14beca1cc5",
    "store": "trip",
    "type": "coupon",
-   "title": "街口支付週二滿額折千",
-   "desc": "每週二街口日結帳預訂機票或飯店，滿額最高現折1000元。",
-   "start": null,
-   "end": "2026-11-30",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "1638960993",
-   "store": "trip",
-   "type": "coupon",
-   "title": "新戶首次租車折扣碼",
-   "desc": "新會員於平台預訂全球租車服務，輸入優惠碼享最高8%折扣。",
+   "title": "新用戶首次租車優惠",
+   "desc": "新用戶首次預訂租車輸入代碼享最高8%優惠",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -4643,69 +5017,35 @@
    "code": "TRIPCAR8",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "8a0187803c",
-   "store": "trip",
-   "type": "sale",
-   "title": "玉山 Wallet 週五開搶折千",
-   "desc": "每週五十二點開搶，刷玉山Wallet預訂機票飯店最高折1000元。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "9494685f87",
-   "store": "trip",
-   "type": "sale",
-   "title": "Visa 卡友釜山機票特惠",
-   "desc": "每週一限定搶購，刷 Visa 卡預訂韓國釜山機票最低999元起。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "price": 999
+   "item": "租車優惠"
   },
   {
-   "id": "bb0dd8da8d",
+   "id": "99e252823b",
    "store": "trip",
-   "type": "sale",
-   "title": "韓國來回機票促銷",
-   "desc": "預訂韓國熱門體驗及自由行，來回機票限時特惠價4500元起。",
+   "type": "coupon",
+   "title": "大陸高鐵新戶折扣",
+   "desc": "大陸高鐵新戶可享3%折扣優惠",
    "start": null,
    "end": "2026-12-31",
-   "aud": [],
+   "aud": [
+    "newbie"
+   ],
    "cond": [],
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "price": 4500
+   "item": "大陸高鐵票"
   },
   {
-   "id": "3ea9533128",
+   "id": "7a94455b26",
    "store": "trip",
    "type": "coupon",
-   "title": "國泰世華卡訂機票折四百",
-   "desc": "輸入優惠碼並使用國泰世華信用卡預訂機票，最高可折抵400元。",
+   "title": "國泰世華卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -4715,51 +5055,287 @@
    "code": "CUB26F",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
   },
   {
-   "id": "cbad3a8ec9",
+   "id": "6a062c8ae6",
    "store": "trip",
    "type": "coupon",
-   "title": "聯邦 Visa 卡機票最高折二千",
-   "desc": "使用聯邦銀行 Visa 信用卡預訂機票，輸入專屬碼最高折抵2000元。",
+   "title": "台新銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
    "start": null,
-   "end": "2027-01-06",
+   "end": "2026-12-31",
    "aud": [],
    "cond": [
     "pay"
    ],
-   "code": "",
+   "code": "TSB26F",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
   },
   {
-   "id": "371da415a9",
+   "id": "5fb583deb0",
    "store": "trip",
-   "type": "sale",
-   "title": "LINE Bank 日韓泰 15% 折扣",
-   "desc": "每週三使用 LINE Bank 預訂日韓泰機票及飯店享85折優惠。",
+   "type": "coupon",
+   "title": "台新Richart卡機票優惠",
+   "desc": "使用Richart卡專屬優惠碼訂機票最高折1,000元",
    "start": null,
-   "end": "2027-06-30",
+   "end": "2026-12-31",
    "aud": [],
    "cond": [
     "pay"
    ],
+   "code": "TSRICHART26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票折扣"
+  },
+  {
+   "id": "a212da958e",
+   "store": "trip",
+   "type": "coupon",
+   "title": "中國信託卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "CTBC26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "21fde06452",
+   "store": "trip",
+   "type": "coupon",
+   "title": "玉山銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "ESUN26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "7095d27faf",
+   "store": "trip",
+   "type": "coupon",
+   "title": "玉山Unicard機票優惠",
+   "desc": "使用玉山Unicard專屬優惠碼訂機票最高折1,000元",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "ESUNUNICARD26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票折扣"
+  },
+  {
+   "id": "702a1f1041",
+   "store": "trip",
+   "type": "coupon",
+   "title": "滙豐銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "HSBCTW26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "230ddeaa54",
+   "store": "trip",
+   "type": "coupon",
+   "title": "樂天信用卡卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "RAKUTENTW26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "221bf0929b",
+   "store": "trip",
+   "type": "coupon",
+   "title": "彰化銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "CHB26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "290d32081c",
+   "store": "trip",
+   "type": "coupon",
+   "title": "兆豐銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "MEGA26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "a8ed6b4ddd",
+   "store": "trip",
+   "type": "coupon",
+   "title": "台北富邦銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "FUBON26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "3dc577f9d4",
+   "store": "trip",
+   "type": "coupon",
+   "title": "遠東商銀卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "FEIB26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "b17ad17866",
+   "store": "trip",
+   "type": "coupon",
+   "title": "星展銀行卡友專屬折扣",
+   "desc": "使用指定優惠碼訂機票最高折400元、訂飯店最高7%折扣",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "DBSTW26F",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票飯店折扣"
+  },
+  {
+   "id": "17eb355736",
+   "store": "trip",
+   "type": "coupon",
+   "title": "新戶機票優惠",
+   "desc": "新戶首次透過Trip.com預訂機票可享最高現折450元優惠",
+   "start": null,
+   "end": null,
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "機票折扣"
   },
   {
-   "id": "0699bfe3b7",
+   "id": "bd4a1c2bab",
+   "store": "trip",
+   "type": "event",
+   "title": "新戶首購禮包",
+   "desc": "新用戶註冊可獲得價值264元禮包，享飯店最多85折",
+   "start": null,
+   "end": null,
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "飯店及旅遊折扣"
+  },
+  {
+   "id": "296c9c7abc",
    "store": "trip",
    "type": "coupon",
-   "title": "台灣景點體驗 95 折",
-   "desc": "預訂台灣熱門門票及活動體驗，輸入折扣碼享限時95折優惠。",
+   "title": "台灣景點票券95折",
+   "desc": "台灣景點票券與活動體驗享限時95折優惠",
    "start": null,
    "end": null,
    "aud": [],
@@ -4767,28 +5343,9 @@
    "code": "TWHOT5",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "c0de18ca86",
-   "store": "trip",
-   "type": "coupon",
-   "title": "新戶 App 機場接駁 85 折",
-   "desc": "新會員於 App 領取優惠券，預訂接機送機服務最高享85折。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "newbie"
-   ],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto",
+   "item": "景點票券"
   },
   {
    "id": "7a53030954",
@@ -4971,12 +5528,49 @@
    "origin": "demo"
   },
   {
-   "id": "7e3695668f",
+   "id": "da22bde3b6",
    "store": "wemo",
-   "type": "sale",
-   "title": "新用戶加入享起步價0元",
-   "desc": "新加入會員享趟趟起步價免費優惠。",
-   "start": null,
+   "type": "event",
+   "title": "WeMo PASS 年方案抽票",
+   "desc": "訂閱 WeMo PASS 年方案即可抽浪人祭門票",
+   "start": "2026-10-21",
+   "end": null,
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "334cc1c455",
+   "store": "wemo",
+   "type": "event",
+   "title": "十週年騎乘回顧送券",
+   "desc": "更新 App 至最新版本並查看十年騎乘回顧即可獲得騎乘券並抽 iPhone",
+   "start": "2026-10-12",
+   "end": null,
+   "aud": [],
+   "cond": [
+    "app",
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "cfcb2a5fcc",
+   "store": "wemo",
+   "type": "trial",
+   "title": "雀客聯名新戶首日免費",
+   "desc": "入住全台雀客旅館之新用戶可享首日免費騎乘",
+   "start": "2026-09-18",
    "end": null,
    "aud": [
     "newbie"
@@ -4987,65 +5581,8 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "起步費免費"
-  },
-  {
-   "id": "58d3285f2b",
-   "store": "wemo",
-   "type": "cashback",
-   "title": "銀行信用卡結帳最高10%回饋",
-   "desc": "使用指定銀行卡片結帳支付騎車費用，最高享 10% 回饋。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
-  },
-  {
-   "id": "92ae6867d0",
-   "store": "wemo",
-   "type": "event",
-   "title": "十年騎乘回顧送騎乘券",
-   "desc": "將 App 更新至最新版並完成查看十年騎乘回顧，即可獲得騎乘券與抽獎資格。",
-   "start": "2026-10-12",
-   "end": null,
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "騎乘券"
-  },
-  {
-   "id": "a625ab369d",
-   "store": "wemo",
-   "type": "trial",
-   "title": "雀客入住新戶享首日免費騎",
-   "desc": "訂房入住全台雀客飯店，新用戶享 WeMo 首日免費騎乘優惠。",
-   "start": "2026-09-18",
-   "end": null,
-   "aud": [
-    "newbie"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "首日免費騎"
   },
   {
    "id": "8e91cc1084",
@@ -5113,6 +5650,30 @@
     "dinner"
    ],
    "item": "御品海南雞",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "587f096c9b",
+   "store": "wowprime",
+   "type": "event",
+   "title": "陶板屋 消費滿2客套餐送海鮮天婦羅",
+   "desc": "門市內用消費滿2客套餐，免費贈送海鮮天婦羅1份。",
+   "start": null,
+   "end": "2026-11-30",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "海鮮天婦羅",
    "via": "食尚玩家"
   },
   {
@@ -5207,6 +5768,30 @@
     "dinner"
    ],
    "item": "龍蝦嫩煎鮮魚",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "cb9978b983",
+   "store": "wowprime",
+   "type": "event",
+   "title": "王品牛排 消費滿2客套餐送龍蝦與鮮魚",
+   "desc": "門市內用消費滿2客套餐，免費贈送龍蝦與嫩煎鮮魚1份。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362664",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "龍蝦與嫩煎鮮魚",
    "via": "食尚玩家"
   },
   {
@@ -5320,49 +5905,62 @@
    "store": "xiaomi",
    "type": "coupon",
    "title": "新用戶 95 折折價券",
-   "desc": "新用戶專屬 95 折券，最高可折抵 500 元，領取後 7 天內有效。",
+   "desc": "領券後7天有效，最高折抵500元，指定商品除外且不含運費。",
    "start": null,
    "end": null,
    "aud": [
     "newbie"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "95折折價券"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
   },
   {
    "id": "41d97f6379",
    "store": "xiaomi",
    "type": "coupon",
    "title": "新用戶 NT$100 現金券",
-   "desc": "新用戶註冊即可領取 100 元現金券，適用全站商品，領取後 7 天內有效。",
+   "desc": "新用戶專享，領券後7天內有效，適用全場商品，運費另計。",
    "start": null,
    "end": null,
    "aud": [
     "newbie"
    ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.mi.com/tw/new-user/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "f7dd86df33",
+   "store": "xiaomi",
+   "type": "trial",
+   "title": "指定裝置送 6 個月 Google One",
+   "desc": "搭配指定小米裝置，即享長達 6 個月 100GB 雲端儲存空間。",
+   "start": null,
+   "end": null,
+   "aud": [],
    "cond": [
-    "member"
+    "bundle"
    ],
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "100元現金券"
+   "item": "Google One 100GB"
   },
   {
-   "id": "104cf2f7ce",
+   "id": "c07516cef1",
    "store": "xiaomi",
    "type": "coupon",
-   "title": "下載小米商城 App 送 98 折券",
-   "desc": "下載小米商城 App 即可獲得 98 折優惠券。",
+   "title": "下載小米商城 App 領 98 折券",
+   "desc": "下載並啟用小米商城 App 即可免費獲得 98 折優惠券。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5372,36 +5970,69 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "98折優惠券"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
   },
   {
-   "id": "8b86985637",
+   "id": "0e032d0225",
    "store": "xiaomi",
    "type": "plan",
-   "title": "學生專屬教育優惠",
-   "desc": "完成學生身分認證，即可享有小米提供的專屬教育優惠專案。",
+   "title": "學生身份認證專屬教育優惠",
+   "desc": "通過學生身份認證，即可解鎖並享有專屬教育折扣方案。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.mi.com/tw/new-user/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "00ffd55319",
+   "store": "xiaomi",
+   "type": "event",
+   "title": "企業團購單筆滿額送好禮",
+   "desc": "提供官方批量採購，單筆消費達指定門檻即贈送精選好禮。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "startup"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.mi.com/tw/new-user/",
+   "redeem_url": "",
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "6766a4a827",
+   "store": "xiaomi",
+   "type": "coupon",
+   "title": "填寫生日與郵箱領 95 折券",
+   "desc": "完成補全個人郵箱與生日資訊，即可領取 95 折專屬優惠券。",
+   "start": null,
+   "end": null,
+   "aud": [],
    "cond": [
     "member"
    ],
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto"
   },
   {
-   "id": "b5b1c89312",
+   "id": "1f5678fc25",
    "store": "xiaomi",
    "type": "trial",
-   "title": "指定裝置免費 3 個月 Google AI Pro",
-   "desc": "使用符合資格的小米裝置，可免費試用長達 3 個月的 Google AI Pro。",
+   "title": "指定裝置免費享 3 個月 Google AI Pro",
+   "desc": "購買並使用符合條件的小米指定裝置，可獲 3 個月免費體驗。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5411,16 +6042,16 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "item": "Google AI Pro"
   },
   {
-   "id": "d2b1ba2517",
+   "id": "227da1292a",
    "store": "xiaomi",
    "type": "trial",
-   "title": "指定裝置送 3 個月 YouTube Premium",
-   "desc": "使用符合資格的小米裝置，最高可獲得 3 個月 YouTube Premium 免費試用。",
+   "title": "指定裝置免費試用 YouTube Premium",
+   "desc": "使用指定小米裝置，最高可獲得 3 個月免費試用資格。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5430,16 +6061,16 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "item": "YouTube Premium"
   },
   {
-   "id": "f7dd86df33",
+   "id": "7c754e5bca",
    "store": "xiaomi",
    "type": "trial",
-   "title": "指定裝置送 6 個月 Google One",
-   "desc": "使用指定小米裝置，即享長達 6 個月 Google One 100GB 雲端空間試用。",
+   "title": "指定裝置享 4 個月 Spotify Premium",
+   "desc": "搭配符合資格的小米裝置，即可享有 4 個月無廣告音樂試用。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5449,35 +6080,16 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "Google One 100GB"
-  },
-  {
-   "id": "09c5085248",
-   "store": "xiaomi",
-   "type": "trial",
-   "title": "指定裝置送 4 個月 Spotify Premium",
-   "desc": "使用符合資格的小米裝置，可享最長 4 個月無廣告音樂體驗。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://www.mi.com/tw/new-user/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
    "item": "Spotify Premium"
   },
   {
-   "id": "d8e4975c99",
+   "id": "a6600f83ab",
    "store": "xiaomi",
-   "type": "sale",
-   "title": "全場消費滿 800 元免運",
-   "desc": "在小米台灣官網消費，全場訂單金額滿 800 元即享有免運費服務。",
+   "type": "event",
+   "title": "全場消費滿 $800 免運費",
+   "desc": "在小米台灣官網購物，全場單筆訂單滿 800 元即可免運費。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5485,48 +6097,8 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "免運費"
-  },
-  {
-   "id": "35e99dd1c7",
-   "store": "xiaomi",
-   "type": "cashback",
-   "title": "完成 App 與登入任務贈 80 積分",
-   "desc": "登入 Mi ID 並下載啟用小米商城 App，即可獲 80 積分用於訂單抵現或換券。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.mi.com/tw/new-user/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "80積分"
-  },
-  {
-   "id": "e9766d8185",
-   "store": "xiaomi",
-   "type": "coupon",
-   "title": "填寫生日與郵箱送 95 折券",
-   "desc": "填寫會員郵箱與生日資訊，即可領取生日專屬禮物與 95 折優惠券。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.mi.com/tw/new-user/",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "auto",
-   "item": "95折生日專屬券"
+   "checked_at": "2026-11-29T11:18:30+08:00",
+   "origin": "auto"
   },
   {
    "id": "005ff63388",
@@ -5550,21 +6122,19 @@
    "store": "yt",
    "type": "plan",
    "title": "YouTube 學生會員優惠方案",
-   "desc": "通過 SheerID 驗證的高等教育學生，可享 YouTube Premium 與 Music 優惠方案，最多連續 4 年。",
+   "desc": "符合資格的高等教育學生經身份驗證後，即可享有最多 4 年優惠費率訂閱 YouTube Premium。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://support.google.com/youtube/answer/9158808",
    "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
+   "checked_at": "2026-11-29T11:18:30+08:00",
    "origin": "auto",
-   "item": "YouTube 學生方案"
+   "item": "YouTube 學生訂閱方案"
   }
  ],
  "settings": {
