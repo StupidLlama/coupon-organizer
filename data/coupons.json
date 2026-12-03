@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:41:54+08:00",
+ "updated_at": "2026-12-04T05:36:39+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -3414,32 +3414,6 @@
    "via": "食尚玩家"
   },
   {
-   "id": "bdba8f70cf",
-   "store": "fami",
-   "type": "sale",
-   "title": "全家隨買跨店取咖啡第2杯10元",
-   "desc": "使用 APP 隨買跨店取購買大杯單品咖啡及特濃系列享第2杯10元。",
-   "start": "2026-11-25",
-   "end": null,
-   "aud": [],
-   "cond": [
-    "app",
-    "member"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362621",
-   "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "snack",
-    "drink"
-   ],
-   "item": "大杯單品咖啡",
-   "via": "食尚玩家"
-  },
-  {
    "id": "707e31cc03",
    "store": "github",
    "type": "trial",
@@ -4745,79 +4719,6 @@
    "origin": "demo"
   },
   {
-   "id": "e7761fdea3",
-   "store": "pizzahut",
-   "type": "coupon",
-   "title": "必勝客外帶3個6吋鬆厚比薩198元",
-   "desc": "憑食尚玩家優惠券外帶指定6吋鬆厚比薩3個特價198元，口味及門市限制依券面公告為準。",
-   "start": null,
-   "end": "2026-12-03",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362540",
-   "redeem_url": "",
-   "checked_at": "2026-11-22T10:26:38+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner",
-    "snack"
-   ],
-   "price": 198,
-   "item": "6吋鬆厚比薩3個",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "fd637f1473",
-   "store": "pizzahut",
-   "type": "coupon",
-   "title": "必勝客外帶三個六吋比薩享198元優惠",
-   "desc": "憑活動優惠券即可享外帶三個六吋鬆厚比薩優惠價198元。",
-   "start": null,
-   "end": "2026-12-03",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362419",
-   "redeem_url": "",
-   "checked_at": "2026-11-25T13:12:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "snack",
-    "dinner"
-   ],
-   "price": 198,
-   "item": "３個６吋鬆厚比薩",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "6c9f6f24ac",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "必勝客 3個6吋個人比薩特價198元",
-   "desc": "限時優惠活動，購買3個6吋個人比薩只要198元。",
-   "start": null,
-   "end": "2026-12-03",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362664",
-   "redeem_url": "",
-   "checked_at": "2026-11-29T11:18:30+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 198,
-   "item": "3個6吋個人比薩",
-   "via": "食尚玩家"
-  },
-  {
    "id": "ca7e12289f",
    "store": "pizzahut",
    "type": "sale",
@@ -6019,31 +5920,6 @@
    "checked_at": "2026-11-28T12:11:36+08:00",
    "origin": "tip",
    "item": "BEAMS聯名服飾配件",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "d8d74a2895",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-ELEVEN LINE禮物指定咖啡買一送一",
-   "desc": "於 LINE 禮物平台購買指定 CITY CAFE 電子票券享買一送一。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "line"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362621",
-   "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "snack",
-    "drink"
-   ],
-   "item": "指定CITY CAFE咖啡",
    "via": "食尚玩家"
   },
   {
