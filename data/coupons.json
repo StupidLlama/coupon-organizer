@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T11:30:59+08:00",
+ "updated_at": "2026-12-07T11:37:25+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -687,673 +687,6 @@
    "via": "食尚玩家"
   },
   {
-   "id": "99534e222d",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Sony 75吋電視現省13400元",
-   "desc": "Sony 75吋 4K 顯示器現省13400元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Sony 75吋4K顯示器",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "d81ea8d3f6",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Electrolux 空氣清淨機折2670元",
-   "desc": "Electrolux 空氣清淨機現省2670元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Electrolux空氣清淨機",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "f376e6a3ab",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Dyson 空氣清淨機省1700元",
-   "desc": "Dyson HJ10 空氣清淨機現省1700元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Dyson空氣清淨機",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "59b6beb193",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Seagate 10TB 硬碟省1500元",
-   "desc": "Seagate 10TB 3.5吋硬碟現省1500元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Seagate 10TB硬碟",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "4ec9b27f53",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Ninja 氣炸鍋省1180元",
-   "desc": "Ninja 便攜式氣炸鍋現省1180元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Ninja氣炸鍋",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "e6181c5006",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五大西洋鮭魚每公斤579元",
-   "desc": "空運新鮮大西洋鮭魚每公斤活動價579元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 579,
-   "item": "大西洋鮭魚每公斤",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "2e683137ed",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五港式蘿蔔糕省70元",
-   "desc": "PGI 名廚美饌港式蘿蔔糕現省70元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "snack"
-   ],
-   "item": "港式蘿蔔糕",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "2c0c7f7ff3",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 FREY 巧克力音樂盒省100元",
-   "desc": "FREY 綜合瑞士巧克力球音樂盒現省100元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "綜合瑞士巧克力球",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "a49f77ffe2",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五冷凍氣冷雞腿切塊省200元",
-   "desc": "洽富冷凍氣冷雞腿切塊現省200元，線上購物優惠",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "冷凍氣冷雞腿切塊",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "1847a3caf4",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Calvin Klein 內褲省190元",
-   "desc": "CK 男性彈性內褲四入組現省190元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "CK男內褲四入組",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "4158e9c96a",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五絲花化妝棉省150元",
-   "desc": "SILCOT 絲花潤澤化妝棉現省150元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "絲花化妝棉",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "9abd4b36dc",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五高露潔牙刷省100元",
-   "desc": "高露潔超濃密軟毛牙刷8入組現省100元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "高露潔軟毛牙刷8入",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "41763cf15a",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 24K 黃金鎖包省5000元",
-   "desc": "24K 黃金古法天賜鴻福鎖包現省5000元",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334515",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "24K黃金鎖包",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "c3bc56309d",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 ASUS 電競筆電省16000元",
-   "desc": "ASUS 18吋電競筆記型電腦現省16000元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "ASUS電競筆電",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "ea7e286282",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 PS5 雙手把同捆組省4200元",
-   "desc": "Sony PS5 主機雙手把及三款遊戲同捆組現省4200元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "PS5主機遊戲同捆組",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "1a1daf1372",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 InBody 體脂計省1600元",
-   "desc": "InBody 家用型藍牙體脂計現省1600元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "InBody藍牙體脂計",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "401c9ba2fb",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五勁量救車電源省760元",
-   "desc": "Energizer 勁量四合一多功能救車電源現省760元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "勁量多功能救車電源",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "8b095ba7d9",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 TCL 冷凍櫃省3300元",
-   "desc": "TCL 272公升直立式無霜冷凍櫃現省3300元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "TCL直立式冷凍櫃",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "c6d89b9685",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五惠而浦除濕機省2600元",
-   "desc": "Whirlpool 惠而浦12公升定頻除濕機現省2600元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "惠而浦12L除濕機",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "881f743700",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 LE CREUSET 鑄鐵鍋省1760元",
-   "desc": "LE CREUSET 28公分圓形鑄鐵鍋現省1760元，線上購物優惠",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "LE CREUSET鑄鐵鍋",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "08d5a42b24",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Dyson HP11 空氣清淨機省1200元",
-   "desc": "Dyson HP11 三合一涼暖空氣清淨機含濾網現省1200元，線上購物優惠",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Dyson HP11清淨機",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "f4f6fb950d",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Philips 電動牙刷省1100元",
-   "desc": "Philips Sonicare 智能音波牙刷雙握柄組現省1100元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Philips電動牙刷",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "be8f080c8e",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 QV 保濕霜省230元",
-   "desc": "QV 神經醯胺保濕霜兩罐組現省230元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "QV神經醯胺保濕霜",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "de7ee08b1f",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Hair Recipe 洗髮露省160元",
-   "desc": "Hair Recipe 蘋果生薑洗髮露三瓶組現省160元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "Hair Recipe洗髮露",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "c02f85089f",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五澳洲精油洗手液省90元",
-   "desc": "澳洲製精油洗手液兩瓶組現省90元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "澳洲製精油洗手液",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "c8ca31e1ac",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五桂格高鈣高蛋白飲省160元",
-   "desc": "桂格高鈣高蛋白飲核桃牛奶風味現省160元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "snack"
-   ],
-   "item": "桂格高蛋白飲24瓶",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "499c85aa9a",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五貓倍麗貓罐頭省150元",
-   "desc": "Mon Petit 貓倍麗貓罐頭三種口味24罐組現省150元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "貓倍麗貓罐頭24罐",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "41c5e49ef8",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五龍虎石斑下巴省80元",
-   "desc": "龍虎石斑下巴每公斤現省80元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "龍虎石斑下巴",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "cd2a9c077a",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 KOPIKO 咖啡糖省60元",
-   "desc": "KOPIKO 咖啡糖分享組現省60元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "KOPIKO咖啡糖",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "474b2147bf",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Tommy Hilfiger 毛衣省220元",
-   "desc": "Tommy Hilfiger 男拉鍊毛衣現省220元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "TH男拉鍊毛衣",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "15381f2fb3",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 Caterpillar 連帽上衣省150元",
-   "desc": "Caterpillar 男刷毛連帽上衣現省150元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "CAT刷毛連帽上衣",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "5c4fe49aac",
-   "store": "carrefour",
-   "type": "sale",
-   "title": "好市多黑五 24K 黃金琉璃手鍊省2600元",
-   "desc": "24K 黃金琉璃手鍊現省2600元",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/334441",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "item": "24K黃金琉璃手鍊",
-   "via": "蘋果仁"
-  },
-  {
    "id": "f9352ecf9c",
    "store": "cathay",
    "type": "cashback",
@@ -1427,49 +760,11 @@
    "origin": "demo"
   },
   {
-   "id": "0a66904bc6",
+   "id": "76d44784a0",
    "store": "claude",
    "type": "plan",
-   "title": "Claude Pro 年繳訂閱優惠",
-   "desc": "選擇年繳方案享每月 17 美元優惠價，年繳總額為 200 美元，相較月繳每月 20 美元更划算。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto",
-   "item": "Claude Pro"
-  },
-  {
-   "id": "754b9d4223",
-   "store": "claude",
-   "type": "plan",
-   "title": "Claude Team 團隊方案年繳折扣",
-   "desc": "年繳標準席位每人每月 20 美元（原 25 美元），進階席位每人每月 100 美元（原 125 美元）。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto",
-   "item": "Claude Team"
-  },
-  {
-   "id": "966d422f3c",
-   "store": "claude",
-   "type": "sale",
-   "title": "API 批次處理五折優惠",
-   "desc": "使用 Batch processing 批次處理非同步工作負載，可享有 50% 折扣優惠。",
+   "title": "Claude Pro 方案年繳優惠",
+   "desc": "訂閱個人 Pro 方案選擇年繳享每月 17 美元優惠價，相較按月計費可享折扣。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1477,16 +772,31 @@
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto",
-   "item": "批次處理 API"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto"
   },
   {
-   "id": "0d72e32f72",
+   "id": "3d17b88ff1",
    "store": "claude",
    "type": "plan",
-   "title": "Claude 大學校園教育方案優惠",
-   "desc": "提供大專院校學生、教職員校園全面方案，享有專屬折扣優惠價與學術研究功能。",
+   "title": "Claude Team 方案年繳優惠",
+   "desc": "團隊方案選擇按年付費每人每月 20 美元，相較按月付費每人每月 25 美元更划算。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "3244dfc236",
+   "store": "claude",
+   "type": "plan",
+   "title": "Claude 大學教育方案優惠",
+   "desc": "針對大學學生及教職員提供全校性使用方案，享有專屬折扣與教學 API 額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -1496,44 +806,23 @@
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto",
-   "item": "Claude 教育方案"
-  },
-  {
-   "id": "82fe1c62c2",
-   "store": "cosmed",
-   "type": "sale",
-   "title": "刷中信uniopen聯名卡滿額享85折",
-   "desc": "活動期間刷中國信託uniopen聯名卡，單筆消費滿1500元即享85折優惠。",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-05T11:53:18+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto"
   },
   {
-   "id": "59c66ec4f1",
-   "store": "cosmed",
+   "id": "1e7c437687",
+   "store": "claude",
    "type": "sale",
-   "title": "實體門市限時超好康優惠",
-   "desc": "康是美實體門市限定舉辦限時超好康活動，詳情以門市現場公告為準。",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
+   "title": "API 批次處理半價優惠",
+   "desc": "使用 Batch 批次處理非即時性工作負載，可享有 API Token 費用 50% 折扣。",
+   "start": null,
+   "end": null,
    "aud": [],
-   "cond": [
-    "store"
-   ],
+   "cond": [],
    "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
+   "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-05T11:53:18+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto"
   },
   {
@@ -1651,11 +940,11 @@
    "origin": "auto"
   },
   {
-   "id": "c22474f74a",
+   "id": "5f187eb4b5",
    "store": "elife",
    "type": "plan",
-   "title": "空調享免費延長保固 8 年",
-   "desc": "至全國電子選購指定空調，享免費延長保固至 8 年服務。",
+   "title": "空調享8年免費延長保固",
+   "desc": "購買指定空調即可享有8年免費延長保固服務。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1663,15 +952,15 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto"
   },
   {
-   "id": "2ac9d168e8",
+   "id": "42589792dd",
    "store": "elife",
    "type": "plan",
-   "title": "冰箱享免費延長保固 5 年",
-   "desc": "至全國電子選購指定冰箱，享免費延長保固至 5 年服務。",
+   "title": "冰箱享5年免費延長保固",
+   "desc": "購買指定冰箱即可享有5年免費延長保固服務。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1679,15 +968,15 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto"
   },
   {
-   "id": "a052068488",
+   "id": "4d9f33692c",
    "store": "elife",
    "type": "plan",
-   "title": "洗衣機享免費延長保固 5 年",
-   "desc": "至全國電子選購指定洗衣機，享免費延長保固至 5 年服務。",
+   "title": "洗衣機享5年免費延長保固",
+   "desc": "購買指定洗衣機即可享有5年免費延長保固服務。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1695,15 +984,15 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto"
   },
   {
-   "id": "cf19ccfc9e",
+   "id": "94494f1d5b",
    "store": "elife",
    "type": "event",
-   "title": "雙 12 歲末鉅獻家電促銷",
-   "desc": "雙 12 歲末檔期登場，各式生活家電、影音及 3C 享優惠特價。",
+   "title": "雙12歲末鉅獻家電特惠",
+   "desc": "歲末年終歡慶雙12，精選熱銷家電享特別折扣優惠。",
    "start": "2026-12-05",
    "end": null,
    "aud": [],
@@ -1711,15 +1000,15 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto"
   },
   {
-   "id": "dd31ac6851",
+   "id": "f89f58a314",
    "store": "elife",
    "type": "sale",
-   "title": "全國空調清洗（室內機＋室外機）特惠",
-   "desc": "專業冷氣到府清洗方案，室內機加室外機特價 2,399 元。",
+   "title": "全國空調清洗服務優惠",
+   "desc": "包含室內機與室外機的全國空調清洗服務，特價2399元。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1727,10 +1016,28 @@
    "code": "",
    "source": "https://www.elifemall.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto",
    "price": 2399,
    "item": "空調清洗服務"
+  },
+  {
+   "id": "414f033f6a",
+   "store": "elife",
+   "type": "sale",
+   "title": "石頭掃拖機器人限時特價",
+   "desc": "石頭 Qrevo Curv 2 Flow 搖滾巨星掃拖機器人降價優惠中。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.elifemall.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "price": 17912,
+   "item": "掃拖機器人"
   },
   {
    "id": "b06d1ef408",
@@ -1877,200 +1184,190 @@
    "store": "github",
    "type": "plan",
    "title": "GitHub Pro 學生免費方案",
-   "desc": "具備學生身分期間，可免費享有 GitHub Pro 進階協作與程式碼管理功能。",
+   "desc": "學生身分驗證通過即可在就學期間免費使用 GitHub Pro。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "GitHub Pro 訂閱"
   },
   {
-   "id": "bbb67da75c",
+   "id": "470ebd1c8b",
    "store": "github",
    "type": "plan",
-   "title": "GitHub 學生開發者背包",
-   "desc": "通過學生身分驗證，即可免費使用 GitHub Pro、Copilot 與各項合作夥伴開發工具與雲端額度。",
+   "title": "GitHub Copilot 學生免費使用",
+   "desc": "經驗證學生可免費使用 Copilot AI 程式碼自動補全與對話功能。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "GitHub Copilot"
   },
   {
-   "id": "920861a3f3",
+   "id": "b89d2e3ecf",
    "store": "github",
    "type": "plan",
-   "title": "GitHub Copilot 學生免費方案",
-   "desc": "通過身分驗證的學生可免費使用，享無限制程式碼自動補全與 AI 額度。",
+   "title": "Microsoft Azure 學生雲端優惠",
+   "desc": "滿 18 歲學生免信用卡可享 25+ 項免費雲端服務與 100 美元額度。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Azure 服務與信用額度"
   },
   {
-   "id": "d5ed654538",
+   "id": "a39e32fd92",
    "store": "github",
    "type": "trial",
-   "title": "Microsoft Azure 學生雲端額度",
-   "desc": "年滿 18 歲學生免信用卡即可使用 25 項以上 Azure 雲端服務，並獲得 100 美元抵用金。",
+   "title": "1Password 兩年免費體驗",
+   "desc": "學生可免費使用 2 年 1Password 密碼管理工具與開發者工具。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "1Password 2年訂閱"
   },
   {
-   "id": "7bd5eb804f",
+   "id": "6e8b3885f0",
+   "store": "github",
+   "type": "trial",
+   "title": "DataCamp 三個月免費試用",
+   "desc": "透過 GitHub 學生帳號註冊可免費使用 3 個月 DataCamp 數據課程。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "DataCamp 3個月存取"
+  },
+  {
+   "id": "df9382ebea",
+   "store": "github",
+   "type": "trial",
+   "title": "Educative 6個月免費與折扣",
+   "desc": "學生可免費存取 70+ 門實作課程 6 個月，購買任何方案再享 7 折優惠。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Educative 課程與折扣"
+  },
+  {
+   "id": "9abecb75de",
    "store": "github",
    "type": "plan",
-   "title": "JetBrains IDE 學生免費訂閱",
-   "desc": "學生可免費使用 IntelliJ IDEA、PyCharm 等專業桌面開發工具，每年可重新認證展期。",
+   "title": "JetBrains 專業 IDE 免費訂閱",
+   "desc": "學生可免費申請 JetBrains 專業桌面開發工具訂閱，每年可重新認證續約。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "JetBrains IDE 訂閱"
   },
   {
-   "id": "bfe06ec0d9",
+   "id": "31f76d74f7",
    "store": "github",
-   "type": "trial",
-   "title": "1Password 學生免費 2 年",
-   "desc": "學生可享 1Password 密碼管理工具及開發者套件免費使用 2 年。",
+   "type": "sale",
+   "title": "Namecheap 免費域名與 SSL 證書",
+   "desc": "提供 1 年免費 .me 網域註冊以及 1 年免費 SSL 安全憑證。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": ".me 網域與 SSL 證書"
   },
   {
-   "id": "1e639ec6e6",
-   "store": "github",
-   "type": "trial",
-   "title": "DataCamp 學生免費 3 個月",
-   "desc": "使用 GitHub 學生帳號註冊 DataCamp 訂閱，即可獲得 3 個月免費學習權限。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "3598182782",
-   "store": "github",
-   "type": "trial",
-   "title": "Name.com 學生免費精選網域",
-   "desc": "學生可於 .live、.studio、.app、.dev 等超過 25 種指定後綴中挑選 1 款免費註冊。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "02b8011c47",
+   "id": "182f1ac65b",
    "store": "github",
    "type": "plan",
-   "title": "Heroku 學生每月折抵額度",
-   "desc": "享有每月 13 美元的雲端平台折抵額度，優惠期間長達 24 個月。",
+   "title": "Heroku 雲端平台月度抵用金",
+   "desc": "學生可獲得連續 24 個月、每月 13 美元的雲端部署與託管信用額度。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Heroku 抵用金"
   },
   {
-   "id": "9fbdfc35ed",
+   "id": "67d765028e",
    "store": "github",
-   "type": "trial",
-   "title": "Datadog Pro 帳號免費 2 年",
-   "desc": "學生可免費使用 Datadog Pro 雲端監控服務 2 年，支援最多 10 台伺服器。",
+   "type": "plan",
+   "title": "Notion 教育方案與 AI 額度",
+   "desc": "免費獲得 Notion 教育版所有功能與更高協作權限，並包含額外 AI 回覆。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Notion 教育版與 AI"
   },
   {
    "id": "21071f5b1f",
@@ -2363,7 +1660,7 @@
    "store": "kkbox",
    "type": "plan",
    "title": "KKBOX 青年學生優惠方案",
-   "desc": "限25歲以下大專院校或高中職學生申辦，須上傳有效學生證並於7日內完成學校edu信箱驗證。",
+   "desc": "供 25 歲以下高中職與大專院校學生申請，需完成學生身分及學校信箱審核驗證。",
    "start": null,
    "end": null,
    "aud": [
@@ -2375,8 +1672,9 @@
    "code": "",
    "source": "https://help.kkbox.com/tw/zh-tw/billing/pay-types/1847?p=kkbox",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "KKBOX學生方案"
   },
   {
    "id": "d3a02bdf07",
@@ -2706,31 +2004,6 @@
    "item": "濾掛浸泡咖啡盒裝 5 折"
   },
   {
-   "id": "bebec981f7",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "APP優惠單點大薯送中薯與雞塊買六送四",
-   "desc": "憑APP優惠券享單點大薯送中薯、６塊麥克雞塊送４塊，指定中杯飲品買一送一至12/15。",
-   "start": null,
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362787",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "snack",
-    "dinner"
-   ],
-   "item": "大薯送中薯與麥克雞塊",
-   "via": "食尚玩家"
-  },
-  {
    "id": "7db847727d",
    "store": "mcd",
    "type": "coupon",
@@ -2834,11 +2107,11 @@
    "via": "好康情報誌"
   },
   {
-   "id": "8f70293f05",
+   "id": "2ac866ad4c",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 個人版 免費試用 1 個月",
-   "desc": "訂閱 Microsoft 365 個人版享首月免費試用，可在 5 台裝置使用並含 1TB 雲端空間，到期自動續訂。",
+   "title": "Microsoft 365 1個月免費試用",
+   "desc": "提供 Microsoft 365 個人版、家用版與進階版方案 1 個月免費試用體驗。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2846,51 +2119,16 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Microsoft 365"
   },
   {
-   "id": "bf41ff3467",
+   "id": "3932d796d0",
    "store": "ms365",
-   "type": "trial",
-   "title": "Microsoft 365 家用版 免費試用 1 個月",
-   "desc": "提供 1 至 6 人使用的 Microsoft 365 家用版可免費試用 1 個月，享 2TB 共享雲端空間，到期自動續約。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "family"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "f025c2e1a4",
-   "store": "ms365",
-   "type": "trial",
-   "title": "Microsoft 365 進階版 免費試用 1 個月",
-   "desc": "享有首月免費試用，具備進階 Copilot AI 輔助與更充裕的使用額度，適用於 1 至 6 人，到期自動續約。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "family"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "dd29d02c2e",
-   "store": "ms365",
-   "type": "plan",
-   "title": "大專院校學生專屬 Microsoft 365 優惠方案",
-   "desc": "符合資格的大專院校學生可享有 Microsoft 365 專屬教育優惠方案，提供學業所需的生產力工具。",
+   "type": "sale",
+   "title": "大專院校學生專屬優惠",
+   "desc": "大專院校學生可享 Microsoft 365 專屬學生折扣價格與必要工具。",
    "start": null,
    "end": null,
    "aud": [
@@ -2900,8 +2138,9 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Microsoft 365"
   },
   {
    "id": "ef46b86799",
@@ -2994,7 +2233,7 @@
    "store": "netflix",
    "type": "plan",
    "title": "Netflix 基本方案",
-   "desc": "月付 290 元，享 720p 高畫質，可在 1 部裝置上觀賞與下載。",
+   "desc": "每月 290 元，享 720p 高畫質，可同時在 1 部支援裝置線上觀賞與下載節目。",
    "start": null,
    "end": null,
    "aud": [],
@@ -3004,17 +2243,17 @@
    "code": "",
    "source": "https://help.netflix.com/zh-tw/node/24926/tw",
    "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto",
    "price": 290,
-   "item": "Netflix 基本方案"
+   "item": "基本方案線上看"
   },
   {
    "id": "df0fc80d5e",
    "store": "netflix",
    "type": "plan",
    "title": "Netflix 標準方案",
-   "desc": "月付 380 元，享 1080p 全高畫質，可同時在 2 部裝置觀看，可加購額外成員名額。",
+   "desc": "每月 380 元，提供 1080p 全高畫質與 2 部裝置同時觀賞，最多可加購 1 位額外成員。",
    "start": null,
    "end": null,
    "aud": [],
@@ -3024,17 +2263,17 @@
    "code": "",
    "source": "https://help.netflix.com/zh-tw/node/24926/tw",
    "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto",
    "price": 380,
-   "item": "Netflix 標準方案"
+   "item": "標準方案線上看"
   },
   {
    "id": "55b2ae6200",
    "store": "netflix",
    "type": "plan",
    "title": "Netflix 高級方案",
-   "desc": "月付 460 元，享 4K+HDR 畫質與沉浸式音效，可 4 部裝置同時觀看及加購額外成員。",
+   "desc": "每月 460 元，提供 4K+HDR 高畫質與 4 部裝置同時觀賞，最多可加購 2 位額外成員。",
    "start": null,
    "end": null,
    "aud": [],
@@ -3044,10 +2283,10 @@
    "code": "",
    "source": "https://help.netflix.com/zh-tw/node/24926/tw",
    "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto",
    "price": 460,
-   "item": "Netflix 高級方案"
+   "item": "高級方案線上看"
   },
   {
    "id": "d5585a91aa",
@@ -3084,29 +2323,11 @@
    "origin": "demo"
   },
   {
-   "id": "6103ccf038",
-   "store": "notion",
-   "type": "plan",
-   "title": "大專院校師生免費升級教育方案",
-   "desc": "認證大專院校師生使用學校信箱，即可免費升級個人教育方案，享 10GB 容量及 30 天版本紀錄，每年需重新驗證。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.notion.com/en-us/help/notion-for-education",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
-  },
-  {
    "id": "c25b9af075",
    "store": "notion",
    "type": "plan",
    "title": "學生社團與組織免費教育方案",
-   "desc": "經認可的高等教育學生組織提交申請並審核通過，即可免費使用教育方案，支援多人團隊協作與訪客權限。",
+   "desc": "經認證的高等教育機構學生組織提交申請並通過審核後，全體成員可免費使用教育版工作區。",
    "start": null,
    "end": null,
    "aud": [
@@ -3116,15 +2337,35 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "學生組織教育方案"
   },
   {
-   "id": "a648d312b8",
+   "id": "c7111c7552",
+   "store": "notion",
+   "type": "plan",
+   "title": "個人學生與教師免費教育方案",
+   "desc": "通過認證的高等教育機構學生與教師，以學校信箱即可免費升級並使用個人教育版方案。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.notion.com/en-us/help/notion-for-education",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "個人教育方案"
+  },
+  {
+   "id": "fea8b122b9",
    "store": "notion",
    "type": "trial",
-   "title": "符合資格新創免費體驗商業方案",
-   "desc": "未付費的新創團隊新用戶，符合專案資格可申請免費使用 1 至 6 個月商業方案，內含每月 AI 額度。",
+   "title": "新創團隊免費 Business 方案",
+   "desc": "符合條件的 Notion 新客戶與新創團隊，可申請免費試用 1 至 6 個月的商業方案及 AI 額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -3135,8 +2376,9 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "Business 方案"
   },
   {
    "id": "bd4aa5329c",
@@ -4347,52 +3589,6 @@
    "item": "比薩造型購物袋"
   },
   {
-   "id": "a3e2a52eb9",
-   "store": "s711",
-   "type": "sale",
-   "title": "聖誕購物節指定咖啡飲品買二送二",
-   "desc": "特大杯美式、拿鐵、精品咖啡、黑糖珍珠撞奶、梔子花青茶及指定甜筒享買二送二優惠。",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362789",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "drink"
-   ],
-   "item": "指定咖啡飲品與甜筒",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "c9ba8cc711",
-   "store": "s711",
-   "type": "sale",
-   "title": "指定支付結帳滿999元立折100元",
-   "desc": "購買指定商品搭配合作銀行信用卡或指定支付工具結帳，單筆滿999元即可現折100元。",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362789",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "via": "食尚玩家"
-  },
-  {
    "id": "dfc470ee86",
    "store": "s711",
    "type": "sale",
@@ -4541,26 +3737,6 @@
    "price": 162,
    "item": "寶可夢卡牌與硬幣",
    "via": "食尚玩家"
-  },
-  {
-   "id": "2089b9a411",
-   "store": "sbux",
-   "type": "event",
-   "title": "週末星享滿600贈6星",
-   "desc": "週末消費滿600元贈送6星Bonus Star",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-05T11:53:18+08:00",
-   "origin": "auto",
-   "price": 600,
-   "item": "Bonus Star"
   },
   {
    "id": "8d3e1fbf60",
@@ -5221,11 +4397,11 @@
    "origin": "auto"
   },
   {
-   "id": "9fe26b8116",
+   "id": "1f18735d4a",
    "store": "spotify",
    "type": "trial",
-   "title": "Spotify Premium 個人方案免費試用 3 個月",
-   "desc": "限未曾試用過 Premium 的新用戶，前 3 個月 0 元，後續每月 168 元，可隨時取消。",
+   "title": "Premium 個人方案免費試用 3 個月",
+   "desc": "未曾體驗過 Premium 的新用戶可享前 3 個月免費，之後每月 168 元。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -5235,9 +4411,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto",
-   "item": "Premium個人方案3個月"
+   "item": "Spotify Premium"
   },
   {
    "id": "09f1a62965",
@@ -5257,11 +4433,11 @@
    "origin": "demo"
   },
   {
-   "id": "fc3abbfc88",
+   "id": "fb3f3bb510",
    "store": "spotify",
    "type": "trial",
-   "title": "Spotify Premium 學生方案首月免費試用",
-   "desc": "限通過認證之大專院校學生且未曾試用者，首月 0 元，後續每月 88 元，可隨時取消。",
+   "title": "Premium 學生方案免費試用 1 個月",
+   "desc": "經驗證的高教機構學生可免費試用 1 個月，之後每月 88 元。",
    "start": null,
    "end": null,
    "aud": [
@@ -5272,9 +4448,49 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
+   "checked_at": "2026-12-07T11:37:25+08:00",
    "origin": "auto",
-   "item": "Premium學生方案1個月"
+   "item": "Spotify 學生方案"
+  },
+  {
+   "id": "9f10d86cda",
+   "store": "spotify",
+   "type": "plan",
+   "title": "Premium Duo 雙人方案",
+   "desc": "適合同住伴侶使用，提供 2 個獨立帳戶，每月 228 元。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "family"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.spotify.com/tw/premium/",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "price": 228,
+   "item": "Premium 雙人帳戶"
+  },
+  {
+   "id": "6a3d0fd34c",
+   "store": "spotify",
+   "type": "plan",
+   "title": "Premium Family 家庭方案",
+   "desc": "最多可供 6 名同住家人使用，具備家長監護功能，每月 298 元。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "family"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.spotify.com/tw/premium/",
+   "redeem_url": "",
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "price": 298,
+   "item": "Premium 家庭帳戶"
   },
   {
    "id": "046a717275",
@@ -6784,40 +6000,25 @@
    "origin": "demo"
   },
   {
-   "id": "628aebf252",
+   "id": "2c0c23c40f",
    "store": "yt",
    "type": "plan",
-   "title": "YouTube Premium 學生方案折扣",
-   "desc": "經SheerID驗證的高等教育在校生，可以學生專屬折扣價訂閱，每年重新驗證可享最長4年優惠。",
+   "title": "YouTube 學生優惠訂閱方案",
+   "desc": "經 SheerID 驗證在學資格的高等教育學生，可申請 YouTube Premium 與 Music Premium 學生折扣方案。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
-   "code": "",
-   "source": "https://support.google.com/youtube/answer/9158808",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "c4e032323f",
-   "store": "yt",
-   "type": "plan",
-   "title": "YouTube Music 學生方案折扣",
-   "desc": "通過SheerID學生資格認證的大專院校學生，享有折扣費率訂閱音樂串流會員，最長可享4年折扣。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
+   "cond": [
+    "member"
    ],
-   "cond": [],
    "code": "",
    "source": "https://support.google.com/youtube/answer/9158808",
    "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-07T11:37:25+08:00",
+   "origin": "auto",
+   "item": "YouTube 學生方案"
   }
  ],
  "settings": {
