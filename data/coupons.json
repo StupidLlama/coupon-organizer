@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:47:30+08:00",
+ "updated_at": "2026-12-09T14:57:03+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -743,43 +743,69 @@
    "origin": "demo"
   },
   {
-   "id": "5fbc82ebcc",
+   "id": "0a66904bc6",
    "store": "claude",
-   "type": "sale",
-   "title": "Pro方案年繳優惠",
-   "desc": "Pro方案採年繳訂閱可享折扣，每月平均 17 美元（一次付清 200 美元），相較月繳更划算",
+   "type": "plan",
+   "title": "Claude Pro 年繳訂閱優惠",
+   "desc": "選擇年繳方案享每月 17 美元優惠價，需預付整年 200 美元，月繳則為每月 20 美元。",
    "start": null,
    "end": null,
    "aud": [],
-   "cond": [],
+   "cond": [
+    "bundle"
+   ],
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "7ca107af7a",
+   "id": "2892c4801e",
    "store": "claude",
-   "type": "sale",
-   "title": "批次處理省 50%",
-   "desc": "使用批次處理功能可節省 50% 的費用",
+   "type": "plan",
+   "title": "Claude Team 標準版席位年繳優惠",
+   "desc": "團隊方案標準席位採年繳計費享每席每月 20 美元，若採月繳則為每席每月 25 美元。",
    "start": null,
    "end": null,
-   "aud": [],
-   "cond": [],
+   "aud": [
+    "startup"
+   ],
+   "cond": [
+    "bundle"
+   ],
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "0e9c53d101",
+   "id": "af423a1f60",
    "store": "claude",
-   "type": "event",
-   "title": "程式碼執行每日免費時數",
-   "desc": "每個組織每天享有 50 小時的免費程式碼執行使用時數",
+   "type": "plan",
+   "title": "Claude Team 高級版席位年繳優惠",
+   "desc": "團隊方案高級席位採年繳計費享每席每月 100 美元，若採月繳則為每席每月 125 美元。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "startup"
+   ],
+   "cond": [
+    "bundle"
+   ],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "ed3586c0b5",
+   "store": "claude",
+   "type": "sale",
+   "title": "Claude API 批次處理半價優惠",
+   "desc": "使用 Batch processing 批次處理非即時非同步工作負載，可享代碼處理費用 50% 折扣。",
    "start": null,
    "end": null,
    "aud": [],
@@ -787,7 +813,25 @@
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "835fa4ddf3",
+   "store": "claude",
+   "type": "plan",
+   "title": "大專院校專用方案折扣優惠",
+   "desc": "專為大學等高等教育機構提供全校性訂閱方案，學生與教職員均可享專屬優惠折扣費率。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
@@ -972,79 +1016,6 @@
    "item": "洗衣機"
   },
   {
-   "id": "0116347edd",
-   "store": "fami",
-   "type": "sale",
-   "title": "全家茶葉蛋搭配咖啡優惠組合",
-   "desc": "購買兩顆茶葉蛋搭配小杯熱美式享39元組合價，搭熱拿鐵49元。",
-   "start": null,
-   "end": "2026-12-08",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362621",
-   "redeem_url": "",
-   "checked_at": "2026-11-26T12:26:06+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast"
-   ],
-   "price": 39,
-   "item": "2顆茶葉蛋＋小杯熱美式",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "2e87272cda",
-   "store": "fami",
-   "type": "sale",
-   "title": "限時５天指定飲品冰品買一送一",
-   "desc": "推出指定氣泡茶、紅豆薏仁水、可樂、曠世奇派雪糕及泡麵等多款指定商品買一送一。",
-   "start": "2026-12-04",
-   "end": "2026-12-08",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362789",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "snack",
-    "dinner",
-    "late",
-    "drink"
-   ],
-   "item": "指定飲料冰品泡麵",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "e748fdddb8",
-   "store": "fami",
-   "type": "sale",
-   "title": "Fami!ce霜淇淋享第２支６元",
-   "desc": "至指定門市購買Fami!ce霜淇淋享第２支６元優惠，２支折後只需５５元。",
-   "start": "2026-12-04",
-   "end": "2026-12-08",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362789",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "price": 55,
-   "item": "Fami!ce霜淇淋２支",
-   "via": "食尚玩家"
-  },
-  {
    "id": "63c7818c48",
    "store": "fami",
    "type": "sale",
@@ -1087,11 +1058,11 @@
    "origin": "demo"
   },
   {
-   "id": "7c00b82303",
+   "id": "0ea1c22342",
    "store": "github",
-   "type": "event",
-   "title": "Name.com 免費網域",
-   "desc": "學生可在指定網域副檔名免費建立專案",
+   "type": "plan",
+   "title": "GitHub 學生專屬免費 GitHub Pro",
+   "desc": "具備學生身分期間，可免費享有 GitHub Pro 會員權限。",
    "start": null,
    "end": null,
    "aud": [
@@ -1101,15 +1072,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "d5ed654538",
+   "id": "920861a3f3",
    "store": "github",
-   "type": "event",
-   "title": "Microsoft Azure 學生雲端額度",
-   "desc": "18歲以上學生免費享有25項以上雲端服務與100美元額度",
+   "type": "plan",
+   "title": "GitHub Copilot 學生免費方案",
+   "desc": "通過學生認證即可免費使用 Copilot，享無限次程式碼自動補全及 AI 額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -1119,15 +1090,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "fc2088a31e",
+   "id": "f39d1c3ec4",
    "store": "github",
-   "type": "event",
-   "title": "Namecheap 網域與憑證優惠",
-   "desc": "學生可享1年.me網域與1年免費SSL憑證",
+   "type": "plan",
+   "title": "JetBrains 開發工具學生免費訂閱",
+   "desc": "學生可免費申請 JetBrains 專業 IDE 訂閱方案，且每年可續約。",
    "start": null,
    "end": null,
    "aud": [
@@ -1137,15 +1108,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "ad71faed9c",
+   "id": "0b38aff72c",
    "store": "github",
-   "type": "event",
-   "title": ".TECH免費網域",
-   "desc": "學生可免費獲得1年標準.TECH網域",
+   "type": "trial",
+   "title": "Microsoft Azure 學生免費額度與服務",
+   "desc": "18 歲以上學生免信用卡即可使用 25 項以上雲端服務，並贈 100 美元抵用金。",
    "start": null,
    "end": null,
    "aud": [
@@ -1155,15 +1126,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "5fa9dd7f9c",
+   "id": "c271c0d26f",
    "store": "github",
-   "type": "event",
-   "title": "GitHub Pro 學生免費",
-   "desc": "學生身份期間免費使用GitHub Pro",
+   "type": "trial",
+   "title": "1Password 密碼管理器免費 2 年",
+   "desc": "學生可免費享有 2 年 1Password 服務，包含開發者專用工具。",
    "start": null,
    "end": null,
    "aud": [
@@ -1173,15 +1144,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "c655aeac31",
+   "id": "d72f87aac1",
    "store": "github",
-   "type": "event",
-   "title": "Microsoft 365 學生方案",
-   "desc": "學生可免費或折扣取得AI生產力App與1TB雲端空間",
+   "type": "plan",
+   "title": "Notion 教育方案加贈 AI 功能",
+   "desc": "提供 Notion Education 方案權限，包含協作分享與額外 AI 回覆額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -1191,15 +1162,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "99233b2fd2",
+   "id": "06ae475502",
    "store": "github",
-   "type": "event",
-   "title": "Notion 教育版優惠",
-   "desc": "享有Notion教育版方案及額外AI回覆權限",
+   "type": "trial",
+   "title": "DataCamp 數據課程免費體驗 3 個月",
+   "desc": "使用 GitHub 學生帳號註冊 DataCamp 訂閱，可享 3 個月免費全站學習。",
    "start": null,
    "end": null,
    "aud": [
@@ -1209,15 +1180,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "cffa7f07cb",
+   "id": "e0011f317f",
    "store": "github",
-   "type": "event",
-   "title": "Heroku 開發者額度",
-   "desc": "享有每月13美元額度，為期24個月",
+   "type": "trial",
+   "title": "FrontendMasters 前端課程免費 6 個月",
+   "desc": "學生可免費暢看 6 個月所有前端開發與 JavaScript 深度課程及工作坊。",
    "start": null,
    "end": null,
    "aud": [
@@ -1227,15 +1198,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "f2ce34ea28",
+   "id": "2a5aeee7b6",
    "store": "github",
-   "type": "event",
-   "title": "GitHub Copilot 學生版",
-   "desc": "已驗證學生可免費使用Copilot AI輔助程式碼編寫",
+   "type": "sale",
+   "title": "Heroku 雲端平台每月 13 美元抵用金",
+   "desc": "提供長達 24 個月、每月 13 美元的雲端服務抵用額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -1245,15 +1216,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "245f3f53e4",
+   "id": "500cb7ee74",
    "store": "github",
-   "type": "event",
-   "title": "DataCamp 3個月免費",
-   "desc": "透過GitHub帳號註冊訂閱可享3個月免費存取",
+   "type": "sale",
+   "title": "Namecheap 免費 .me 網域與 SSL 憑證",
+   "desc": "學生可享 1 年免費 .me 頂級網域名稱註冊及 1 年免費 SSL 安全憑證。",
    "start": null,
    "end": null,
    "aud": [
@@ -1263,15 +1234,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "5f0c24ab77",
+   "id": "acb770bb43",
    "store": "github",
-   "type": "event",
-   "title": "JetBrains 學生免費訂閱",
-   "desc": "提供學生免費的專業IDEs訂閱，每年可續約",
+   "type": "sale",
+   "title": ".TECH 網域免費使用 1 年",
+   "desc": "學生可免費註冊 1 個標準 .TECH 網域名稱，首年免費。",
    "start": null,
    "end": null,
    "aud": [
@@ -1281,15 +1252,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "da53a7688d",
+   "id": "d52d8aeb26",
    "store": "github",
-   "type": "event",
-   "title": "Boot.dev 3個月完整會員",
-   "desc": "享有3個月Boot.dev互動課程完整存取權限",
+   "type": "trial",
+   "title": "Boot.dev 後端學習會員免費 3 個月",
+   "desc": "後端與 DevOps 互動式教學平台，學生可享 3 個月完整會員資格。",
    "start": null,
    "end": null,
    "aud": [
@@ -1299,15 +1270,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "4e4a311064",
+   "id": "5c0ee8a710",
    "store": "github",
-   "type": "event",
-   "title": "1Password 密碼管理免費",
-   "desc": "免費使用2年1Password與開發者工具",
+   "type": "trial",
+   "title": "Datadog 專業監控方案免費 2 年",
+   "desc": "免費提供 2 年 Pro 帳戶權限，最多可監控 10 台伺服器。",
    "start": null,
    "end": null,
    "aud": [
@@ -1317,15 +1288,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "ef1208e027",
+   "id": "e0d6157b1c",
    "store": "github",
-   "type": "event",
-   "title": "MongoDB 雲端資料庫額度",
-   "desc": "享有50美元Atlas額度與免費認證課程",
+   "type": "trial",
+   "title": "Educative 免費 6 個月與購課 7 折",
+   "desc": "免費存取超過 70 門程式課程 6 個月，後續購買訂閱方案再享 7 折。",
    "start": null,
    "end": null,
    "aud": [
@@ -1335,15 +1306,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "5a38e23678",
+   "id": "cbc453a086",
    "store": "github",
-   "type": "event",
-   "title": "Termius Pro 學生免費",
-   "desc": "學生期間免費使用Termius Pro與Team所有功能",
+   "type": "plan",
+   "title": "Termius Pro 終端機工具學生免費",
+   "desc": "在校學生可免費使用 Termius Pro 與 Team 方案的所有進階連線功能。",
    "start": null,
    "end": null,
    "aud": [
@@ -1353,15 +1324,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "2156912508",
+   "id": "170dbaa9ff",
    "store": "github",
-   "type": "event",
-   "title": "Datadog 伺服器監控免費",
-   "desc": "免費使用Pro專業版帳號包含10台伺服器2年",
+   "type": "sale",
+   "title": "MongoDB Atlas 抵用金與免費認證",
+   "desc": "贈送 50 美元雲端抵用金，並可免費參與價值 150 美元的官方認證考試。",
    "start": null,
    "end": null,
    "aud": [
@@ -1371,15 +1342,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "1ef5304091",
+   "id": "d9afdd818f",
    "store": "github",
-   "type": "event",
-   "title": "Testmail 學生方案免費",
-   "desc": "學生期間免費使用Essential方案",
+   "type": "plan",
+   "title": "Clerk 身分驗證 Pro 方案學生免費",
+   "desc": "學生身分期間可免費使用 Clerk Pro 方案，快速打造使用者登入與認證。",
    "start": null,
    "end": null,
    "aud": [
@@ -1389,15 +1360,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "a87e2f9f2f",
+   "id": "a835d3020f",
    "store": "github",
-   "type": "event",
-   "title": "Educative 課程免費與折扣",
-   "desc": "享有6個月70多門實用課程免費，且訂閱享有30%折扣",
+   "type": "trial",
+   "title": "Codédex Club 會員免費 1 個月",
+   "desc": "通過學生認證即可免費獲得 1 個月 Codédex Club 高級程式學習會員。",
    "start": null,
    "end": null,
    "aud": [
@@ -1407,15 +1378,15 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "8255024830",
+   "id": "c9d1f38903",
    "store": "github",
-   "type": "event",
-   "title": "Microsoft Azure 青少年版",
-   "desc": "13至17歲學生可免費使用指定Azure服務",
+   "type": "sale",
+   "title": "Name.com 指定網域名稱免費申請",
+   "desc": "提供 .live、.studio、.software 等逾 25 種後綴免費網域供專案使用。",
    "start": null,
    "end": null,
    "aud": [
@@ -1425,133 +1396,7 @@
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "444c039467",
-   "store": "github",
-   "type": "event",
-   "title": "Codedex Club 1個月免費",
-   "desc": "已驗證學生可免費獲得1個月高階會員",
-   "start": "2024-11-01",
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "b02f9a480c",
-   "store": "github",
-   "type": "event",
-   "title": "GitHub Pages 無限專案網站",
-   "desc": "每個帳號可獲得一個網站與無限專案網站",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "a3c14d8748",
-   "store": "github",
-   "type": "event",
-   "title": "GitHub Codespaces Pro免費",
-   "desc": "免費享有Pro等級的Codespaces開發環境存取權",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "f37ace5123",
-   "store": "github",
-   "type": "event",
-   "title": "Clerk Pro 學生免費",
-   "desc": "學生期間免費使用Pro專業版方案",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "f85c99dc67",
-   "store": "github",
-   "type": "event",
-   "title": "FrontendMasters 6個月免費",
-   "desc": "免費享有6個月所有課程與工作坊存取權",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "dbc406ec57",
-   "store": "github",
-   "type": "event",
-   "title": "Visual Studio Dev Essentials",
-   "desc": "免費獲得開發工具、雲端服務與首月200美元額度",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "038072cae5",
-   "store": "github",
-   "type": "event",
-   "title": "Stripe 交易費抵免額度",
-   "desc": "獲得25美元Stripe額度來折抵產品手續費",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
@@ -1868,7 +1713,7 @@
    "store": "kkbox",
    "type": "plan",
    "title": "KKBOX 青年學生優惠方案",
-   "desc": "供 25 歲以下高中職與大專院校學生申請，需完成學生身分及學校信箱審核驗證。",
+   "desc": "高中職及25歲以下技專與大專院校在學學生，通過教育信箱及學生證審核可享專屬方案。",
    "start": null,
    "end": null,
    "aud": [
@@ -1880,7 +1725,7 @@
    "code": "",
    "source": "https://help.kkbox.com/tw/zh-tw/billing/pay-types/1847?p=kkbox",
    "redeem_url": "",
-   "checked_at": "2026-12-07T11:37:25+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto",
    "item": "KKBOX學生方案"
   },
@@ -2354,58 +2199,76 @@
    "via": "好康情報誌"
   },
   {
-   "id": "5564be2132",
+   "id": "8f70293f05",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 個人版免費試用",
-   "desc": "新用戶可享 Microsoft 365 個人版免費試用 1 個月",
+   "title": "Microsoft 365 個人版 免費試用 1 個月",
+   "desc": "訂閱個人版方案可免費試用 1 個月，含 Copilot、生產力工具及 1 TB 雲端空間，期滿自動續訂。",
    "start": null,
    "end": null,
-   "aud": [
-    "newbie"
-   ],
+   "aud": [],
    "cond": [],
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "個人版試用1個月"
   },
   {
-   "id": "fb5ff57f42",
+   "id": "bf41ff3467",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 家用版免費試用",
-   "desc": "新用戶可享 Microsoft 365 家用版免費試用 1 個月",
+   "title": "Microsoft 365 家用版 免費試用 1 個月",
+   "desc": "適合最多 6 人共用，享 1 個月免費試用及 2 TB 雲端空間，期滿將依原價自動續訂。",
    "start": null,
    "end": null,
    "aud": [
-    "newbie",
     "family"
    ],
    "cond": [],
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "家用版試用1個月"
   },
   {
-   "id": "4b9c1845be",
+   "id": "f025c2e1a4",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 進階版免費試用",
-   "desc": "新用戶可享 Microsoft 365 進階版免費試用 1 個月",
+   "title": "Microsoft 365 進階版 免費試用 1 個月",
+   "desc": "訂閱進階版可享 1 個月免費試用，提供廣泛的 Copilot AI 功能及各項生產力工具。",
    "start": null,
    "end": null,
    "aud": [
-    "newbie"
+    "family"
    ],
    "cond": [],
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "進階版試用1個月"
+  },
+  {
+   "id": "b3c96ca91e",
+   "store": "ms365",
+   "type": "plan",
+   "title": "大專院校學生專屬 Microsoft 365 優惠",
+   "desc": "針對大專院校學生提供 Microsoft 365 專屬優惠方案與生產力工具，需至專頁查看詳情。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
+   "redeem_url": "",
+   "checked_at": "2026-12-09T14:57:03+08:00",
    "origin": "auto"
   },
   {
@@ -2589,11 +2452,11 @@
    "origin": "demo"
   },
   {
-   "id": "8e4b055113",
+   "id": "de71aaceee",
    "store": "notion",
    "type": "plan",
-   "title": "Notion 教育方案免費使用",
-   "desc": "認可大專院校的學生與教師使用學校信箱驗證，即可免費升級 Notion 教育方案。需每年重新驗證。",
+   "title": "個人學生與教職員免費教育方案",
+   "desc": "經認可大專院校師生以學校信箱登入，即可免費享有個人教育方案，具備10GB容量與30天歷史紀錄。",
    "start": null,
    "end": null,
    "aud": [
@@ -2603,15 +2466,16 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "個人教育方案"
   },
   {
-   "id": "f3df655dfb",
+   "id": "b8bd70d861",
    "store": "notion",
    "type": "plan",
-   "title": "學生組織 Notion 教育方案免費",
-   "desc": "經認可且符合資格的學生自治組織或社團，可申請免費使用 Notion 教育方案，提供多成員協作。",
+   "title": "學生社團組織免費教育方案",
+   "desc": "經認可大專院校的學生組織提出申請並通過審核，即可免費讓多位成員協作使用教育方案工作區。",
    "start": null,
    "end": null,
    "aud": [
@@ -2621,15 +2485,16 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "學生組織方案"
   },
   {
-   "id": "7c36a34dbf",
+   "id": "f77f14a44b",
    "store": "notion",
    "type": "trial",
-   "title": "新創企業 Notion 商業方案免費試用",
-   "desc": "符合資格的新創公司可免費獲得 1 至 6 個月的 Notion 商業方案與每月 AI 額度，限未付費過的新用戶。",
+   "title": "新創公司免費試用 Business 方案最高6個月",
+   "desc": "符合資格的未付費新創用戶申請通過，即可免費享有1至6個月 Business 方案與每月AI額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -2640,8 +2505,9 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "商業方案試用"
   },
   {
    "id": "bd4aa5329c",
@@ -3962,27 +3828,6 @@
    "via": "食尚玩家"
   },
   {
-   "id": "7c5e19f6e3",
-   "store": "s711",
-   "type": "event",
-   "title": "7-11購買CITY CAFE特大杯送餅乾",
-   "desc": "自2025-08-20起購買特大杯濃萃系列或厚乳拿鐵，即贈吉伊卡哇糖霜餅乾，送完為止。",
-   "start": "2025-08-20",
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.beauty321.com/post/69050?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
-   "redeem_url": "",
-   "checked_at": "2026-12-01T18:55:45+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "item": "吉伊卡哇糖霜餅乾",
-   "via": "美麗佳人"
-  },
-  {
    "id": "c619d0274e",
    "store": "s711",
    "type": "sale",
@@ -4662,11 +4507,11 @@
    "origin": "auto"
   },
   {
-   "id": "3fac9deafd",
+   "id": "0eab0851f9",
    "store": "spotify",
    "type": "trial",
-   "title": "個人方案試用 3 個月 $0",
-   "desc": "僅限未曾試用 Premium 的個人用戶，前三個月免費，之後每月 168 元。",
+   "title": "Spotify 個人方案免費試用 3 個月",
+   "desc": "未曾試用過 Premium 的新用戶享首 3 個月免費，期滿後每月 168 元，可隨時取消。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -4676,8 +4521,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "個人方案試用3個月"
   },
   {
    "id": "09f1a62965",
@@ -4697,11 +4543,11 @@
    "origin": "demo"
   },
   {
-   "id": "5946030adc",
+   "id": "a64b7a5a15",
    "store": "spotify",
    "type": "trial",
-   "title": "學生方案試用 1 個月 $0",
-   "desc": "僅限符合資格的高教機構學生且未試用過的使用者，首月免費，之後每月 88 元。",
+   "title": "Spotify 學生方案免費試用 1 個月",
+   "desc": "認證大專院校學生且未曾試用 Premium 者，可享首月免費，期滿後每月 88 元。",
    "start": null,
    "end": null,
    "aud": [
@@ -4712,8 +4558,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto",
+   "item": "學生方案試用1個月"
   },
   {
    "id": "72c8ff2e29",
@@ -6976,7 +6823,7 @@
    "store": "yt",
    "type": "plan",
    "title": "YouTube Premium 學生方案",
-   "desc": "每年需重新驗證學生身分。",
+   "desc": "通過SheerID驗證的大專院校在學學生，可以學生折扣費率訂閱，優惠期最多連續4年。",
    "start": null,
    "end": null,
    "aud": [
@@ -6984,30 +6831,28 @@
    ],
    "cond": [],
    "code": "",
-   "source": "",
-   "checked_at": "2026-10-28T20:45:00+08:00",
-   "origin": "demo"
+   "source": "https://support.google.com/youtube/answer/9158808",
+   "redeem_url": "",
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "2c0c23c40f",
+   "id": "72765a9096",
    "store": "yt",
    "type": "plan",
-   "title": "YouTube 學生優惠訂閱方案",
-   "desc": "經 SheerID 驗證在學資格的高等教育學生，可申請 YouTube Premium 與 Music Premium 學生折扣方案。",
+   "title": "YouTube Music Premium 學生方案",
+   "desc": "符合資格之高等教育機構在學生，經身分認證後享音樂串流折扣費率，每年須重新驗證。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://support.google.com/youtube/answer/9158808",
    "redeem_url": "",
-   "checked_at": "2026-12-07T11:37:25+08:00",
-   "origin": "auto",
-   "item": "YouTube 學生方案"
+   "checked_at": "2026-12-09T14:57:03+08:00",
+   "origin": "auto"
   }
  ],
  "settings": {
