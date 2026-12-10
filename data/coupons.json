@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T14:57:03+08:00",
+ "updated_at": "2026-12-10T18:26:32+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -743,69 +743,11 @@
    "origin": "demo"
   },
   {
-   "id": "0a66904bc6",
-   "store": "claude",
-   "type": "plan",
-   "title": "Claude Pro 年繳訂閱優惠",
-   "desc": "選擇年繳方案享每月 17 美元優惠價，需預付整年 200 美元，月繳則為每月 20 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "2892c4801e",
-   "store": "claude",
-   "type": "plan",
-   "title": "Claude Team 標準版席位年繳優惠",
-   "desc": "團隊方案標準席位採年繳計費享每席每月 20 美元，若採月繳則為每席每月 25 美元。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "startup"
-   ],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "af423a1f60",
-   "store": "claude",
-   "type": "plan",
-   "title": "Claude Team 高級版席位年繳優惠",
-   "desc": "團隊方案高級席位採年繳計費享每席每月 100 美元，若採月繳則為每席每月 125 美元。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "startup"
-   ],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "ed3586c0b5",
+   "id": "6ce2a96b5f",
    "store": "claude",
    "type": "sale",
-   "title": "Claude API 批次處理半價優惠",
-   "desc": "使用 Batch processing 批次處理非即時非同步工作負載，可享代碼處理費用 50% 折扣。",
+   "title": "使用批次處理節省 50%",
+   "desc": "採用批次處理非同步工作負載可享 50% 折扣優惠",
    "start": null,
    "end": null,
    "aud": [],
@@ -813,25 +755,7 @@
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "835fa4ddf3",
-   "store": "claude",
-   "type": "plan",
-   "title": "大專院校專用方案折扣優惠",
-   "desc": "專為大學等高等教育機構提供全校性訂閱方案，學生與教職員均可享專屬優惠折扣費率。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
+   "checked_at": "2026-12-10T18:26:32+08:00",
    "origin": "auto"
   },
   {
@@ -1502,6 +1426,29 @@
    "via": "食尚玩家"
   },
   {
+   "id": "cbbf573611",
+   "store": "kebuke",
+   "type": "sale",
+   "title": "可不可熟成紅茶指定品項買一送一",
+   "desc": "透過Uber Eats訂購胭脂紅茶、春芽奶茶、熟成奶茶享同品項買一送一",
+   "start": null,
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362862",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定奶茶紅茶",
+   "via": "食尚玩家"
+  },
+  {
    "id": "89096d43ca",
    "store": "kebuke",
    "type": "sale",
@@ -1542,6 +1489,83 @@
    "meal": [
     "snack",
     "lunch"
+   ],
+   "price": 12,
+   "item": "原味蛋撻",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "fa08dab6d1",
+   "store": "kfc",
+   "type": "sale",
+   "title": "原味蛋撻 12 元",
+   "desc": "使用 PK 雙饗卡 App 於指定時間限量搶購優惠價。",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 12,
+   "item": "原味蛋撻",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "bd215c5ba4",
+   "store": "kfc",
+   "type": "sale",
+   "title": "青花椒 XL 套餐 121 元",
+   "desc": "於 PK 雙饗卡 App 上午 10 點搶購青花椒系列 XL 餐。",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 121,
+   "item": "青花椒 XL 套餐",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "c08df4c118",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "肯德基原味蛋撻12元",
+   "desc": "透過PK雙饗卡APP限量搶購原味蛋撻12元、青花椒咔啦雞腿堡XL餐121元",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362884",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack",
+    "lunch",
+    "dinner"
    ],
    "price": 12,
    "item": "原味蛋撻",
@@ -1614,6 +1638,210 @@
    ],
    "price": 95,
    "item": "咔啦雞腿堡等雙堡",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "b0bbdab159",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "咔啦雞腿堡加原味脆雞堡 95 元",
+   "desc": "輸入優惠代碼享咔啦雞腿堡與原味脆雞堡雙堡優惠價。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50566",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 95,
+   "item": "咔啦雞腿堡＋原味脆雞堡",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "ac962bb465",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "花生雙堡組合 127 元",
+   "desc": "輸入優惠代碼享花生熔岩咔啦雞腿堡與花生脆雞堡組合價。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50567",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 127,
+   "item": "花生雙堡組合",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "0e1ed0d133",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "6 塊咔啦脆雞加可樂 299 元",
+   "desc": "輸入優惠代碼享 6 塊咔啦脆雞與 2 杯可樂組合價。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50478",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 299,
+   "item": "6塊咔啦脆雞＋2杯可樂",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "053562a472",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "6 塊無骨雞腿霸加可樂沾醬 299 元",
+   "desc": "輸入優惠代碼享 6 塊無骨雞腿霸、2 杯可樂及沾醬。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50527",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 299,
+   "item": "6塊無骨雞腿霸＋2杯可樂",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "fa104c0563",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "小份香酥脆薯買一送一",
+   "desc": "輸入優惠代碼即可享小份香酥脆薯買一送一優惠。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50517",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 41,
+   "item": "小份香酥脆薯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "88b15a465a",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "薯餅買一送一",
+   "desc": "輸入優惠代碼即可享薯餅買一送一優惠。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50518",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "snack"
+   ],
+   "price": 40,
+   "item": "薯餅",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "dbd4ee5b1b",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "雙色轉轉 QQ 球買一送一",
+   "desc": "輸入優惠代碼即可享雙色轉轉 QQ 球買一送一。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50446",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 59,
+   "item": "雙色轉轉 QQ 球",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "715d33a86e",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "中杯百事可樂買一送一",
+   "desc": "輸入優惠代碼即可享中杯百事可樂買一送一。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "50521",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 38,
+   "item": "中杯百事可樂",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "90961bf4a9",
+   "store": "kfc",
+   "type": "sale",
+   "title": "肯德基雙堡95元起",
+   "desc": "咔啦雞腿堡加原味脆雞堡2個95元，六塊經典桶299元",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362884",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 95,
+   "item": "咔啦雞腿堡加原味脆雞堡",
    "via": "食尚玩家"
   },
   {
@@ -1713,21 +1941,18 @@
    "store": "kkbox",
    "type": "plan",
    "title": "KKBOX 青年學生優惠方案",
-   "desc": "高中職及25歲以下技專與大專院校在學學生，通過教育信箱及學生證審核可享專屬方案。",
+   "desc": "符合資格的高中職與大專院校學生可享專屬學生優惠方案",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://help.kkbox.com/tw/zh-tw/billing/pay-types/1847?p=kkbox",
    "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto",
-   "item": "KKBOX學生方案"
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "auto"
   },
   {
    "id": "382b411d50",
@@ -1751,6 +1976,82 @@
     "drink"
    ],
    "item": "奶茶"
+  },
+  {
+   "id": "6b26e37664",
+   "store": "laya",
+   "type": "sale",
+   "title": "拉亞漢堡天空の抹茶APP優惠",
+   "desc": "透過APP點餐線上支付滿200元且包含聯名餐點可抽日本靜岡之旅，並享APP獨家優惠價",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "app",
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.beauty321.com/post/66493?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "dinner"
+   ],
+   "price": 200,
+   "item": "天空抹茶聯名餐點",
+   "via": "美麗佳人"
+  },
+  {
+   "id": "50f6632295",
+   "store": "laya",
+   "type": "sale",
+   "title": "foodpanda拉亞漢堡抹茶75折",
+   "desc": "透過foodpanda點購抹茶聯名系列套餐享75折優惠",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.beauty321.com/post/66493?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "dinner"
+   ],
+   "item": "抹茶聯名系列套餐",
+   "via": "美麗佳人"
+  },
+  {
+   "id": "124733073f",
+   "store": "laya",
+   "type": "sale",
+   "title": "Uber Eats拉亞漢堡抹茶8折",
+   "desc": "透過Uber Eats點購抹茶聯名系列享8折優惠",
+   "start": "2025-03-04",
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.beauty321.com/post/66493?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "dinner"
+   ],
+   "item": "抹茶聯名系列",
+   "via": "美麗佳人"
   },
   {
    "id": "fcc2f3c1ee",
@@ -2072,6 +2373,220 @@
    "item": "濾掛浸泡咖啡盒裝 5 折"
   },
   {
+   "id": "19b4f54f5b",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "蛋捲冰淇淋買一送一",
+   "desc": "開啟麥當勞 App 領取優惠券即可使用買一送一。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "item": "蛋捲冰淇淋",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "df3f858e95",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "買早餐套餐送薯餅",
+   "desc": "使用麥當勞 App 領券，購買早餐套餐即免費送薯餅。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast"
+   ],
+   "item": "早餐套餐送薯餅",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "b1fc3683f0",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "買超值全餐送蘋果派",
+   "desc": "使用麥當勞 App 領券，購買超值全餐即免費送蘋果派。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "超值全餐送蘋果派",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "7f4eeea451",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "買超值全餐送小杯玉米湯",
+   "desc": "使用麥當勞 App 領券，購買超值全餐即送小杯玉米湯。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "超值全餐送小杯玉米湯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "76e707d7ae",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "手機點餐滿 200 送 4 塊麥克雞塊",
+   "desc": "使用 App 手機點餐滿 200 元送 4 塊麥克雞塊。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "4塊麥克雞塊",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "ed433720bf",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞蛋捲冰淇淋買一送一",
+   "desc": "使用麥當勞APP領券享蛋捲冰淇淋買一送一，指定超值全餐送點心",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362884",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 18,
+   "item": "蛋捲冰淇淋",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "d240bae040",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "買霸牛堡套餐送 4 塊麥克雞塊",
+   "desc": "憑 App 優惠券購買霸牛堡套餐，即贈 4 塊麥克雞塊。",
+   "start": null,
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "霸牛堡套餐送麥克雞塊",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "394f36c02c",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "指定中杯飲品買一送一",
+   "desc": "憑 App 優惠券享中杯可樂、雪碧或檸檬紅茶買一送一。",
+   "start": null,
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定中杯飲品",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "72399f242c",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "歡樂送首購限定中薯買一送一",
+   "desc": "歡樂送新用戶可憑 App 優惠券享有中薯買一送一。",
+   "start": null,
+   "end": "2026-12-26",
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "item": "中薯",
+   "via": "蘋果仁"
+  },
+  {
    "id": "7db847727d",
    "store": "mcd",
    "type": "coupon",
@@ -2115,6 +2630,31 @@
    "source": "https://supertaste.tvbs.com.tw/pack/362812",
    "redeem_url": "",
    "checked_at": "2026-12-08T15:47:30+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast"
+   ],
+   "price": 79,
+   "item": "經典蛋堡套餐",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "61f79b9617",
+   "store": "mos",
+   "type": "coupon",
+   "title": "摩斯漢堡早餐套餐79元",
+   "desc": "透過APP或自助點餐機輸入優惠碼享經典蛋堡加薯餅及紅茶79元",
+   "start": "2026-12-09",
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "app",
+    "store"
+   ],
+   "code": "122509",
+   "source": "https://supertaste.tvbs.com.tw/pack/362884",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
    "origin": "tip",
    "meal": [
     "breakfast"
@@ -2272,22 +2812,22 @@
    "origin": "auto"
   },
   {
-   "id": "cda06ce9ee",
+   "id": "6e1c3e6510",
    "store": "myvideo",
    "type": "event",
-   "title": "蜘蛛人搶先版海報補發",
-   "desc": "購買蜘蛛人搶先版之用戶若尚未收到海報或需補發，請於2026/12/31前透過App客服中心申請。",
-   "start": "2026-12-02",
-   "end": "2026-12-31",
+   "title": "幸運抽抽樂活動延長",
+   "desc": "付費會員至App首頁參與抽獎，每日限1次，每月最多30次，可隨機獲得看片金",
+   "start": null,
+   "end": "2027-03-31",
    "aud": [],
    "cond": [
-    "app",
-    "member"
+    "member",
+    "app"
    ],
    "code": "",
    "source": "https://www.myvideo.net.tw/TWM_Video/Portal/servlet_announce.jsp",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-10T18:26:32+08:00",
    "origin": "auto"
   },
   {
@@ -2554,6 +3094,109 @@
    "via": "食尚玩家"
   },
   {
+   "id": "44b98fef68",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "個人比薩 12 元",
+   "desc": "於 PK 雙饗卡 App 上午 10 點限量搶購個人比薩。",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 12,
+   "item": "個人比薩",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "d95f84e61f",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "9 吋小比薩 121 元",
+   "desc": "於 PK 雙饗卡 App 上午 10 點限量搶購 9 吋小比薩。",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 121,
+   "item": "9吋小比薩",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "53b3fa1a9a",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "3 個 13 吋大比薩 612 元",
+   "desc": "於 PK 雙饗卡 App 上午 10 點限量搶購大比薩組合。",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 612,
+   "item": "3個13吋大比薩",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "459a17466d",
+   "store": "pizzahut",
+   "type": "coupon",
+   "title": "必勝客雙12個人比薩12元",
+   "desc": "透過PK雙饗卡APP限量搶購6吋個人鬆厚比薩12元、9吋小比薩121元",
+   "start": "2026-12-10",
+   "end": "2026-12-11",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362884",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 12,
+   "item": "6吋個人鬆厚比薩",
+   "via": "食尚玩家"
+  },
+  {
    "id": "ca7e12289f",
    "store": "pizzahut",
    "type": "sale",
@@ -2604,23 +3247,136 @@
    "store": "pizzahut",
    "type": "sale",
    "title": "必勝客大比薩199元起",
-   "desc": "指定13吋大比薩單點199元，另有德國芝心腸買一送一等優惠",
+   "desc": "3款指定13吋大比薩或起司焗烤千層麵特價199元",
    "start": null,
    "end": "2026-12-14",
    "aud": [],
    "cond": [],
    "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362812",
+   "source": "https://supertaste.tvbs.com.tw/pack/362884",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-10T18:26:32+08:00",
    "origin": "tip",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 199,
-   "item": "13吋大比薩",
+   "item": "指定13吋大比薩",
    "via": "食尚玩家"
+  },
+  {
+   "id": "440e67fe44",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "指定大比薩 199 元",
+   "desc": "活動期間指定口味大比薩特價 199 元。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 199,
+   "item": "指定大比薩",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "65548205c6",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "黃金玉米濃湯買一送一",
+   "desc": "活動期間享黃金玉米濃湯買一送一。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 49,
+   "item": "黃金玉米濃湯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "f30733e602",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "抹茶可可 QQ 球買一送一",
+   "desc": "活動期間享抹茶可可 QQ 球買一送一。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 69,
+   "item": "抹茶可可 QQ 球",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "28d3457681",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "青花椒烤雞買一送一",
+   "desc": "活動期間享青花椒烤雞 1 翅 1 腿買一送一。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack",
+    "dinner"
+   ],
+   "price": 69,
+   "item": "青花椒烤雞1翅1腿",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "d51f70e148",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "指定義大利麵或燉飯 99 元",
+   "desc": "活動期間指定義大利麵或燉飯享優惠價 99 元。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335167",
+   "redeem_url": "",
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 99,
+   "item": "指定義大利麵或燉飯",
+   "via": "蘋果仁"
   },
   {
    "id": "37e9096e76",
@@ -3870,27 +4626,6 @@
    "via": "食尚玩家"
   },
   {
-   "id": "9753d336d5",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星沁爽特大杯單一價99元",
-   "desc": "期間限定星沁爽指定品項特大杯享有單一優惠價99元",
-   "start": "2026-11-10",
-   "end": "2026-12-09",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-05T11:53:18+08:00",
-   "origin": "auto",
-   "meal": [
-    "drink"
-   ],
-   "price": 99,
-   "item": "星沁爽特大杯"
-  },
-  {
    "id": "0bb550262a",
    "store": "sbux",
    "type": "sale",
@@ -4507,11 +5242,11 @@
    "origin": "auto"
   },
   {
-   "id": "0eab0851f9",
+   "id": "44e79ed9f3",
    "store": "spotify",
    "type": "trial",
-   "title": "Spotify 個人方案免費試用 3 個月",
-   "desc": "未曾試用過 Premium 的新用戶享首 3 個月免費，期滿後每月 168 元，可隨時取消。",
+   "title": "個人方案免費試用 3 個月",
+   "desc": "僅限未曾試用 Premium 的使用者，前 3 個月免費，之後每月 168 元。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -4521,9 +5256,8 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto",
-   "item": "個人方案試用3個月"
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "auto"
   },
   {
    "id": "09f1a62965",
@@ -4543,11 +5277,11 @@
    "origin": "demo"
   },
   {
-   "id": "a64b7a5a15",
+   "id": "8ce042d3de",
    "store": "spotify",
    "type": "trial",
-   "title": "Spotify 學生方案免費試用 1 個月",
-   "desc": "認證大專院校學生且未曾試用 Premium 者，可享首月免費，期滿後每月 88 元。",
+   "title": "學生方案免費試用 1 個月",
+   "desc": "僅限就讀高教機構之學生且未曾試用 Premium 者，前 1 個月免費，之後每月 88 元。",
    "start": null,
    "end": null,
    "aud": [
@@ -4558,9 +5292,8 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto",
-   "item": "學生方案試用1個月"
+   "checked_at": "2026-12-10T18:26:32+08:00",
+   "origin": "auto"
   },
   {
    "id": "72c8ff2e29",
@@ -6819,11 +7552,11 @@
    "item": "超值套餐"
   },
   {
-   "id": "005ff63388",
+   "id": "2d77c8855a",
    "store": "yt",
    "type": "plan",
-   "title": "YouTube Premium 學生方案",
-   "desc": "通過SheerID驗證的大專院校在學學生，可以學生折扣費率訂閱，優惠期最多連續4年。",
+   "title": "YouTube學生方案折扣",
+   "desc": "符合高等教育機構學生資格並通過SheerID驗證者，可享YouTube Premium或Music學生方案折扣，最長4年。",
    "start": null,
    "end": null,
    "aud": [
@@ -6833,25 +7566,7 @@
    "code": "",
    "source": "https://support.google.com/youtube/answer/9158808",
    "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "72765a9096",
-   "store": "yt",
-   "type": "plan",
-   "title": "YouTube Music Premium 學生方案",
-   "desc": "符合資格之高等教育機構在學生，經身分認證後享音樂串流折扣費率，每年須重新驗證。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://support.google.com/youtube/answer/9158808",
-   "redeem_url": "",
-   "checked_at": "2026-12-09T14:57:03+08:00",
+   "checked_at": "2026-12-10T18:26:32+08:00",
    "origin": "auto"
   }
  ],
