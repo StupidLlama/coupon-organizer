@@ -1370,5 +1370,47 @@
     "last_error": "HTTP 503：This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
    }
   }
+ },
+ {
+  "time": "2026-12-11T19:52:23+08:00",
+  "kind": "daily",
+  "models": {
+   "gemini-3.8-flash": {
+    "requests": 5,
+    "ok": 2,
+    "http_429": 0,
+    "http_5xx": 3,
+    "input_tokens": 9529,
+    "output_tokens": 3174,
+    "last_error": "HTTP 503：This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   },
+   "gemini-3.7-flash": {
+    "requests": 5,
+    "ok": 2,
+    "http_429": 0,
+    "http_5xx": 3,
+    "input_tokens": 3213,
+    "output_tokens": 1545,
+    "last_error": "HTTP 503：This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   },
+   "gemini-3.6-flash": {
+    "requests": 29,
+    "ok": 24,
+    "http_429": 5,
+    "http_5xx": 0,
+    "input_tokens": 96109,
+    "output_tokens": 62788,
+    "last_error": "HTTP 429：You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+   },
+   "gemini-3.5-flash-lite": {
+    "requests": 4,
+    "ok": 4,
+    "http_429": 0,
+    "http_5xx": 0,
+    "input_tokens": 7131,
+    "output_tokens": 6025,
+    "last_error": ""
+   }
+  }
  }
 ]
