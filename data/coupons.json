@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T19:52:23+08:00",
+ "updated_at": "2026-12-12T20:10:03+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -747,53 +747,71 @@
    "store": "claude",
    "type": "plan",
    "title": "Claude Pro 方案年繳優惠",
-   "desc": "選擇年繳方案享每月 17 美元優惠價（預付 200 美元），低於每月原價 20 美元。",
+   "desc": "選擇年繳預付 200 美元，平均每月只需 17 美元，比月繳每月 20 美元更划算。",
    "start": null,
    "end": null,
    "aud": [],
-   "cond": [],
+   "cond": [
+    "bundle"
+   ],
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Claude Pro 年繳"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "ed3586c0b5",
-   "store": "claude",
-   "type": "sale",
-   "title": "Claude API 批次處理半價優惠",
-   "desc": "使用 Batch processing 進行非同步 API 作業，可享 Token 費用 50% 折扣。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://claude.com/pricing",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "API 批次處理"
-  },
-  {
-   "id": "db73fc1f53",
+   "id": "9ab8bac737",
    "store": "claude",
    "type": "plan",
-   "title": "Claude 大專院校教育優惠方案",
-   "desc": "提供大學學生、教職員與研究人員專屬折扣費率及學術學習相關資源。",
+   "title": "Claude Team 團隊年繳優惠",
+   "desc": "團隊年繳方案標準席位每人每月 20 美元、進階席位 100 美元，低於月繳費率。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "bundle"
+   ],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "b560d63288",
+   "store": "claude",
+   "type": "sale",
+   "title": "Claude API 批次處理享 50% 折扣",
+   "desc": "採用 Batch processing 批次處理非同步工作負載，可節省 50% 的費用。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://claude.com/pricing",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "89ad771b6b",
+   "store": "claude",
+   "type": "plan",
+   "title": "Claude 大專院校教育專案優惠",
+   "desc": "針對大專院校學生與教職員提供全校性專屬折扣費率、教學資源與專用額度。",
    "start": null,
    "end": null,
    "aud": [
-    "student"
+    "student",
+    "worker"
    ],
    "cond": [],
    "code": "",
    "source": "https://claude.com/pricing",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "大專院校教育方案"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
    "id": "cb4eeb7d2e",
@@ -977,6 +995,139 @@
    "item": "洗衣機"
   },
   {
+   "id": "a7fac3e3a0",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家 Fami!ce 霜淇淋 2 支 55 元",
+   "desc": "雙 12 週末限定活動，購買 Fami!ce 霜淇淋享 2 支特價 55 元。",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 55,
+   "item": "霜淇淋 2 支",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "60ee4ca8ac",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家大杯厚濃抹茶拿鐵2杯75元",
+   "desc": "限時購買大杯厚濃抹茶拿鐵享2杯特價75元。",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 75,
+   "item": "厚濃抹茶拿鐵2杯",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "179d35d8e1",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家阿里山咖啡同品項第二杯 10 元",
+   "desc": "購買指定大杯阿里山優遊吧斯美式或拿鐵，享同品項第二杯 10 元優惠。",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定咖啡",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "6a133491e6",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家大杯阿里山咖啡第2杯10元",
+   "desc": "購買指定大杯阿里山綜合美式或阿里山綜合拿鐵，享同品項第2杯10元。",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "阿里山咖啡2杯",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "69a5e88df6",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家指定雪糕與烏龍麵買一送一",
+   "desc": "紅豆牛奶雪糕、巧克力牛奶雪糕及農心海鮮烏龍麵享同品項買一送一。",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack",
+    "dinner",
+    "late"
+   ],
+   "item": "指定雪糕或烏龍麵",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "09f37f9db4",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家Fami!ce霜淇淋第2支6元",
+   "desc": "限販售門市，購買Fami!ce霜淇淋享第2支6元，兩支合計55元。",
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 55,
+   "item": "Fami!ce霜淇淋2支",
+   "via": "食尚玩家"
+  },
+  {
    "id": "63c7818c48",
    "store": "fami",
    "type": "sale",
@@ -992,6 +1143,31 @@
    "source": "https://supertaste.tvbs.com.tw/pack/362789",
    "redeem_url": "",
    "checked_at": "2026-12-04T19:22:25+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack",
+    "dinner"
+   ],
+   "price": 29,
+   "item": "Fami!ce霜淇淋",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "971710ba64",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家Fami!ce霜淇淋晚間特價29元",
+   "desc": "每日17點至21點前，於指定門市購買Fami!ce霜淇淋享特價單支29元。",
+   "start": null,
+   "end": "2027-01-04",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "tip",
    "meal": [
     "snack",
@@ -1019,201 +1195,511 @@
    "origin": "demo"
   },
   {
-   "id": "4744f57c0d",
+   "id": "70321924cd",
    "store": "github",
    "type": "plan",
-   "title": "GitHub Pro 學生免費方案",
-   "desc": "通過學生身份驗證，即可在就學期間免費升級並使用 GitHub Pro 高級功能。",
+   "title": "GitHub 學生免費享有 GitHub Pro",
+   "desc": "通過 GitHub 學生認證即可在在學期間免費升級並使用 GitHub Pro 各項進階功能。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "GitHub Pro 服務"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "079777b817",
+   "id": "ee6a53ce6f",
    "store": "github",
    "type": "plan",
-   "title": "GitHub Copilot 學生免費版",
-   "desc": "驗證學生資格即可免費使用 AI 程式碼自動補全與基礎對談模型。",
+   "title": "GitHub Copilot 學生方案免費使用",
+   "desc": "通過學生身分驗證，即可免費享有無限程式碼補全輔助及 GitHub AI 額度。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "GitHub Copilot"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "b89d2e3ecf",
+   "id": "09aa8bf333",
    "store": "github",
    "type": "plan",
-   "title": "Microsoft Azure 學生雲端優惠",
-   "desc": "年滿 18 歲學生免信用卡即可享有 100 美元抵用金與 25 種以上免費雲端服務。",
+   "title": "GitHub Codespaces 免費 Pro 級存取",
+   "desc": "學生可於帳號內免費享有 Pro 等級的 Codespaces 雲端開發環境使用權限。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Azure100美元額度"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "2ca5faa23d",
+   "id": "f2e82ad078",
    "store": "github",
    "type": "plan",
-   "title": "JetBrains 開發工具免費訂閱",
-   "desc": "學生可申請專業桌面 IDE 免費使用授權，每年可重新認證續約。",
+   "title": "微軟 Azure 學生免費雲端服務與 100 美元額度",
+   "desc": "年滿 18 歲學生無需信用卡即可免費使用 25 項以上 Azure 雲端服務，並獲 100 美元額度。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "JetBrains全家桶"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "a7e499d1be",
+   "id": "b0225b4ee9",
+   "store": "github",
+   "type": "plan",
+   "title": "微軟 Azure 13 至 17 歲學生專屬免費服務",
+   "desc": "13 到 17 歲學生免信用卡，可免費存取 Azure 應用程式服務、MySQL 資料庫等多項雲端工具。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "73c6cac5f4",
    "store": "github",
    "type": "trial",
-   "title": "1Password 密碼管理 2 年免費",
-   "desc": "學生可獲得 2 年免費 1Password 服務，包含開發者專屬安全工具。",
+   "title": "Name.com 指定網域免費註冊一年",
+   "desc": "學生可免費註冊 .dev、.app、.live 等超過 25 種後綴的專屬網域名稱一年。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "1Password 2年"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "b2143ee59f",
+   "id": "0cf2f8da11",
    "store": "github",
    "type": "trial",
-   "title": "DataCamp 數據課程 3 個月免費",
-   "desc": "以 GitHub 學生帳號註冊 DataCamp 訂閱，即可獲得 3 個月免費學習權限。",
+   "title": "Namecheap 免費 .me 網域與 SSL 憑證一年",
+   "desc": "學生可享有一年期 .me 網域名稱免費註冊，並附贈一年的免費 SSL 安全憑證。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "DataCamp3個月"
-  },
-  {
-   "id": "885dce2bbc",
-   "store": "github",
-   "type": "plan",
-   "title": "Name.com 免費網域註冊",
-   "desc": "提供 .dev、.app 等超過 25 種指定延伸檔網域免費註冊一年。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
+   "cond": [
+    "member"
    ],
-   "cond": [],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "免費網域1年"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "e739f69154",
-   "store": "github",
-   "type": "plan",
-   "title": "Notion 教育版免費升級與 AI 額度",
-   "desc": "享有 Notion 教育方案（相當於 Plus 方案）並包含額外 AI 回覆額度。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://education.github.com/pack",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Notion教育方案"
-  },
-  {
-   "id": "c72c45b800",
+   "id": "bb8ed4c518",
    "store": "github",
    "type": "trial",
-   "title": "FrontendMasters 6 個月免費線上課程",
-   "desc": "免費觀看 6 個月的前端開發、JavaScript 與技術工作坊完整內容。",
+   "title": ".TECH 網域免費使用一年",
+   "desc": "學生可免費申請並使用一年標準 .TECH 專屬網域名稱。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "6個月前端課程"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "10c8d34a70",
+   "id": "990dd0978c",
    "store": "github",
-   "type": "sale",
-   "title": "Educative 課程免費存取與購課 7 折",
-   "desc": "享 6 個月免費觀看 70 多門熱門程式課程，購買任意訂閱方案再享 7 折折扣。",
+   "type": "plan",
+   "title": "Microsoft 365 學生專屬免費或優惠存取",
+   "desc": "學生可獲得具備 Copilot AI 工具的微軟辦公軟體優惠或免費存取權，內含 1TB 雲端儲存。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://education.github.com/pack",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "6個月課程與7折"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "dd33e89808",
+   "id": "948d542dbc",
+   "store": "github",
+   "type": "plan",
+   "title": "Notion 教育方案升級與額外 AI 額度",
+   "desc": "包含 Notion Plus 完整功能，提供增強協作、更長歷史紀錄與額外的 Notion AI 回覆額度。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "a44794c1eb",
+   "store": "github",
+   "type": "plan",
+   "title": "Heroku 每月 13 美元抵用額度連送 24 個月",
+   "desc": "學生方案用戶每月可獲得 13 美元的雲端平台折抵額度，最長可連續享有 24 個月。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "82f1f6abf1",
+   "store": "github",
+   "type": "trial",
+   "title": "DataCamp 數據科學學習平台免費試用 3 個月",
+   "desc": "透過 GitHub 學生認證帳號註冊 DataCamp 訂閱，即可享有三個月免費完整課程權限。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "931d65377c",
+   "store": "github",
+   "type": "plan",
+   "title": "JetBrains 全系列專業開發工具每年免費訂閱",
+   "desc": "在學期間可免費使用 IntelliJ IDEA、PyCharm 等全套專業 IDE，每年可重新驗證續約。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "b1c0c60e04",
+   "store": "github",
+   "type": "trial",
+   "title": "1Password 密碼管理工具免費使用 2 年",
+   "desc": "學生可免費使用兩年 1Password 密碼管理服務，方案內含專屬開發者工具支援。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "90dea022bf",
+   "store": "github",
+   "type": "trial",
+   "title": "Boot.dev 後端工程學習平台免費 3 個月",
+   "desc": "學生可免費存取 Boot.dev 互動式學習平台三個月，學習 Python、Golang 及 DevOps 技能。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "3587525c27",
+   "store": "github",
+   "type": "plan",
+   "title": "MongoDB Atlas 50 美元額度與免費證照考試",
+   "desc": "提供 50 美元 MongoDB Atlas 額度，並可免費參與價值 150 美元的官方認證考試。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "7748dce5e9",
+   "store": "github",
+   "type": "plan",
+   "title": "Termius Pro 及 Team 功能在學期間免費",
+   "desc": "在學期間免費使用跨平台 SSH 客戶端 Termius 的 Pro 與團隊版本所有進階功能。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "ed2c33dd33",
+   "store": "github",
+   "type": "plan",
+   "title": "Testmail Essential 方案在學期間免費",
+   "desc": "提供自動化測試電子郵件 API 服務，學生在學期間可免費使用 Essential 方案。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "8edd45ad76",
+   "store": "github",
+   "type": "trial",
+   "title": "Datadog Pro 雲端監控方案免費使用 2 年",
+   "desc": "學生享有兩年免費 Datadog Pro 方案，支援最多 10 台伺服器的基礎架構監控。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "ba59dbbd5d",
+   "store": "github",
+   "type": "trial",
+   "title": "Educative 實作課程免費半年與訂閱 7 折",
+   "desc": "免費存取超過 70 門程式實作課程長達 6 個月，後續訂閱任一方案再享 7 折專屬優惠。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "c82f091c67",
+   "store": "github",
+   "type": "trial",
+   "title": "Codédex Club 高級會員免費領取 1 個月",
+   "desc": "通過學生認證即可免費兌換 1 個月 Codédex Club 高級會員，暢看多種程式語言課程。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "4d4453d6e2",
+   "store": "github",
+   "type": "plan",
+   "title": "Stripe 25 美元手續費折抵額度",
+   "desc": "學生可獲得 25 美元 Stripe 額度，可用於扣抵 Stripe Payments 或 Billing 等手續費。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "2634934661",
+   "store": "github",
+   "type": "plan",
+   "title": "Clerk Pro 身分驗證服務在學免費",
+   "desc": "在學期間免費使用 Clerk Pro 方案，快速整合用戶身分驗證與權限管理工具。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "98b377afd5",
+   "store": "github",
+   "type": "trial",
+   "title": "Sentry 錯誤監控 Team 方案免費使用 1 年",
+   "desc": "學生可免費使用 1 年 Sentry Team 功能，包含每月 5 萬次錯誤回報額度，期滿可續約。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "cfd69c2f4e",
+   "store": "github",
+   "type": "plan",
+   "title": "Camber 數據科學程式代理工具在學免費",
+   "desc": "在學期間可免費存取 Camber Student 方案，協助雲端數據分析與科學計算程式開發。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://education.github.com/pack",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "9291997fd3",
    "store": "irent",
    "type": "coupon",
-   "title": "全新改版限時汽車折抵券禮包",
-   "desc": "在 iRent App 輸入指定兌換碼，即可領取共 14 張不同用車時數之汽車折抵券。",
+   "title": "全新改版送汽車折抵券最高14張",
+   "desc": "會員於App輸入指定序號，即可領取多張30至120分鐘汽車折抵券，部分券別有車款與租期限制。",
    "start": "2026-11-03",
    "end": "2026-12-31",
    "aud": [],
@@ -1224,16 +1710,15 @@
    "code": "全新改版",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "汽車折抵券14張"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "83cbd5c716",
+   "id": "6d2d636b8b",
    "store": "irent",
    "type": "coupon",
-   "title": "新會員專屬共享初體驗禮包",
-   "desc": "新會員於 App 輸入兌換碼，可獲得 30 分鐘及 60 分鐘汽車折抵券各 1 張。",
+   "title": "新會員領取汽車折抵券90分鐘",
+   "desc": "新會員於App輸入序號可獲得汽車30分及60分鐘折抵券各1張，與好友推薦碼僅能擇一兌換。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -1246,37 +1731,34 @@
    "code": "共享初體驗",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "汽車折抵券2張"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "e212d5aa10",
+   "id": "32cf02d863",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent Pass 訂閱限定十二月優惠",
-   "desc": "訂閱會員於 App 輸入兌換碼，即可領取 60 分鐘與 120 分鐘汽車折抵券各 2 張。",
+   "title": "iRent Pass訂閱會員專屬用車折抵券",
+   "desc": "限iRent Pass會員於App輸入序號領取，享60分及120分鐘汽車折抵券各2張，限當月使用。",
    "start": "2026-12-01",
    "end": "2026-12-31",
    "aud": [],
    "cond": [
     "member",
-    "app",
-    "bundle"
+    "app"
    ],
    "code": "十二月訂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "汽車折抵券4張"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "0b3f6b7ced",
+   "id": "3fc8877bd1",
    "store": "irent",
    "type": "coupon",
-   "title": "當月壽星專屬生日禮包",
-   "desc": "當月壽星於 App 輸入兌換碼，即可領取 30 分鐘及 60 分鐘汽車折抵券各 1 張。",
+   "title": "當月壽星專屬生日禮折抵券",
+   "desc": "當月壽星會員於App輸入序號可領汽車30分及60分鐘折抵券各1張，領取後30天內有效。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1287,9 +1769,8 @@
    "code": "生日快樂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "汽車折抵券2張"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
    "id": "81da298d79",
@@ -1355,108 +1836,6 @@
     "snack"
    ],
    "item": "指定飲品買一送一"
-  },
-  {
-   "id": "275d99ed45",
-   "store": "kfc",
-   "type": "sale",
-   "title": "肯德基雙12蛋撻12元",
-   "desc": "透過PK雙饗卡APP限量搶購，原價蛋撻12元，指定XL套餐121元",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362812",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "lunch"
-   ],
-   "price": 12,
-   "item": "原味蛋撻",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "fa08dab6d1",
-   "store": "kfc",
-   "type": "sale",
-   "title": "原味蛋撻 12 元",
-   "desc": "使用 PK 雙饗卡 App 於指定時間限量搶購優惠價。",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "price": 12,
-   "item": "原味蛋撻",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "bd215c5ba4",
-   "store": "kfc",
-   "type": "sale",
-   "title": "青花椒 XL 套餐 121 元",
-   "desc": "於 PK 雙饗卡 App 上午 10 點搶購青花椒系列 XL 餐。",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 121,
-   "item": "青花椒 XL 套餐",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "c08df4c118",
-   "store": "kfc",
-   "type": "coupon",
-   "title": "肯德基原味蛋撻12元",
-   "desc": "透過PK雙饗卡APP限量搶購原味蛋撻12元、青花椒咔啦雞腿堡XL餐121元",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362884",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "lunch",
-    "dinner"
-   ],
-   "price": 12,
-   "item": "原味蛋撻",
-   "via": "食尚玩家"
   },
   {
    "id": "cf8b231ee5",
@@ -1732,6 +2111,52 @@
    "via": "食尚玩家"
   },
   {
+   "id": "ddca36f099",
+   "store": "kfc",
+   "type": "sale",
+   "title": "肯德基漢堡 2 顆特價 95 元",
+   "desc": "雙 12 檔期購買指定漢堡享 2 顆特價 95 元優惠。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 95,
+   "item": "漢堡 2 顆",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "87cf3ee875",
+   "store": "kfc",
+   "type": "sale",
+   "title": "肯德基 6 塊炸雞分享桶特價 299 元",
+   "desc": "活動期間購買 6 塊炸雞分享桶享優惠價 299 元。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 299,
+   "item": "6 塊炸雞分享桶",
+   "via": "蘋果仁"
+  },
+  {
    "id": "1c31a630da",
    "store": "kfc",
    "type": "sale",
@@ -1802,7 +2227,7 @@
    "store": "kkbox",
    "type": "plan",
    "title": "KKBOX 青年學生優惠方案",
-   "desc": "高中職及大專院校25歲以下學生憑學生證與edu信箱審核，可享學生專屬方案優惠。",
+   "desc": "高中職及25歲以下技專與大學在校生，上傳有效學生證並驗證教育信箱可享專屬方案，每人限購一組。",
    "start": null,
    "end": null,
    "aud": [
@@ -1814,9 +2239,8 @@
    "code": "",
    "source": "https://help.kkbox.com/tw/zh-tw/billing/pay-types/1847?p=kkbox",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "KKBOX 學生方案"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
    "id": "6b26e37664",
@@ -2261,26 +2685,23 @@
   {
    "id": "ed433720bf",
    "store": "mcd",
-   "type": "coupon",
+   "type": "sale",
    "title": "麥當勞蛋捲冰淇淋買一送一",
-   "desc": "使用麥當勞APP領券享蛋捲冰淇淋買一送一，指定超值全餐送點心",
-   "start": "2026-12-07",
+   "desc": "雙 12 週末檔期購買蛋捲冰淇淋享買一送一優惠。",
+   "start": null,
    "end": "2026-12-13",
    "aud": [],
-   "cond": [
-    "app"
-   ],
+   "cond": [],
    "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362884",
+   "source": "https://applealmond.com/posts/335196",
    "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "tip",
    "meal": [
     "snack"
    ],
-   "price": 18,
    "item": "蛋捲冰淇淋",
-   "via": "食尚玩家"
+   "via": "蘋果仁"
   },
   {
    "id": "d240bae040",
@@ -2451,28 +2872,70 @@
    "via": "食尚玩家"
   },
   {
-   "id": "477a4bf99d",
+   "id": "5564be2132",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 免費試用一個月",
-   "desc": "訂閱 Microsoft 365 個人版、家用版或進階版即可享有 1 個月免費試用優惠。",
+   "title": "Microsoft 365 個人版免費試用",
+   "desc": "訂閱 Microsoft 365 個人版享 1 個月免費試用，包含 Office 應用程式與 1TB 雲端空間。",
    "start": null,
    "end": null,
    "aud": [],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "Microsoft 365"
+   "item": "M365個人版1個月試用"
   },
   {
-   "id": "78da810944",
+   "id": "fb5ff57f42",
+   "store": "ms365",
+   "type": "trial",
+   "title": "Microsoft 365 家用版免費試用",
+   "desc": "家用版提供 1 個月免費試用，可支援最多 6 人共用與 2TB 雲端儲存空間。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "family"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "M365家用版1個月試用"
+  },
+  {
+   "id": "4b9c1845be",
+   "store": "ms365",
+   "type": "trial",
+   "title": "Microsoft 365 進階版免費試用",
+   "desc": "提供進階版 1 個月免費試用，享有更廣泛的進階 Copilot AI 功能與雲端服務。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "M365進階版1個月試用"
+  },
+  {
+   "id": "e2d1523536",
    "store": "ms365",
    "type": "sale",
-   "title": "大專院校學生 Microsoft 365 優惠",
-   "desc": "針對大專院校學生提供專屬 Microsoft 365 產品優惠與軟體工具。",
+   "title": "大專院校學生專屬優惠方案",
+   "desc": "專為大專院校學生提供的 Microsoft 365 專屬折扣優惠與生產力工具方案。",
    "start": null,
    "end": null,
    "aud": [
@@ -2482,16 +2945,16 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "Microsoft 365"
+   "item": "學生版 Microsoft 365"
   },
   {
-   "id": "e08b34cabf",
+   "id": "27a92636fa",
    "store": "myvideo",
    "type": "event",
-   "title": "幸運抽抽樂每日抽看片金",
-   "desc": "付費會員每日開啟 MyVideo App 可參加一次抽獎，隨機獲得看片金。",
+   "title": "MyVideo 幸運抽抽樂 每日抽看片金",
+   "desc": "付費會員可每日至 App 首頁參加抽獎一次，每月最多 30 次，隨機抽出不定額看片金。",
    "start": null,
    "end": "2027-03-31",
    "aud": [],
@@ -2502,9 +2965,8 @@
    "code": "",
    "source": "https://www.myvideo.net.tw/TWM_Video/Portal/servlet_announce.jsp",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "看片金"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
    "id": "ba83882f5f",
@@ -2618,11 +3080,11 @@
    "origin": "demo"
   },
   {
-   "id": "69984ceafa",
+   "id": "249d025d17",
    "store": "notion",
    "type": "plan",
-   "title": "Notion 個人學生與教師免費教育方案",
-   "desc": "大專院校學生與教師使用學校信箱註冊，可免費升級享用 10GB 檔案上傳與 30 天歷史紀錄。",
+   "title": "學生與教職員免費使用 Notion 教育方案",
+   "desc": "經認可大專院校之學生與教職員，使用學校信箱驗證即可免費升級個人教育方案，享10GB儲存空間及30天版本歷史紀錄。",
    "start": null,
    "end": null,
    "aud": [
@@ -2634,16 +3096,15 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Notion教育方案"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "1ee4cd20a0",
+   "id": "e8210b42f3",
    "store": "notion",
    "type": "plan",
-   "title": "Notion 學生組織免費教育方案",
-   "desc": "經審核通過的大專院校學生社團或組織，可為團隊成員免費申請並共同使用教育方案。",
+   "title": "大專學生組織免費申請 Notion 教育方案",
+   "desc": "經認可的大專院校學生組織提出申請並獲核准後，組織成員可免費享有完整教育方案的多人協作功能與100位訪客權限。",
    "start": null,
    "end": null,
    "aud": [
@@ -2655,16 +3116,15 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "學生組織教育方案"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "28a88516cb",
+   "id": "7f0289ccc9",
    "store": "notion",
    "type": "trial",
-   "title": "Notion 新創團隊 Business 方案免費試用",
-   "desc": "符合條件的全新新創用戶，可申請獲得 1 至 6 個月的 Notion Business 方案免費試用優惠。",
+   "title": "符合資格新創團隊免費體驗商業方案",
+   "desc": "符合資格的新創團隊且為首次非付費用戶，可申請免費享有 1 至 6 個月的 Notion 商業方案及每月 AI 額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -2677,9 +3137,8 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Business方案試用"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
    "id": "bd4aa5329c",
@@ -2699,134 +3158,6 @@
    "source": "",
    "checked_at": "2026-10-28T20:45:00+08:00",
    "origin": "demo"
-  },
-  {
-   "id": "d4ed990e14",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "必勝客雙12年終大賞",
-   "desc": "透過PK雙饗卡APP限量開賣，個人比薩只要12元，小比薩121元，大比薩平均204元",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362812",
-   "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 12,
-   "item": "個人比薩",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "44b98fef68",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "個人比薩 12 元",
-   "desc": "於 PK 雙饗卡 App 上午 10 點限量搶購個人比薩。",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 12,
-   "item": "個人比薩",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "d95f84e61f",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "9 吋小比薩 121 元",
-   "desc": "於 PK 雙饗卡 App 上午 10 點限量搶購 9 吋小比薩。",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 121,
-   "item": "9吋小比薩",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "53b3fa1a9a",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "3 個 13 吋大比薩 612 元",
-   "desc": "於 PK 雙饗卡 App 上午 10 點限量搶購大比薩組合。",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 612,
-   "item": "3個13吋大比薩",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "459a17466d",
-   "store": "pizzahut",
-   "type": "coupon",
-   "title": "必勝客雙12個人比薩12元",
-   "desc": "透過PK雙饗卡APP限量搶購6吋個人鬆厚比薩12元、9吋小比薩121元",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362884",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 12,
-   "item": "6吋個人鬆厚比薩",
-   "via": "食尚玩家"
   },
   {
    "id": "ca7e12289f",
@@ -3008,6 +3339,52 @@
    ],
    "price": 99,
    "item": "指定義大利麵或燉飯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "a410845340",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "必勝客指定大比薩特價 199 元",
+   "desc": "雙 12 檔期限定，購買指定口味大比薩享特價 199 元。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 199,
+   "item": "大比薩",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "28fa2fcfe9",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "必勝客一公尺派對盒特價 1212 元起",
+   "desc": "雙 12 檔期購買一公尺派對盒享特惠價 1,212 元起。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 1212,
+   "item": "一公尺派對盒",
    "via": "蘋果仁"
   },
   {
@@ -4042,6 +4419,194 @@
    "via": "食尚玩家"
   },
   {
+   "id": "7903721d9a",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11特大杯美式買12送12",
+   "desc": "透過OPENPOINT行動隨時取購買特大杯美式享買12送12，共24杯720元。",
+   "start": null,
+   "end": "2026-12-12",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 720,
+   "item": "特大杯美式24杯",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "55125cc196",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11特大杯拿鐵買12送6",
+   "desc": "透過OPENPOINT行動隨時取購買特大杯拿鐵享買12送6，共18杯900元。",
+   "start": null,
+   "end": "2026-12-12",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 900,
+   "item": "特大杯拿鐵18杯",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "3bb001ce26",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11 開心果奶蓋瑪奇朵特價 69 元",
+   "desc": "門市購買開心果奶蓋瑪奇朵享單杯特價 69 元優惠。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 69,
+   "item": "開心果奶蓋瑪奇朵",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "0bd01451f7",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11 指定抹茶焙茶拿鐵任選 2 杯 99 元",
+   "desc": "門市任選日本靜岡濃抹茶拿鐵或鹿兒島濃焙茶拿鐵，享 2 杯 99 元優惠。",
+   "start": null,
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 99,
+   "item": "茶拿鐵 2 杯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "3dd667ad37",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11開心果奶蓋瑪奇朵單杯特價69元",
+   "desc": "門市購買CITY CAFE開心果奶蓋瑪奇朵享限時特價單杯69元。",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 69,
+   "item": "開心果奶蓋瑪奇朵",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "0d73cebcfe",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11濃抹茶與焙茶拿鐵任選2杯99元",
+   "desc": "門市購買CITY CAFE濃抹茶拿鐵或焙茶拿鐵，享任選2杯特價99元。",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 99,
+   "item": "抹茶或焙茶拿鐵2杯",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "61609ea4c5",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11酷聖霜霜淇淋買一送一",
+   "desc": "限指定門市，酷聖霜霜淇淋享買一送一優惠，兩支特價59元。",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 59,
+   "item": "酷聖霜2支",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "f9a9046434",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11雪淋霜霜淇淋第2件10元",
+   "desc": "限指定門市，雪淋霜霜淇淋享第2件10元，兩支特價59元。",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362899",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 59,
+   "item": "雪淋霜2支",
+   "via": "食尚玩家"
+  },
+  {
    "id": "45a4a62364",
    "store": "s711",
    "type": "sale",
@@ -4100,47 +4665,6 @@
    "via": "食尚玩家"
   },
   {
-   "id": "d9be0f9016",
-   "store": "s711",
-   "type": "sale",
-   "title": "買寶可夢卡牌３包贈特典硬幣",
-   "desc": "於7-ELEVEN指定門市單筆購買３包寶可夢波導探求者擴充包，即可獲贈特典硬幣包１包。",
-   "start": "2026-12-04",
-   "end": null,
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362789",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "price": 162,
-   "item": "寶可夢卡牌與硬幣",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "e8fe28829e",
-   "store": "sbux",
-   "type": "sale",
-   "title": "foodomo指定飲品雙杯優惠",
-   "desc": "使用foodomo平台購買指定飲品即可享受雙杯專屬優惠。",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "meal": [
-    "drink"
-   ],
-   "item": "指定飲品雙杯"
-  },
-  {
    "id": "186eac0ecc",
    "store": "sbux",
    "type": "sale",
@@ -4197,6 +4721,53 @@
     "drink"
    ],
    "item": "指定飲品2杯"
+  },
+  {
+   "id": "8274688dcd",
+   "store": "sbux",
+   "type": "sale",
+   "title": "星巴克 foodomo 指定飲品雙杯組 240 元",
+   "desc": "透過 foodomo 外送平台訂購星巴克指定飲品，雙杯組享優惠價 240 元。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 240,
+   "item": "指定飲品 2 杯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "e8581b0183",
+   "store": "sbux",
+   "type": "sale",
+   "title": "星巴克 foodpanda 指定飲品第二杯半價",
+   "desc": "使用 foodpanda 外送訂購星巴克指定飲品，享同品項第二杯半價。",
+   "start": null,
+   "end": "2026-12-14",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定飲品",
+   "via": "蘋果仁"
   },
   {
    "id": "729fa81bf3",
@@ -4436,6 +5007,28 @@
    ],
    "price": 99,
    "item": "特大杯星沁爽"
+  },
+  {
+   "id": "fa3ebdafcd",
+   "store": "sbux",
+   "type": "sale",
+   "title": "星巴克特大杯星沁爽特價 99 元",
+   "desc": "活動期間至門市購買指定星沁爽特大杯享特價 99 元。",
+   "start": null,
+   "end": "2026-12-28",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 99,
+   "item": "特大杯星沁爽",
+   "via": "蘋果仁"
   },
   {
    "id": "0e57f0c531",
@@ -4966,6 +5559,40 @@
    "item": "咖啡訂閱方案"
   },
   {
+   "id": "345e37afd7",
+   "store": "shopee",
+   "type": "coupon",
+   "title": "蝦皮雙 12 全站滿 800 折 100",
+   "desc": "雙 12 當日全站消費滿 800 元現折 100 元，數量有限先用為準。",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "84eb2b30ce",
+   "store": "shopee",
+   "type": "coupon",
+   "title": "蝦皮雙 12 商城滿 1000 折 200",
+   "desc": "雙 12 當天於蝦皮商城消費滿 1,000 元可使用現折 200 元折價券。",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "via": "蘋果仁"
+  },
+  {
    "id": "8c8689b2d5",
    "store": "showba",
    "type": "event",
@@ -5086,6 +5713,29 @@
    "item": "三角桌曆或中式週曆"
   },
   {
+   "id": "5d3b89675e",
+   "store": "simplemart",
+   "type": "sale",
+   "title": "美廉社特大杯經典咖啡買 10 送 12",
+   "desc": "透過美廉社 App 隨買隨取購買特大杯美式或鮮奶拿鐵，享買 10 送 12 寄杯優惠。",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/335196",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "特大杯咖啡",
+   "via": "蘋果仁"
+  },
+  {
    "id": "b1ff5618c0",
    "store": "simplemart",
    "type": "event",
@@ -5177,11 +5827,11 @@
    "origin": "auto"
   },
   {
-   "id": "1f18735d4a",
+   "id": "44e79ed9f3",
    "store": "spotify",
    "type": "trial",
-   "title": "Premium 個人方案免費試用 3 個月",
-   "desc": "未曾使用過 Premium 的新用戶可免費試用 3 個月，隨後每月 168 元。",
+   "title": "個人方案免費試用 3 個月",
+   "desc": "未曾使用過 Premium 的新用戶，可免費試用 Individual 方案 3 個月，期滿後每月 168 元，可隨時取消。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -5191,9 +5841,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "Spotify Premium"
+   "item": "個人方案 3 個月試用"
   },
   {
    "id": "09f1a62965",
@@ -5213,23 +5863,24 @@
    "origin": "demo"
   },
   {
-   "id": "fb3f3bb510",
+   "id": "8ce042d3de",
    "store": "spotify",
    "type": "trial",
-   "title": "Premium 學生方案免費試用 1 個月",
-   "desc": "符合資格的大專院校學生經驗證可免費試用 1 個月，隨後每月 88 元。",
+   "title": "學生方案免費試用 1 個月",
+   "desc": "經認證的大專院校學生且未曾試用者，可享首月免費試用，期滿後續訂享每月 88 元學生優惠價。",
    "start": null,
    "end": null,
    "aud": [
-    "student"
+    "student",
+    "newbie"
    ],
    "cond": [],
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "Spotify 學生方案"
+   "item": "學生方案 1 個月試用"
   },
   {
    "id": "df452cbd19",
@@ -5252,79 +5903,11 @@
    "via": "蘋果仁"
   },
   {
-   "id": "17ef89ea3e",
-   "store": "steam",
-   "type": "sale",
-   "title": "Dead by Daylight 4折優惠",
-   "desc": "購買黎明死線遊戲享 60% 折扣特惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Dead by Daylight"
-  },
-  {
-   "id": "c1e7f37855",
-   "store": "steam",
-   "type": "sale",
-   "title": "Fallout 76 2折特惠",
-   "desc": "購買異塵餘生 76 享 80% 折扣優惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Fallout 76"
-  },
-  {
-   "id": "100ef58b1a",
-   "store": "steam",
-   "type": "sale",
-   "title": "Spyro Reignited Trilogy 1折優惠",
-   "desc": "寶貝龍重製三部曲享 90% 折扣優惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "Spyro三部曲"
-  },
-  {
-   "id": "35e49a9252",
-   "store": "steam",
-   "type": "sale",
-   "title": "GTA V 強化版 半價特惠",
-   "desc": "俠盜獵車手5強化版購買享 50% 折扣優惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "GTA V 強化版"
-  },
-  {
    "id": "a7cf7eb2d3",
    "store": "steam",
    "type": "sale",
-   "title": "ASTRONEER 1折特惠",
-   "desc": "異星探險家遊戲購買享 90% 折扣優惠。",
+   "title": "ASTRONEER 1 折特惠",
+   "desc": "購買《ASTRONEER》享原價 1 折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5332,16 +5915,16 @@
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
    "item": "ASTRONEER"
   },
   {
-   "id": "35ea040310",
+   "id": "97f23a1aeb",
    "store": "steam",
    "type": "sale",
-   "title": "機戰傭兵VI 境界天火 半價優惠",
-   "desc": "機戰傭兵VI 境界天火享 50% 折扣優惠。",
+   "title": "機戰傭兵VI 境界天火 半價特惠",
+   "desc": "購買《機戰傭兵VI 境界天火》享原價 5 折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5349,16 +5932,16 @@
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "機戰傭兵VI"
+   "item": "機戰傭兵VI 境界天火"
   },
   {
-   "id": "b8ae5da76b",
+   "id": "ee10b1b91a",
    "store": "steam",
    "type": "sale",
-   "title": "BioShock 2: Legacy Edition 1折優惠",
-   "desc": "生化奇兵2傳承版享 90% 折扣優惠。",
+   "title": "Spyro 重製版三部曲 1 折特惠",
+   "desc": "購買《Spyro Reignited Trilogy》享原價 1 折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5366,16 +5949,16 @@
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "生化奇兵2傳承版"
+   "item": "Spyro 重製版三部曲"
   },
   {
-   "id": "d504a45269",
+   "id": "c115c3433b",
    "store": "steam",
    "type": "sale",
-   "title": "Dying Light 2 Reloaded Edition 1折特惠",
-   "desc": "消逝的光芒2重裝版享 90% 折扣優惠。",
+   "title": "方舟：生存飛升 25 折特惠",
+   "desc": "購買《方舟: 生存飛升》享原價 25 折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5383,9 +5966,26 @@
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "消逝的光芒2"
+   "item": "方舟：生存飛升"
+  },
+  {
+   "id": "53674ed11e",
+   "store": "steam",
+   "type": "sale",
+   "title": "Dying Light 2 重製版 1 折特惠",
+   "desc": "購買《Dying Light 2: Reloaded Edition》享 1 折優惠。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://store.steampowered.com/?l=tchinese",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "Dying Light 2"
   },
   {
    "id": "f94319c2d1",
@@ -5532,11 +6132,49 @@
    "origin": "demo"
   },
   {
-   "id": "1a3a8127a1",
+   "id": "1a61bbe6b6",
    "store": "thsr",
    "type": "sale",
-   "title": "早鳥優惠",
-   "desc": "提早預購高鐵車票可享有指定車次之折扣優惠。",
+   "title": "高鐵假期租車0元起",
+   "desc": "預訂高鐵假期套裝行程，搭配指定租車方案最低0元起。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "bundle"
+   ],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "高鐵假期租車"
+  },
+  {
+   "id": "9bd4084dc9",
+   "store": "thsr",
+   "type": "cashback",
+   "title": "高鐵會員TGo聰明轉點",
+   "desc": "高鐵TGo會員可將累積點數與合作夥伴點數自由兌換與轉移。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "高鐵TGo點數"
+  },
+  {
+   "id": "0391870378",
+   "store": "thsr",
+   "type": "sale",
+   "title": "高鐵早鳥優惠",
+   "desc": "提前預訂高鐵對號座指定車次，享有早鳥購票折扣。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5544,16 +6182,16 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
    "item": "高鐵車票"
   },
   {
-   "id": "620124c5f9",
+   "id": "623f95d134",
    "store": "thsr",
    "type": "sale",
-   "title": "大學生優惠",
-   "desc": "大學生搭乘高鐵指定車次可享有專屬優惠折扣。",
+   "title": "高鐵大學生優惠",
+   "desc": "在學大學生預訂高鐵指定車次，享專屬購票折扣優惠。",
    "start": null,
    "end": null,
    "aud": [
@@ -5563,16 +6201,69 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
    "item": "高鐵車票"
   },
   {
-   "id": "cb38240596",
+   "id": "08cfc4a8c9",
+   "store": "thsr",
+   "type": "plan",
+   "title": "高鐵回數票優惠",
+   "desc": "購買高鐵回數票於指定效期內搭乘特定區間，享優惠票價。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "高鐵回數票"
+  },
+  {
+   "id": "499ffb11b0",
+   "store": "thsr",
+   "type": "sale",
+   "title": "高鐵29天前預購優惠",
+   "desc": "出發前29天預購高鐵旅遊商品，享有指定預購專屬折扣。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "高鐵旅遊商品"
+  },
+  {
+   "id": "b45a1cf2d4",
+   "store": "thsr",
+   "type": "sale",
+   "title": "刷指定銀行信用卡高鐵優惠",
+   "desc": "使用指定合作銀行信用卡刷卡購票，享有票價折扣或折抵優惠。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "高鐵車票"
+  },
+  {
+   "id": "f3c39e312b",
    "store": "thsr",
    "type": "event",
-   "title": "新會員限定優惠",
-   "desc": "新加入高鐵TGo會員可獲得專屬會員限定優惠。",
+   "title": "高鐵新會員限定優惠",
+   "desc": "新加入高鐵TGo會員即可享有新會員專屬限定好禮。",
    "start": null,
    "end": null,
    "aud": [
@@ -5584,34 +6275,33 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "8eec96a058",
+   "id": "ecbaf58bf4",
    "store": "thsr",
-   "type": "sale",
-   "title": "刷指定銀行信用卡優惠",
-   "desc": "刷指定銀行信用卡購買高鐵車票可享有專屬權益或折扣。",
+   "type": "event",
+   "title": "高鐵月月Go有禮",
+   "desc": "高鐵TGo會員每月享有專屬活動與乘車回饋好禮。",
    "start": null,
    "end": null,
    "aud": [],
    "cond": [
-    "pay"
+    "member"
    ],
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "高鐵車票"
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
   },
   {
-   "id": "1a61bbe6b6",
+   "id": "c6b77506b9",
    "store": "thsr",
    "type": "sale",
-   "title": "高鐵假期租車0元起",
-   "desc": "購買高鐵假期指定專案可享優惠搭配租車最低0元起。",
+   "title": "國旅指定車次優惠自由選",
+   "desc": "搭配國旅方案選購高鐵指定車次，享車票加購自由選優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5621,69 +6311,16 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "高鐵假期與租車"
+   "item": "高鐵國旅聯票"
   },
   {
-   "id": "1c1b5ae76c",
-   "store": "thsr",
-   "type": "plan",
-   "title": "回數票優惠",
-   "desc": "定期搭乘者購買高鐵回數票可享有多次搭乘優惠優惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "高鐵回數票"
-  },
-  {
-   "id": "089cf19977",
-   "store": "thsr",
-   "type": "event",
-   "title": "高鐵會員TGo月月Go有禮",
-   "desc": "高鐵TGo會員專屬每月享有的好康禮遇活動。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "9bd4084dc9",
-   "store": "thsr",
-   "type": "cashback",
-   "title": "高鐵會員TGo聰明轉點",
-   "desc": "可將指定合作夥伴點數轉換為高鐵TGo會員點數。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "b2bf6e7474",
+   "id": "3958c512dc",
    "store": "thsr",
    "type": "sale",
-   "title": "高鐵大學生優惠指定車次5折起",
-   "desc": "大專院校在學學生搭乘指定車次標準車廂對號座，享 5 折、75 折或 88 折優惠，乘車時需出示學生證查驗。",
+   "title": "台灣高鐵大學生指定車次5折起",
+   "desc": "大專院校學生搭乘指定車次標準車廂對號座享5折、75折或88折，乘車須備妥實體學生證查驗。",
    "start": null,
    "end": null,
    "aud": [
@@ -5693,10 +6330,10 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
    "price": 20,
-   "item": "高鐵指定車次對號座車票"
+   "item": "高鐵指定車次車票"
   },
   {
    "id": "77110d4754",
@@ -5716,11 +6353,11 @@
    "item": "冰箱洗衣機"
   },
   {
-   "id": "e5b23886c5",
+   "id": "6b9778c589",
    "store": "trip",
    "type": "sale",
-   "title": "Trip.com 雙12旅展優惠",
-   "desc": "預訂熱門度假城市機票$99起，酷航航線$999起，飯店與票券享限時超值折扣與買一送一。",
+   "title": "雙12旅展優惠機票99元起",
+   "desc": "雙12特賣期間搶購熱門城市機票百元有找，飯店預訂最高現折3333元。",
    "start": "2026-12-09",
    "end": "2026-12-12",
    "aud": [],
@@ -5728,58 +6365,79 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
    "price": 99,
-   "item": "指定城市機票"
+   "item": "機票"
   },
   {
-   "id": "9f2a93fabb",
+   "id": "8f96590af3",
    "store": "trip",
    "type": "coupon",
-   "title": "新用戶首次租車 8 折優惠碼",
-   "desc": "新用戶首次預訂全球租車服務，輸入專屬優惠碼可享最高 8% 折扣優惠。",
+   "title": "新用戶首次租車享8%折扣",
+   "desc": "首次於平台租車之新戶，輸入專屬優惠碼預訂即享最高8%折扣。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "TRIPCAR8",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "租車"
+  },
+  {
+   "id": "f2044d80b9",
+   "store": "trip",
+   "type": "sale",
+   "title": "App新戶訂房最高享10%折",
+   "desc": "首購新用戶透由App註冊預訂飯店，享最高10%折扣優惠。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "app",
+    "member"
+   ],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "飯店住宿"
+  },
+  {
+   "id": "1bba65ec8b",
+   "store": "trip",
+   "type": "sale",
+   "title": "大陸高鐵新戶享3%折扣",
+   "desc": "於文章頁或App領取優惠，新用戶預訂中國大陸高鐵車票享3%折扣。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
     "newbie"
    ],
    "cond": [],
-   "code": "TRIPCAR8",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "租車服務折扣"
-  },
-  {
-   "id": "0b6354d001",
-   "store": "trip",
-   "type": "coupon",
-   "title": "新會員註冊專屬折扣禮包",
-   "desc": "成功註冊會員並下載 App 可獲價值 264 元禮包，預訂飯店最高享 85 折或 10% 優惠。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [
-    "newbie"
-   ],
-   "cond": [
-    "member",
-    "app"
-   ],
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "新戶預訂優惠禮包"
+   "item": "高鐵車票"
   },
   {
-   "id": "8e519a3b7d",
+   "id": "e447f15349",
    "store": "trip",
    "type": "coupon",
-   "title": "玉山 Wallet 每週五搶折價券",
-   "desc": "每週五開搶玉山 Wallet 專屬優惠，預訂機票、飯店或機加酒最高現折 $1,000。",
+   "title": "玉山Wallet週五搶千元折價",
+   "desc": "每週五中午開搶專屬優惠，透過玉山Wallet預訂機票飯店最高折1000元。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -5789,16 +6447,51 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "機票飯店折價券"
+   "item": "機票飯店"
   },
   {
-   "id": "646c828147",
+   "id": "74a541cb55",
    "store": "trip",
    "type": "sale",
-   "title": "釜山每週一 Visa 卡友特價機票",
-   "desc": "每週一刷 Visa 卡預訂韓國釜山機票，享限時優惠價 $999 起。",
+   "title": "大陸旅遊優惠大禮包49元起",
+   "desc": "以49元購買火車與飯店優惠券禮包，大陸飯店最高享5折優惠。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "price": 49,
+   "item": "優惠券大禮包"
+  },
+  {
+   "id": "263138ca25",
+   "store": "trip",
+   "type": "sale",
+   "title": "新開幕飯店最高享8折優惠",
+   "desc": "預訂日、韓、泰等地區新開幕飯店，享有最高20%的折扣優惠。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "新開幕飯店"
+  },
+  {
+   "id": "51ac933767",
+   "store": "trip",
+   "type": "sale",
+   "title": "Visa卡友每週一釜山機票999",
+   "desc": "刷Visa信用卡專屬好康，每週一限時開搶釜山單程機票最低999元起。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -5808,17 +6501,17 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
    "price": 999,
    "item": "釜山機票"
   },
   {
-   "id": "7e5b85ecdc",
+   "id": "930acf1678",
    "store": "trip",
    "type": "sale",
-   "title": "大陸火車飯店超值大禮包",
-   "desc": "花費 NT$49 即可購買大陸高鐵火車票與飯店優惠券禮包，住宿最高享 5 折優惠。",
+   "title": "泰國機場接送每週三享8折",
+   "desc": "每週三開放搶購，預訂泰國機場接送服務享8折，最高折140元。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -5826,17 +6519,33 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "price": 49,
-   "item": "火車飯店優惠券禮包"
+   "item": "泰國機場接送"
   },
   {
-   "id": "024516e869",
+   "id": "2861fa038c",
+   "store": "trip",
+   "type": "coupon",
+   "title": "沖繩機加酒週一搶折1000元",
+   "desc": "沖繩專場每週一開搶優惠碼，預訂沖繩機票加飯店組合包現折1000元。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto",
+   "item": "沖繩機加酒"
+  },
+  {
+   "id": "08d7f38e2e",
    "store": "trip",
    "type": "sale",
-   "title": "泰國機場接駁週三 8 折",
-   "desc": "每週三預訂泰國地區機場接駁服務享 8 折，單筆最高可折抵 NT$140。",
+   "title": "韓國來回機票特價4500起",
+   "desc": "韓國自由行促銷優惠，預訂韓國來回機票優惠價只要4,500元起。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -5844,52 +6553,17 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "泰國機場接送折扣"
+   "price": 4500,
+   "item": "韓國來回機票"
   },
   {
-   "id": "8d98750624",
+   "id": "cd29e7ad2f",
    "store": "trip",
    "type": "coupon",
-   "title": "沖繩每週一專場機加酒折千",
-   "desc": "每週一開搶沖繩專屬優惠碼，預訂沖繩地區機票加飯店行程現折 $1,000。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "沖繩機加酒折價券"
-  },
-  {
-   "id": "2ac5dff030",
-   "store": "trip",
-   "type": "coupon",
-   "title": "國泰世華卡訂機票飯店折扣碼",
-   "desc": "結帳輸入折扣碼並刷國泰世華卡，機票最高折 $400，飯店最高享 7% 折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "CUB26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "機票飯店折價券"
-  },
-  {
-   "id": "25ea02a5a2",
-   "store": "trip",
-   "type": "coupon",
-   "title": "台新 Richart 卡訂機票折千碼",
-   "desc": "刷台新 Richart 卡預訂機票，結帳輸入指定優惠碼最高可折抵 $1,000。",
+   "title": "台新Richart卡訂機票折1000",
+   "desc": "結帳輸入台新Richart卡專屬優惠碼，預訂機票最高享1,000元折扣。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -5899,16 +6573,16 @@
    "code": "TSRICHART26F",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "機票折價券"
+   "item": "機票"
   },
   {
-   "id": "fda6092c8f",
+   "id": "660afdb601",
    "store": "trip",
    "type": "coupon",
-   "title": "玉山 Unicard 機票折千碼",
-   "desc": "使用玉山 Unicard 預訂機票，結帳輸入優惠代碼最高可現折 NT$1,000。",
+   "title": "玉山Unicard預訂機票折1000",
+   "desc": "輸入玉山Unicard指定優惠碼，預訂機票商品最高可現折1,000元。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -5918,34 +6592,16 @@
    "code": "ESUNUNICARD26F",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "機票折價券"
+   "item": "機票"
   },
   {
-   "id": "b8739abc67",
-   "store": "trip",
-   "type": "sale",
-   "title": "韓國自由行來回機票特惠",
-   "desc": "限時促銷韓國熱門航線，預訂韓國來回機票最低 NT$4,500 起。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "price": 4500,
-   "item": "韓國來回機票"
-  },
-  {
-   "id": "16e48ae279",
+   "id": "3ee4f329b3",
    "store": "trip",
    "type": "coupon",
-   "title": "聯邦 Visa 卡滿額折二千優惠碼",
-   "desc": "預訂全球機票輸入優惠代碼並使用聯邦 Visa 信用卡結帳，最高享 $2,000 折扣。",
+   "title": "聯邦Visa卡預訂機票折2000",
+   "desc": "刷聯邦銀行Visa信用卡預訂全球機票，輸入指定優惠碼可現折2,000元。",
    "start": null,
    "end": "2027-01-06",
    "aud": [],
@@ -5955,16 +6611,16 @@
    "code": "VGJZAWXIKV",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "全球機票折抵"
+   "item": "全球機票"
   },
   {
-   "id": "fb8efb6cef",
+   "id": "7bd35e4071",
    "store": "trip",
    "type": "coupon",
-   "title": "聯邦 Visa 卡亞洲機票折扣碼",
-   "desc": "使用聯邦 Visa 信用卡預訂亞洲精選航線機票，輸入代碼享折扣 $800。",
+   "title": "聯邦Visa卡亞洲機票折800",
+   "desc": "使用聯邦Visa信用卡預訂亞洲指定航線機票，憑優惠碼可立減800元。",
    "start": null,
    "end": "2027-01-06",
    "aud": [],
@@ -5974,16 +6630,16 @@
    "code": "SFNHDFLRSA",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "亞洲機票折抵"
+   "item": "亞洲機票"
   },
   {
-   "id": "787df172f7",
+   "id": "68dbc4ecaa",
    "store": "trip",
    "type": "sale",
-   "title": "LINE Bank 週三日韓泰預訂 85 折",
-   "desc": "每週三預訂日本、韓國及泰國的機票或飯店，使用 LINE Bank 卡結帳享 15% 折扣。",
+   "title": "LINE Bank日日韓泰享15%折",
+   "desc": "每週三使用LINE Bank卡結帳，預訂日韓泰機票與飯店享15%優惠。",
    "start": null,
    "end": "2027-06-30",
    "aud": [],
@@ -5993,16 +6649,16 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "日韓泰機票飯店折扣"
+   "item": "日韓泰機票飯店"
   },
   {
-   "id": "f0e7e47f5c",
+   "id": "8b27b0d3d4",
    "store": "trip",
    "type": "coupon",
-   "title": "台灣景點體驗 95 折優惠碼",
-   "desc": "預訂台灣在地景點門票與活動體驗，結帳輸入優惠代碼即享限時 95 折。",
+   "title": "台灣景點體驗限時95折",
+   "desc": "預訂台灣熱門景點門票與活動體驗，輸入指定折扣碼享有95折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -6010,16 +6666,16 @@
    "code": "TWHOT5",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "台灣門票體驗折扣"
+   "item": "景點門票"
   },
   {
-   "id": "6c24371e0c",
+   "id": "cbcf62eb79",
    "store": "trip",
-   "type": "coupon",
-   "title": "App 限定新戶機場接送 85 折",
-   "desc": "限定透過 Trip.com App 領取，新用戶預訂機場接送服務最高享 85 折優惠。",
+   "type": "sale",
+   "title": "App新戶預訂機場接送享85折",
+   "desc": "新用戶透過Trip.com App預訂機場接駁服務，享最高85折優惠。",
    "start": null,
    "end": null,
    "aud": [
@@ -6031,28 +6687,26 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "機場接送折扣"
+   "item": "機場接送"
   },
   {
-   "id": "8aea8f7e4b",
+   "id": "5f9c7ceab7",
    "store": "trip",
-   "type": "event",
-   "title": "邀請好友預訂賺 Trip Coins",
-   "desc": "邀請好友加入預訂，每位可獲得 NT$300 獎勵，最高累計賺取價值 NT$3,000 點數。",
+   "type": "cashback",
+   "title": "邀請好友註冊最高領3000元",
+   "desc": "成功邀請好友預訂行程即可獲得點數獎勵，累計最高可得3,000元折抵金。",
    "start": null,
    "end": null,
    "aud": [],
-   "cond": [
-    "member"
-   ],
+   "cond": [],
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto",
-   "item": "Trip Coins 點數"
+   "item": "Trip Coins"
   },
   {
    "id": "7a53030954",
@@ -6158,31 +6812,31 @@
    "origin": "demo"
   },
   {
-   "id": "9f70db17bc",
+   "id": "fa939e4a22",
    "store": "wemo",
    "type": "sale",
-   "title": "新用戶加入享趟趟起步價0元",
-   "desc": "新加入會員即可享有騎乘趟趟起步價0元優惠，體驗便利通勤。",
+   "title": "新加入會員享趟趟起步價 0 元",
+   "desc": "新用戶加入 WeMo 騎乘，即可享有每趟起步價 0 元優惠。",
    "start": null,
    "end": null,
    "aud": [
     "newbie"
    ],
    "cond": [
-    "member"
+    "app"
    ],
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto"
   },
   {
-   "id": "198bdcf0f0",
+   "id": "9b1bba8b71",
    "store": "wemo",
    "type": "cashback",
-   "title": "銀行結帳最高享10%回饋",
-   "desc": "騎車使用指定銀行卡片結帳，最高可享10%回饋優惠。",
+   "title": "騎乘結帳指定銀行最高享 10% 回饋",
+   "desc": "使用指定銀行結帳騎乘費用，最高可享有 10% 回饋。",
    "start": null,
    "end": null,
    "aud": [],
@@ -6192,7 +6846,45 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "6a3f66ca0d",
+   "store": "wemo",
+   "type": "coupon",
+   "title": "WeMo 十週年看騎乘回顧送騎乘券",
+   "desc": "將 App 更新至最新版並觀看完十年騎乘回顧，即可獲得騎乘券並抽手機。",
+   "start": "2026-10-12",
+   "end": null,
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "4676dc4e00",
+   "store": "wemo",
+   "type": "trial",
+   "title": "入住雀客新用戶享首日免費騎乘",
+   "desc": "活動期間入住全台雀客飯店，新用戶可享 WeMo 首日免費騎乘，現省 349 元。",
+   "start": "2026-09-18",
+   "end": null,
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto"
   },
   {
@@ -6608,39 +7300,23 @@
    "item": "超值套餐"
   },
   {
-   "id": "06b8305fc7",
+   "id": "3693e7567b",
    "store": "yt",
    "type": "plan",
-   "title": "YouTube Premium 學生優惠方案",
-   "desc": "高等教育機構在學生通過驗證後，能以折扣價享有去廣告與離線下載等會員權益，每年需重新驗證，最長可享 4 年。",
+   "title": "YouTube 學生會員專屬訂閱折扣",
+   "desc": "經SheerID驗證的大專院校在學學生，可享最長4年優惠費率訂閱Premium或Music方案，每年需重新驗證。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
-   "code": "",
-   "source": "https://support.google.com/youtube/answer/9158808",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "58b42eb8df",
-   "store": "yt",
-   "type": "plan",
-   "title": "YouTube Music Premium 學生優惠方案",
-   "desc": "經驗證的大專院校在學學生可以折扣費率訂閱音樂服務，享無廣告聆聽與離線下載，最長可連續享有 4 年優惠期。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
+   "cond": [
+    "member"
    ],
-   "cond": [],
    "code": "",
    "source": "https://support.google.com/youtube/answer/9158808",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
+   "checked_at": "2026-12-12T20:10:03+08:00",
    "origin": "auto"
   }
  ],
