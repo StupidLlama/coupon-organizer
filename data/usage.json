@@ -1445,5 +1445,29 @@
     "last_error": ""
    }
   }
+ },
+ {
+  "time": "2026-12-13T17:55:04+08:00",
+  "kind": "daily",
+  "models": {
+   "gemini-3.8-flash": {
+    "requests": 24,
+    "ok": 21,
+    "http_429": 3,
+    "http_5xx": 0,
+    "input_tokens": 89682,
+    "output_tokens": 36180,
+    "last_error": "HTTP 429：You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+   },
+   "gemini-3.7-flash": {
+    "requests": 7,
+    "ok": 5,
+    "http_429": 2,
+    "http_5xx": 0,
+    "input_tokens": 18764,
+    "output_tokens": 2601,
+    "last_error": "HTTP 429：You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+   }
+  }
  }
 ]
