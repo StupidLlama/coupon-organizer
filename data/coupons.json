@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T17:55:04+08:00",
+ "updated_at": "2026-12-14T18:20:03+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -2030,6 +2030,28 @@
    "via": "蘋果仁"
   },
   {
+   "id": "965e17a85f",
+   "store": "kfc",
+   "type": "sale",
+   "title": "肯德基買香草紙包雞免費加雞汁飯",
+   "desc": "購買指定義式香草紙包雞餐點，即可免費加贈雞汁風味飯1份。",
+   "start": "2026-12-14",
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362936",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "雞汁風味飯1份",
+   "via": "食尚玩家"
+  },
+  {
    "id": "1c31a630da",
    "store": "kfc",
    "type": "sale",
@@ -2051,29 +2073,6 @@
    ],
    "price": 888,
    "item": "末日派對盒",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "5d28db84e4",
-   "store": "kfc",
-   "type": "sale",
-   "title": "肯德基花生熔岩咔啦雞腿堡組合特價555元",
-   "desc": "購買花生熔岩咔啦雞腿堡組合特價555元，現省261元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/hot/362693",
-   "redeem_url": "",
-   "checked_at": "2026-12-06T11:30:59+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 555,
-   "item": "花生熔岩咔啦雞腿堡組合",
    "via": "食尚玩家"
   },
   {
@@ -2438,168 +2437,6 @@
    "item": "盒裝濾掛浸泡咖啡"
   },
   {
-   "id": "19b4f54f5b",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "蛋捲冰淇淋買一送一",
-   "desc": "開啟麥當勞 App 領取優惠券即可使用買一送一。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "蛋捲冰淇淋",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "df3f858e95",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "買早餐套餐送薯餅",
-   "desc": "使用麥當勞 App 領券，購買早餐套餐即免費送薯餅。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast"
-   ],
-   "item": "早餐套餐送薯餅",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "b1fc3683f0",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "買超值全餐送蘋果派",
-   "desc": "使用麥當勞 App 領券，購買超值全餐即免費送蘋果派。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "超值全餐送蘋果派",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "7f4eeea451",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "買超值全餐送小杯玉米湯",
-   "desc": "使用麥當勞 App 領券，購買超值全餐即送小杯玉米湯。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "超值全餐送小杯玉米湯",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "76e707d7ae",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "手機點餐滿 200 送 4 塊麥克雞塊",
-   "desc": "使用 App 手機點餐滿 200 元送 4 塊麥克雞塊。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335167",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "4塊麥克雞塊",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "ed433720bf",
-   "store": "mcd",
-   "type": "sale",
-   "title": "麥當勞蛋捲冰淇淋買一送一",
-   "desc": "雙 12 週末檔期購買蛋捲冰淇淋享買一送一優惠。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://applealmond.com/posts/335196",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "蛋捲冰淇淋",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "4dfc0a42db",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP蛋捲冰淇淋買一送一",
-   "desc": "於麥當勞APP領取指定優惠券，可享蛋捲冰淇淋買一送一。",
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362895",
-   "redeem_url": "",
-   "checked_at": "2026-12-13T17:55:04+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "蛋捲冰淇淋",
-   "via": "食尚玩家"
-  },
-  {
    "id": "d240bae040",
    "store": "mcd",
    "type": "coupon",
@@ -2670,6 +2507,255 @@
    "via": "食尚玩家"
   },
   {
+   "id": "f3fe4d0de0",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP買霸牛堡套餐送4塊麥克雞塊",
+   "desc": "會員於麥當勞APP領取優惠券，購買霸牛堡套餐即贈送4塊麥克雞塊一份。",
+   "start": null,
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "霸牛堡套餐＋4塊雞塊",
+   "via": "今周刊"
+  },
+  {
+   "id": "1ffb2d8f8e",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP中杯飲品買一送一",
+   "desc": "會員憑APP優惠券，享單點中杯檸檬紅茶、中杯可樂或雪碧買一送一優惠。",
+   "start": null,
+   "end": "2026-12-15",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "中杯飲料買一送一",
+   "via": "今周刊"
+  },
+  {
+   "id": "4dfc0a42db",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP蛋捲冰淇淋買一送一",
+   "desc": "會員於麥當勞APP兌換優惠券，享單點蛋捲冰淇淋買一送一優惠。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "item": "蛋捲冰淇淋買一送一",
+   "via": "今周刊"
+  },
+  {
+   "id": "262a165046",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP點心買一送一優惠",
+   "desc": "於麥當勞APP領取指定優惠券，享中薯、薯餅或蛋捲冰淇淋買一送一。",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362936",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "snack"
+   ],
+   "item": "中薯薯餅或冰淇淋",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "500597ea56",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP單點薯餅買一送一",
+   "desc": "限早餐時段使用APP會員專屬優惠券，享單點薯餅買一送一優惠。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast"
+   ],
+   "item": "薯餅買一送一",
+   "via": "今周刊"
+  },
+  {
+   "id": "80b1058257",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP單點中薯買一送一",
+   "desc": "登入麥當勞APP領取會員限定優惠券，享單點中份薯條買一送一。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "snack",
+    "dinner",
+    "late"
+   ],
+   "item": "中薯買一送一",
+   "via": "今周刊"
+  },
+  {
+   "id": "fe91426e6f",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP單點雙餡派送小薯",
+   "desc": "會員憑APP優惠券單點藍莓卡士達雙餡派，即可免費獲贈小份薯條一份。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "item": "雙餡派＋小薯",
+   "via": "今周刊"
+  },
+  {
+   "id": "7724120b34",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP買超值全餐送蘋果派",
+   "desc": "使用麥當勞APP會員優惠券，購買任一超值全餐即贈送蘋果派一份。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "超值全餐＋蘋果派",
+   "via": "今周刊"
+  },
+  {
+   "id": "d10c0746fd",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP買超值全餐送小杯玉米湯",
+   "desc": "憑麥當勞APP會員優惠券購買任一超值全餐，即贈送小杯玉米濃湯一杯。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "超值全餐＋小玉米湯",
+   "via": "今周刊"
+  },
+  {
+   "id": "c03af8e1b5",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞APP手機點餐滿額送4塊麥克雞塊",
+   "desc": "使用麥當勞APP手機點餐功能，單筆消費金額滿200元即贈4塊麥克雞塊。",
+   "start": null,
+   "end": "2026-12-20",
+   "aud": [],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "snack",
+    "dinner",
+    "late"
+   ],
+   "item": "4塊麥克雞塊",
+   "via": "今周刊"
+  },
+  {
    "id": "72399f242c",
    "store": "mcd",
    "type": "coupon",
@@ -2695,52 +2781,58 @@
    "via": "蘋果仁"
   },
   {
-   "id": "d3a611e247",
+   "id": "ba6e8f58a5",
+   "store": "mcd",
+   "type": "coupon",
+   "title": "麥當勞歡樂送首購享中薯買一送一",
+   "desc": "首次使用麥當勞歡樂送訂餐，憑APP優惠享單點中份薯條買一送一好康。",
+   "start": null,
+   "end": "2026-12-26",
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "snack",
+    "dinner",
+    "late"
+   ],
+   "item": "中薯買一送一",
+   "via": "今周刊"
+  },
+  {
+   "id": "f7cdf0136e",
    "store": "mos",
-   "type": "sale",
-   "title": "摩斯漢堡早餐79元",
-   "desc": "經典蛋堡3選1搭方塊薯餅與大杯冰紅茶特價79元，須透過APP輸入優惠碼",
-   "start": "2026-12-09",
-   "end": "2026-12-13",
+   "type": "coupon",
+   "title": "摩斯漢堡米派加摩斯咖啡特價79元",
+   "desc": "透過APP或自助點餐機輸入優惠碼122514，指定米派搭中杯咖啡特價79元。",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
    "aud": [],
    "cond": [
     "app"
    ],
-   "code": "122509",
-   "source": "https://supertaste.tvbs.com.tw/pack/362812",
+   "code": "122514",
+   "source": "https://supertaste.tvbs.com.tw/pack/362936",
    "redeem_url": "",
-   "checked_at": "2026-12-08T15:47:30+08:00",
+   "checked_at": "2026-12-14T18:20:03+08:00",
    "origin": "tip",
    "meal": [
-    "breakfast"
+    "breakfast",
+    "snack",
+    "drink"
    ],
    "price": 79,
-   "item": "經典蛋堡套餐",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "61f79b9617",
-   "store": "mos",
-   "type": "coupon",
-   "title": "摩斯漢堡早餐套餐79元",
-   "desc": "透過APP或自助點餐機輸入優惠碼享經典蛋堡加薯餅及紅茶79元",
-   "start": "2026-12-09",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "app",
-    "store"
-   ],
-   "code": "122509",
-   "source": "https://supertaste.tvbs.com.tw/pack/362884",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast"
-   ],
-   "price": 79,
-   "item": "經典蛋堡套餐",
+   "item": "米派加中杯摩斯咖啡",
    "via": "食尚玩家"
   },
   {
@@ -4293,146 +4385,6 @@
    "item": "比薩造型購物袋"
   },
   {
-   "id": "3bb001ce26",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11 開心果奶蓋瑪奇朵特價 69 元",
-   "desc": "門市購買開心果奶蓋瑪奇朵享單杯特價 69 元優惠。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335196",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 69,
-   "item": "開心果奶蓋瑪奇朵",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "0bd01451f7",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11 指定抹茶焙茶拿鐵任選 2 杯 99 元",
-   "desc": "門市任選日本靜岡濃抹茶拿鐵或鹿兒島濃焙茶拿鐵，享 2 杯 99 元優惠。",
-   "start": null,
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/335196",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 99,
-   "item": "茶拿鐵 2 杯",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "3dd667ad37",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11開心果奶蓋瑪奇朵單杯特價69元",
-   "desc": "門市購買CITY CAFE開心果奶蓋瑪奇朵享限時特價單杯69元。",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362899",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 69,
-   "item": "開心果奶蓋瑪奇朵",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "0d73cebcfe",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11濃抹茶與焙茶拿鐵任選2杯99元",
-   "desc": "門市購買CITY CAFE濃抹茶拿鐵或焙茶拿鐵，享任選2杯特價99元。",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362899",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 99,
-   "item": "抹茶或焙茶拿鐵2杯",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "61609ea4c5",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11酷聖霜霜淇淋買一送一",
-   "desc": "限指定門市，酷聖霜霜淇淋享買一送一優惠，兩支特價59元。",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362899",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "price": 59,
-   "item": "酷聖霜2支",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "f9a9046434",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11雪淋霜霜淇淋第2件10元",
-   "desc": "限指定門市，雪淋霜霜淇淋享第2件10元，兩支特價59元。",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362899",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "price": 59,
-   "item": "雪淋霜2支",
-   "via": "食尚玩家"
-  },
-  {
    "id": "45a4a62364",
    "store": "s711",
    "type": "sale",
@@ -4489,23 +4441,6 @@
    "origin": "tip",
    "item": "BEAMS聯名服飾配件",
    "via": "食尚玩家"
-  },
-  {
-   "id": "186eac0ecc",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星送禮生日驚喜分享優惠",
-   "desc": "使用星送禮平台分享生日驚喜，享有指定活動組合優惠。",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
-   "item": "星送禮生日驚喜組合"
   },
   {
    "id": "2ea7a4c95f",
@@ -5596,11 +5531,11 @@
    "origin": "auto"
   },
   {
-   "id": "1f18735d4a",
+   "id": "9fe26b8116",
    "store": "spotify",
    "type": "trial",
-   "title": "Premium 個人方案免費試用 3 個月",
-   "desc": "未曾試用過的新用戶享前 3 個月 0 元，期滿後每月 168 元，可隨時取消。",
+   "title": "Spotify Premium 個人方案免費試用 3 個月",
+   "desc": "未曾試用過 Premium 的新用戶享前 3 個月免費，期滿後每月 168 元，可隨時取消。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -5610,9 +5545,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-13T17:55:04+08:00",
+   "checked_at": "2026-12-14T18:20:03+08:00",
    "origin": "auto",
-   "item": "個人方案3個月"
+   "item": "個人方案3個月試用"
   },
   {
    "id": "09f1a62965",
@@ -5632,11 +5567,11 @@
    "origin": "demo"
   },
   {
-   "id": "fb3f3bb510",
+   "id": "38d79aeb9e",
    "store": "spotify",
    "type": "trial",
-   "title": "Premium 學生方案免費試用 1 個月",
-   "desc": "通過認證且未曾試用過的大專院校學生，享首月免費，後續每月 88 元。",
+   "title": "Spotify Premium 學生方案免費試用 1 個月",
+   "desc": "通過認證之大專院校學生且未曾試用過者，享首月免費試用，之後每月 88 元。",
    "start": null,
    "end": null,
    "aud": [
@@ -5647,9 +5582,9 @@
    "code": "",
    "source": "https://www.spotify.com/tw/premium/",
    "redeem_url": "",
-   "checked_at": "2026-12-13T17:55:04+08:00",
+   "checked_at": "2026-12-14T18:20:03+08:00",
    "origin": "auto",
-   "item": "學生方案1個月"
+   "item": "學生方案1個月試用"
   },
   {
    "id": "56c66c37f8",
@@ -6880,6 +6815,80 @@
     "dinner"
    ],
    "item": "龍蝦嫩煎鮮魚",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "ff965e263d",
+   "store": "wowprime",
+   "type": "event",
+   "title": "阪前鐵板燒對中姓名享第2客75折",
+   "desc": "平日2人同行內用，姓名含火、藝、之、宴同音任1字，第2客套餐享75折。",
+   "start": "2026-12-14",
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362936",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "第2客套餐75折",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "a237b1c0ba",
+   "store": "wowprime",
+   "type": "event",
+   "title": "原燒內用多人套餐打卡送松阪豬與白蝦",
+   "desc": "內用消費指定多人套餐並於社群打卡指定標籤，免費送松阪豬加6隻白蝦。",
+   "start": "2026-12-14",
+   "end": "2027-01-03",
+   "aud": [
+    "family"
+   ],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362936",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "松阪豬與6隻白蝦",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "a50fe22011",
+   "store": "wowprime",
+   "type": "sale",
+   "title": "享鴨平日指定套餐贈280元料理",
+   "desc": "平日到店內用消費指定套餐，免費贈送價值280元的料理1份。",
+   "start": "2026-12-14",
+   "end": "2027-01-29",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/362936",
+   "redeem_url": "",
+   "checked_at": "2026-12-14T18:20:03+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "指定料理1份",
    "via": "食尚玩家"
   },
   {
