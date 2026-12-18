@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:34:09+08:00",
+ "updated_at": "2026-12-18T09:45:26+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -1602,82 +1602,6 @@
    "item": "青年學生方案"
   },
   {
-   "id": "6b26e37664",
-   "store": "laya",
-   "type": "sale",
-   "title": "拉亞漢堡天空の抹茶APP優惠",
-   "desc": "透過APP點餐線上支付滿200元且包含聯名餐點可抽日本靜岡之旅，並享APP獨家優惠價",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "app",
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.beauty321.com/post/66493?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner"
-   ],
-   "price": 200,
-   "item": "天空抹茶聯名餐點",
-   "via": "美麗佳人"
-  },
-  {
-   "id": "50f6632295",
-   "store": "laya",
-   "type": "sale",
-   "title": "foodpanda拉亞漢堡抹茶75折",
-   "desc": "透過foodpanda點購抹茶聯名系列套餐享75折優惠",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.beauty321.com/post/66493?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner"
-   ],
-   "item": "抹茶聯名系列套餐",
-   "via": "美麗佳人"
-  },
-  {
-   "id": "124733073f",
-   "store": "laya",
-   "type": "sale",
-   "title": "Uber Eats拉亞漢堡抹茶8折",
-   "desc": "透過Uber Eats點購抹茶聯名系列享8折優惠",
-   "start": "2025-03-04",
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.beauty321.com/post/66493?utm_source=rss&utm_medium=sourceurl&utm_campaign=exchange",
-   "redeem_url": "",
-   "checked_at": "2026-12-10T18:26:32+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner"
-   ],
-   "item": "抹茶聯名系列",
-   "via": "美麗佳人"
-  },
-  {
    "id": "731ba4d3d3",
    "store": "laya",
    "type": "coupon",
@@ -2288,23 +2212,6 @@
    "checked_at": "2026-12-13T17:55:04+08:00",
    "origin": "auto",
    "item": "看片金"
-  },
-  {
-   "id": "ba83882f5f",
-   "store": "netflix",
-   "type": "plan",
-   "title": "年繳方案省下 2 個月",
-   "desc": "一次繳清全年，適合全家共用。",
-   "start": "2026-10-07",
-   "end": "2026-12-17",
-   "aud": [
-    "family"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "",
-   "checked_at": "2026-10-28T20:45:00+08:00",
-   "origin": "demo"
   },
   {
    "id": "0765a32d5d",
@@ -3519,27 +3426,6 @@
    "checked_at": "2026-12-04T19:22:25+08:00",
    "origin": "tip",
    "item": "BEAMS聯名服飾配件",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "4f33e729f9",
-   "store": "sbux",
-   "type": "sale",
-   "title": "指定飲品連續３天享第２杯半價",
-   "desc": "購買２杯大杯以上容量、口味一致的指定飲品，即可享第２杯半價優惠。",
-   "start": "2026-12-15",
-   "end": "2026-12-17",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362923",
-   "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "item": "大杯指定飲品",
    "via": "食尚玩家"
   },
   {
@@ -4957,26 +4843,6 @@
    "origin": "demo"
   },
   {
-   "id": "cd5cae7b64",
-   "store": "thsr",
-   "type": "sale",
-   "title": "高鐵大學生指定車次5折起",
-   "desc": "大專院校在學生搭乘指定車次對號座享5折、75折或88折，乘車須備妥學生證正本查驗。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
-   "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "auto",
-   "price": 20,
-   "item": "高鐵指定車次車票"
-  },
-  {
    "id": "4a4f51d3e8",
    "store": "thsr",
    "type": "sale",
@@ -5120,6 +4986,26 @@
    "redeem_url": "",
    "checked_at": "2026-12-17T10:34:09+08:00",
    "origin": "auto"
+  },
+  {
+   "id": "550a5fc3da",
+   "store": "thsr",
+   "type": "plan",
+   "title": "大專院校學生搭高鐵指定車次5折起",
+   "desc": "出示有效學生證搭乘指定車次標準車廂對號座，可享全額票價5折、75折或88折優惠。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
+   "redeem_url": "",
+   "checked_at": "2026-12-18T09:45:26+08:00",
+   "origin": "auto",
+   "price": 20,
+   "item": "高鐵指定車次標準車廂車票"
   },
   {
    "id": "77110d4754",
