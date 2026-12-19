@@ -1634,5 +1634,38 @@
     "last_error": ""
    }
   }
+ },
+ {
+  "time": "2026-12-19T09:31:23+08:00",
+  "kind": "daily",
+  "models": {
+   "gemini-3.8-flash": {
+    "requests": 2,
+    "ok": 0,
+    "http_429": 0,
+    "http_5xx": 2,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "last_error": "HTTP 503：This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   },
+   "gemini-3.7-flash": {
+    "requests": 7,
+    "ok": 4,
+    "http_429": 0,
+    "http_5xx": 3,
+    "input_tokens": 23843,
+    "output_tokens": 4781,
+    "last_error": "HTTP 503：This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   },
+   "gemini-3.6-flash": {
+    "requests": 6,
+    "ok": 5,
+    "http_429": 0,
+    "http_5xx": 1,
+    "input_tokens": 8372,
+    "output_tokens": 9169,
+    "last_error": "HTTP 503：This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   }
+  }
  }
 ]
