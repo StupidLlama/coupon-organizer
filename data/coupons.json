@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:31:23+08:00",
+ "updated_at": "2026-12-20T09:04:24+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -1262,11 +1262,11 @@
    "origin": "auto"
   },
   {
-   "id": "37179336d6",
+   "id": "c1e2526258",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent 全新改版送汽車折抵券",
-   "desc": "於App輸入兌換碼可領取30至120分鐘汽車折抵券共14張，部分時數有車款或租期限制。",
+   "title": "iRent 全新改版贈送汽車折抵券",
+   "desc": "於 App 輸入優惠碼可獲得汽車 30 至 120 分鐘折抵券共 14 張。",
    "start": "2026-11-03",
    "end": "2026-12-31",
    "aud": [],
@@ -1277,15 +1277,16 @@
    "code": "全新改版",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "汽車折抵券14張"
   },
   {
-   "id": "fbb7903e5f",
+   "id": "c604672b53",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent 新會員共享初體驗禮包",
-   "desc": "新會員於App輸入兌換碼享汽車30分及60分折抵券各1張，領券後效期30天，與好友序號擇一。",
+   "title": "iRent 新會員限定禮包",
+   "desc": "新會員於 App 輸入優惠碼，可獲得汽車 30 分鐘與 60 分鐘折抵券各 1 張。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -1298,15 +1299,16 @@
    "code": "共享初體驗",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "汽車折抵券2張"
   },
   {
-   "id": "8ac811fe80",
+   "id": "08860990db",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent Pass訂閱會員12月限定禮",
-   "desc": "Pass訂閱會員於App輸入兌換碼可獲汽車60分與120分折抵券各2張，120分券須滿10小時。",
+   "title": "iRent Pass 訂閱會員 12 月優惠",
+   "desc": "iRent Pass 會員於 App 輸入優惠碼，享汽車 60 與 120 分鐘折抵券各 2 張。",
    "start": "2026-12-01",
    "end": "2026-12-31",
    "aud": [],
@@ -1318,15 +1320,16 @@
    "code": "十二月訂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "汽車折抵券4張"
   },
   {
    "id": "3b438c5727",
    "store": "irent",
    "type": "coupon",
    "title": "iRent 當月壽星生日禮包",
-   "desc": "當月壽星於App輸入兌換碼可領汽車30分與60分折抵券各1張，領取後30天內有效，限領一次。",
+   "desc": "當月壽星於 App 輸入優惠碼，即可獲得汽車 30 分鐘及 60 分鐘折抵券各 1 張。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1337,8 +1340,9 @@
    "code": "生日快樂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "汽車折抵券2張"
   },
   {
    "id": "89096d43ca",
@@ -2021,11 +2025,11 @@
    "via": "食尚玩家"
   },
   {
-   "id": "9e8435474f",
+   "id": "8f70293f05",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 免費試用 1 個月",
-   "desc": "個人版、家用版及進階版訂閱方案提供免費試用 1 個月，需登入微軟帳戶，試用期滿將依所選方案自動續訂。",
+   "title": "Microsoft 365 個人版 免費試用 1 個月",
+   "desc": "適合一人使用，可於多台裝置使用 Office 應用與 1TB 雲端空間，享首月免費體驗。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2035,9 +2039,64 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto",
-   "item": "M365一個月試用"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "bf41ff3467",
+   "store": "ms365",
+   "type": "trial",
+   "title": "Microsoft 365 家用版 免費試用 1 個月",
+   "desc": "支援 1 至 6 人共用，包含 2TB 雲端空間與完整生產力工具，享 1 個月免費試用。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "family"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
+   "redeem_url": "",
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "f025c2e1a4",
+   "store": "ms365",
+   "type": "trial",
+   "title": "Microsoft 365 進階版 免費試用 1 個月",
+   "desc": "具備更廣泛的進階 Copilot 與代理型 AI 功能，可免費體驗試用 1 個月。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
+   "redeem_url": "",
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "b3c96ca91e",
+   "store": "ms365",
+   "type": "plan",
+   "title": "大專院校學生專屬 Microsoft 365 優惠",
+   "desc": "符合大專院校學生資格者，可享有專屬 Microsoft 365 訂閱優惠與必備工具。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
+   "redeem_url": "",
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto"
   },
   {
    "id": "eb34f5da6e",
@@ -2154,32 +2213,11 @@
    "origin": "demo"
   },
   {
-   "id": "23a561b03c",
+   "id": "24e4536a95",
    "store": "notion",
    "type": "plan",
-   "title": "大專院校師生免費個人教育方案",
-   "desc": "認證大專院校師生以學校信箱登入，即可免費使用教育方案，享有10GB儲存空間及30天頁面歷史記錄。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student",
-    "worker"
-   ],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.notion.com/en-us/help/notion-for-education",
-   "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "f9e43487b5",
-   "store": "notion",
-   "type": "plan",
-   "title": "大專院校學生組織免費教育方案",
-   "desc": "通過審核的學生社團組織，全體成員可免費升級教育方案進行多人協作，支援最多100名訪客與10GB空間。",
+   "title": "Notion 個人教育方案免費升級",
+   "desc": "經認可的大學學生及教職員使用學校信箱驗證，可免費升級個人教育方案，每年需重新驗證。",
    "start": null,
    "end": null,
    "aud": [
@@ -2191,15 +2229,37 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "個人教育方案"
   },
   {
-   "id": "f9466c1c86",
+   "id": "0cc3412b65",
+   "store": "notion",
+   "type": "plan",
+   "title": "Notion 學生組織教育方案免費升級",
+   "desc": "經認可的大學學生社團組織提交申請審核通過後，可免費升級支援多人協作的教育方案。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "student"
+   ],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.notion.com/en-us/help/notion-for-education",
+   "redeem_url": "",
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "學生組織教育方案"
+  },
+  {
+   "id": "2c7bb8b503",
    "store": "notion",
    "type": "trial",
-   "title": "合格新創享商業方案最長6個月免費",
-   "desc": "尚未付費之新創團隊新客戶，符合資格可申請獲得1至6個月免費Notion商業方案，並包含每月AI額度。",
+   "title": "新創團隊免費享有 Business 方案最高 6 個月",
+   "desc": "符合資格且未付費的新創團隊，可申請免費獲贈 1 到 6 個月 Business 方案與每月 AI 額度。",
    "start": null,
    "end": null,
    "aud": [
@@ -2212,8 +2272,9 @@
    "code": "",
    "source": "https://www.notion.com/en-us/help/notion-for-education",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "商務方案免費試用"
   },
   {
    "id": "37e9096e76",
@@ -5318,11 +5379,11 @@
    "origin": "demo"
   },
   {
-   "id": "2fd89ba7ca",
+   "id": "85782207ed",
    "store": "wemo",
    "type": "coupon",
-   "title": "嘉義市管樂節日租包車折 100",
-   "desc": "2026/12/18 至 2025/1/1 騎 WeMo 日租包車暢遊嘉義，輸入優惠碼現折 100 元。",
+   "title": "嘉義管樂節日租包車折價",
+   "desc": "租用嘉義日租包車並輸入優惠碼，最高可折抵 100 元。",
    "start": "2026-12-18",
    "end": "2027-01-01",
    "aud": [],
@@ -5330,83 +5391,49 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "日租包車折價"
   },
   {
-   "id": "7293ac2fc3",
-   "store": "wemo",
-   "type": "cashback",
-   "title": "銀行綁定騎車最高 10% 回饋",
-   "desc": "使用指定銀行信用卡或支付結帳，騎車消費最高享 10% 回饋。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "4354417d3b",
+   "id": "5193f80e42",
    "store": "wemo",
    "type": "event",
-   "title": "大台北及高雄上千車位免費停",
-   "desc": "在大台北與高雄地區指定停車場享有專屬免費停車優惠。",
+   "title": "雀客住客享新戶首日免費騎",
+   "desc": "入住全台雀客飯店的新會員，可獲贈首日免費騎乘優惠。",
    "start": null,
    "end": null,
-   "aud": [],
+   "aud": [
+    "newbie"
+   ],
    "cond": [],
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "首日免費騎"
   },
   {
-   "id": "bafea823c2",
+   "id": "b72e90cfe0",
    "store": "wemo",
-   "type": "sale",
-   "title": "新會員首趟起步價 0 元",
-   "desc": "現在加入成為新會員，即可享有趟趟起步價 0 元的優惠。",
+   "type": "plan",
+   "title": "加入 WeMo 趟趟起步價 0 元",
+   "desc": "新用戶加入使用服務，可享有每趟騎乘起步價 0 元優惠。",
    "start": null,
    "end": null,
    "aud": [
     "newbie"
    ],
    "cond": [
-    "app",
     "member"
    ],
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "bcd9c33ed9",
-   "store": "wemo",
-   "type": "trial",
-   "title": "雀客聯名住房新戶首日免費",
-   "desc": "新用戶入住全台雀客飯店專案，享首日免費騎乘優惠省 349 元。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "newbie"
-   ],
-   "cond": [
-    "bundle"
-   ],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-20T09:04:24+08:00",
+   "origin": "auto",
+   "item": "起步價免費"
   },
   {
    "id": "60035e3b58",
