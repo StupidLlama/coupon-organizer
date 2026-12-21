@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:04:24+08:00",
+ "updated_at": "2026-12-21T09:25:55+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -456,29 +456,6 @@
    "redeem_url": "",
    "checked_at": "2026-12-06T11:30:59+08:00",
    "origin": "auto"
-  },
-  {
-   "id": "f743f23888",
-   "store": "bk",
-   "type": "sale",
-   "title": "華堡日套餐特價179元加1元送雞薯條",
-   "desc": "華堡套餐限時特價179元現折52元，購買套餐還可享1元加購8入雞薯條升級雙配餐。",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.burgerking.com.tw/news",
-   "redeem_url": "",
-   "checked_at": "2026-12-13T17:55:04+08:00",
-   "origin": "auto",
-   "meal": [
-    "lunch",
-    "dinner",
-    "late"
-   ],
-   "price": 179,
-   "item": "華堡套餐"
   },
   {
    "id": "0fe1447e2d",
@@ -995,6 +972,53 @@
    "item": "洗衣機"
   },
   {
+   "id": "7027b4dfe0",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家冬至咖啡茶飲寄杯買 5 送 5 起",
+   "desc": "透過全家 APP 並以全盈+PAY 結帳，享經典美式、拿鐵與指定茶飲買 5 送 5 至買 20 送 20。",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "aud": [],
+   "cond": [
+    "app",
+    "pay"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 200,
+   "item": "指定茶飲10杯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "babb498eac",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家特濃咖啡與果茶第二杯 10 元",
+   "desc": "至門市或 APP 購買大杯特濃美式、特濃拿鐵或特大杯冰柳丁橙柚綠享同品項第二杯 10 元。",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 65,
+   "item": "大杯特濃美式2杯",
+   "via": "蘋果仁"
+  },
+  {
    "id": "63c7818c48",
    "store": "fami",
    "type": "sale",
@@ -1262,11 +1286,11 @@
    "origin": "auto"
   },
   {
-   "id": "c1e2526258",
+   "id": "dd33e89808",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent 全新改版贈送汽車折抵券",
-   "desc": "於 App 輸入優惠碼可獲得汽車 30 至 120 分鐘折抵券共 14 張。",
+   "title": "全新改版限時汽車折抵券禮包",
+   "desc": "於 App 輸入兌換碼即可獲得汽車 30 至 120 分鐘折抵券共 14 張。",
    "start": "2026-11-03",
    "end": "2026-12-31",
    "aud": [],
@@ -1277,16 +1301,16 @@
    "code": "全新改版",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
-   "item": "汽車折抵券14張"
+   "item": "汽車折抵券"
   },
   {
-   "id": "c604672b53",
+   "id": "93c951da21",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent 新會員限定禮包",
-   "desc": "新會員於 App 輸入優惠碼，可獲得汽車 30 分鐘與 60 分鐘折抵券各 1 張。",
+   "title": "新會員限定共享初體驗禮包",
+   "desc": "新會員輸入兌換碼可獲得汽車 30 分鐘與 60 分鐘折抵券各 1 張。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -1299,16 +1323,16 @@
    "code": "共享初體驗",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
-   "item": "汽車折抵券2張"
+   "item": "汽車折抵券"
   },
   {
-   "id": "08860990db",
+   "id": "9f88272536",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent Pass 訂閱會員 12 月優惠",
-   "desc": "iRent Pass 會員於 App 輸入優惠碼，享汽車 60 與 120 分鐘折抵券各 2 張。",
+   "title": "十二月訂閱會員限定汽車折抵券",
+   "desc": "iRent Pass 會員輸入兌換碼可領取汽車 60 及 120 分鐘折抵券各 2 張。",
    "start": "2026-12-01",
    "end": "2026-12-31",
    "aud": [],
@@ -1320,16 +1344,16 @@
    "code": "十二月訂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
-   "item": "汽車折抵券4張"
+   "item": "汽車折抵券"
   },
   {
-   "id": "3b438c5727",
+   "id": "0b3f6b7ced",
    "store": "irent",
    "type": "coupon",
-   "title": "iRent 當月壽星生日禮包",
-   "desc": "當月壽星於 App 輸入優惠碼，即可獲得汽車 30 分鐘及 60 分鐘折抵券各 1 張。",
+   "title": "當月壽星專屬生日禮包",
+   "desc": "當月壽星會員輸入兌換碼即可獲贈汽車 30 分鐘及 60 分鐘折抵券各 1 張。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1340,9 +1364,9 @@
    "code": "生日快樂",
    "source": "https://www.irentcar.com.tw/marketing/irent/couponcode/index.html",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
-   "item": "汽車折抵券2張"
+   "item": "汽車折抵券"
   },
   {
    "id": "89096d43ca",
@@ -1612,6 +1636,31 @@
    "item": "早餐咖啡"
   },
   {
+   "id": "faf317c82b",
+   "store": "louisa",
+   "type": "coupon",
+   "title": "路易莎 LINE Pay 滿 120 元折 10 元",
+   "desc": "週一於 LINE Pay 好康地圖領券，門市消費滿 120 元現折 10 元，數量有限領完為止。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "drink"
+   ],
+   "via": "蘋果仁"
+  },
+  {
    "id": "e0f960dc41",
    "store": "louisa",
    "type": "sale",
@@ -1698,204 +1747,28 @@
    "item": "盒裝濾掛浸泡咖啡"
   },
   {
-   "id": "4dfc0a42db",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP蛋捲冰淇淋買一送一",
-   "desc": "會員於麥當勞APP兌換優惠券，享單點蛋捲冰淇淋買一送一優惠。",
+   "id": "875cfd12f9",
+   "store": "louisa",
+   "type": "sale",
+   "title": "路易莎黑卡會員晨間咖啡第二杯半價",
+   "desc": "黑卡會員於上午 11 點前購買咖啡飲品享第二杯半價，不適用外送及指定線上訂餐。",
    "start": null,
-   "end": "2026-12-20",
+   "end": "2027-02-28",
    "aud": [],
    "cond": [
-    "member",
-    "app"
+    "member"
    ],
    "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
+   "source": "https://applealmond.com/posts/336565",
    "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "蛋捲冰淇淋買一送一",
-   "via": "今周刊"
-  },
-  {
-   "id": "262a165046",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP點心買一送一優惠",
-   "desc": "於麥當勞APP領取指定優惠券，享中薯、薯餅或蛋捲冰淇淋買一送一。",
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362936",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "tip",
    "meal": [
     "breakfast",
-    "snack"
+    "drink"
    ],
-   "item": "中薯薯餅或冰淇淋",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "500597ea56",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP單點薯餅買一送一",
-   "desc": "限早餐時段使用APP會員專屬優惠券，享單點薯餅買一送一優惠。",
-   "start": null,
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast"
-   ],
-   "item": "薯餅買一送一",
-   "via": "今周刊"
-  },
-  {
-   "id": "80b1058257",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP單點中薯買一送一",
-   "desc": "登入麥當勞APP領取會員限定優惠券，享單點中份薯條買一送一。",
-   "start": null,
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "snack",
-    "dinner",
-    "late"
-   ],
-   "item": "中薯買一送一",
-   "via": "今周刊"
-  },
-  {
-   "id": "fe91426e6f",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP單點雙餡派送小薯",
-   "desc": "會員憑APP優惠券單點藍莓卡士達雙餡派，即可免費獲贈小份薯條一份。",
-   "start": null,
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack"
-   ],
-   "item": "雙餡派＋小薯",
-   "via": "今周刊"
-  },
-  {
-   "id": "7724120b34",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP買超值全餐送蘋果派",
-   "desc": "使用麥當勞APP會員優惠券，購買任一超值全餐即贈送蘋果派一份。",
-   "start": null,
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "超值全餐＋蘋果派",
-   "via": "今周刊"
-  },
-  {
-   "id": "d10c0746fd",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP買超值全餐送小杯玉米湯",
-   "desc": "憑麥當勞APP會員優惠券購買任一超值全餐，即贈送小杯玉米濃湯一杯。",
-   "start": null,
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "超值全餐＋小玉米湯",
-   "via": "今周刊"
-  },
-  {
-   "id": "c03af8e1b5",
-   "store": "mcd",
-   "type": "coupon",
-   "title": "麥當勞APP手機點餐滿額送4塊麥克雞塊",
-   "desc": "使用麥當勞APP手機點餐功能，單筆消費金額滿200元即贈4塊麥克雞塊。",
-   "start": null,
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "snack",
-    "dinner",
-    "late"
-   ],
-   "item": "4塊麥克雞塊",
-   "via": "今周刊"
+   "item": "咖啡飲品2杯",
+   "via": "蘋果仁"
   },
   {
    "id": "72399f242c",
@@ -1952,32 +1825,6 @@
    "via": "今周刊"
   },
   {
-   "id": "f7cdf0136e",
-   "store": "mos",
-   "type": "coupon",
-   "title": "摩斯漢堡米派加摩斯咖啡特價79元",
-   "desc": "透過APP或自助點餐機輸入優惠碼122514，指定米派搭中杯咖啡特價79元。",
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "122514",
-   "source": "https://supertaste.tvbs.com.tw/pack/362936",
-   "redeem_url": "",
-   "checked_at": "2026-12-14T18:20:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "snack",
-    "drink"
-   ],
-   "price": 79,
-   "item": "米派加中杯摩斯咖啡",
-   "via": "食尚玩家"
-  },
-  {
    "id": "ada999fcb9",
    "store": "mos",
    "type": "sale",
@@ -2028,8 +1875,8 @@
    "id": "8f70293f05",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 個人版 免費試用 1 個月",
-   "desc": "適合一人使用，可於多台裝置使用 Office 應用與 1TB 雲端空間，享首月免費體驗。",
+   "title": "Microsoft 365 個人版免費試用 1 個月",
+   "desc": "註冊微軟帳戶可免費試用個人版 1 個月，包含 1TB 雲端儲存與 Copilot 功能，到期自動續約。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2039,15 +1886,16 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto",
+   "item": "M365個人版試用1個月"
   },
   {
    "id": "bf41ff3467",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 家用版 免費試用 1 個月",
-   "desc": "支援 1 至 6 人共用，包含 2TB 雲端空間與完整生產力工具，享 1 個月免費試用。",
+   "title": "Microsoft 365 家用版免費試用 1 個月",
+   "desc": "登入微軟帳戶享 1 個月免費試用，最多 6 人共用與 2TB 雲端空間，試用期滿後將自動續訂。",
    "start": null,
    "end": null,
    "aud": [
@@ -2059,44 +1907,30 @@
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto",
+   "item": "M365家用版試用1個月"
   },
   {
    "id": "f025c2e1a4",
    "store": "ms365",
    "type": "trial",
-   "title": "Microsoft 365 進階版 免費試用 1 個月",
-   "desc": "具備更廣泛的進階 Copilot 與代理型 AI 功能，可免費體驗試用 1 個月。",
+   "title": "Microsoft 365 進階版免費試用 1 個月",
+   "desc": "微軟帳戶可免費試用進階版 1 個月，享完整 Copilot AI 功能與 2TB 空間，期滿自動續訂。",
    "start": null,
    "end": null,
-   "aud": [],
+   "aud": [
+    "family"
+   ],
    "cond": [
     "member"
    ],
    "code": "",
    "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
    "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "b3c96ca91e",
-   "store": "ms365",
-   "type": "plan",
-   "title": "大專院校學生專屬 Microsoft 365 優惠",
-   "desc": "符合大專院校學生資格者，可享有專屬 Microsoft 365 訂閱優惠與必備工具。",
-   "start": null,
-   "end": null,
-   "aud": [
-    "student"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.microsoft.com/zh-tw/microsoft-365/buy/compare-all-microsoft-365-products-b",
-   "redeem_url": "",
-   "checked_at": "2026-12-20T09:04:24+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto",
+   "item": "M365進階版試用1個月"
   },
   {
    "id": "eb34f5da6e",
@@ -3337,26 +3171,52 @@
    "via": "食尚玩家"
   },
   {
-   "id": "63343ca984",
-   "store": "sbux",
-   "type": "cashback",
-   "title": "買指定招財禮贈10顆星星",
-   "desc": "購買摩卡杏仁捲或爆花招財禮等指定招財禮品項，即贈送10顆星星。",
-   "start": "2026-12-02",
-   "end": "2026-12-20",
+   "id": "96572d81e3",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11 門市特選咖啡買 2 送 2 與精品 2 杯 99 元",
+   "desc": "門市購買特選美式、特選拿鐵享買 2 送 2，中杯精品美式及拿鐵任選 2 杯 99 元。",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
    "aud": [],
    "cond": [
-    "member"
+    "store"
    ],
    "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "source": "https://applealmond.com/posts/336565",
    "redeem_url": "",
-   "checked_at": "2026-12-11T19:52:23+08:00",
-   "origin": "auto",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
    "meal": [
-    "snack"
+    "drink"
    ],
-   "item": "摩卡杏仁捲或爆花招財禮"
+   "price": 99,
+   "item": "中杯精品咖啡2杯",
+   "via": "蘋果仁"
+  },
+  {
+   "id": "ce82560c58",
+   "store": "s711",
+   "type": "sale",
+   "title": "7-11 APP 冬至卡布奇諾 6 杯 220 元",
+   "desc": "行動隨時取購買大杯卡布奇諾 6 杯 220 元，燕麥拿鐵或可可 6 杯 300 元，限量售完為止。",
+   "start": "2026-12-20",
+   "end": "2026-12-24",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 220,
+   "item": "大杯卡布奇諾6杯",
+   "via": "蘋果仁"
   },
   {
    "id": "2a3646d3a6",
@@ -3377,6 +3237,30 @@
    "origin": "auto"
   },
   {
+   "id": "57504c82fa",
+   "store": "sbux",
+   "type": "sale",
+   "title": "星巴克週一指定信用卡買一送一",
+   "desc": "刷中國信託 uniopen 聯名卡購買兩杯相同大杯飲品享買一送一，限現場領取，每人限購兩組。",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "aud": [],
+   "cond": [
+    "pay",
+    "store"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "星巴克飲品",
+   "via": "蘋果仁"
+  },
+  {
    "id": "7dc73070a8",
    "store": "sbux",
    "type": "cashback",
@@ -3394,6 +3278,33 @@
    "checked_at": "2026-12-11T19:52:23+08:00",
    "origin": "auto",
    "item": "指定禮物組合"
+  },
+  {
+   "id": "285b9566c2",
+   "store": "sbux",
+   "type": "sale",
+   "title": "星巴克指定咖啡糕點組合 8 折",
+   "desc": "刷中國信託 uniopen 聯名卡享美式搭可頌或起司蛋糕優惠價，最低 164 元起。",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "lunch",
+    "snack",
+    "drink"
+   ],
+   "price": 164,
+   "item": "大杯美式＋起司里肌可頌",
+   "via": "蘋果仁"
   },
   {
    "id": "bf95d1d5f9",
@@ -3584,6 +3495,28 @@
    "via": "食尚玩家"
   },
   {
+   "id": "7aa56c1ce1",
+   "store": "sbux",
+   "type": "sale",
+   "title": "星巴克指定星沁爽特大杯 99 元",
+   "desc": "活動期間至門市購買指定星沁爽飲品特大杯享單杯特價 99 元。",
+   "start": null,
+   "end": "2026-12-28",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://applealmond.com/posts/336565",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 99,
+   "item": "特大杯星沁爽",
+   "via": "蘋果仁"
+  },
+  {
    "id": "0e57f0c531",
    "store": "sbux",
    "type": "trial",
@@ -3633,30 +3566,6 @@
    "price": 115,
    "item": "大杯飲品買一送一",
    "via": "蘋果仁"
-  },
-  {
-   "id": "57504c82fa",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星巴克週一指定信用卡買一送一",
-   "desc": "刷中國信託uniopen聯名卡購買兩杯大杯以上相同飲品享買一送一優惠。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay",
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362556",
-   "redeem_url": "",
-   "checked_at": "2026-11-23T10:50:14+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "item": "指定大杯飲品",
-   "via": "食尚玩家"
   },
   {
    "id": "a4882a287e",
@@ -4573,29 +4482,6 @@
    "item": "生化奇兵無限之城傳承版"
   },
   {
-   "id": "f94319c2d1",
-   "store": "sushiro",
-   "type": "sale",
-   "title": "日本在地名物期間限定開吃",
-   "desc": "嚴選青森、宮城等直送日本食材推出期間限定壽司與甜點，售完為止。",
-   "start": "2026-11-25",
-   "end": "2026-12-20",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.sushiro.com.tw/Announcement/List",
-   "redeem_url": "",
-   "checked_at": "2026-12-03T01:41:54+08:00",
-   "origin": "auto",
-   "meal": [
-    "lunch",
-    "snack",
-    "dinner",
-    "late"
-   ],
-   "item": "日本在地名物壽司與甜點"
-  },
-  {
    "id": "8ac90df48d",
    "store": "sushiro",
    "type": "event",
@@ -4717,30 +4603,11 @@
    "origin": "demo"
   },
   {
-   "id": "d5fc612247",
-   "store": "thsr",
-   "type": "sale",
-   "title": "指定銀行信用卡購票優惠",
-   "desc": "刷指定銀行信用卡購買高鐵車票可享有相關優惠",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto",
-   "item": "高鐵車票"
-  },
-  {
    "id": "0391870378",
    "store": "thsr",
    "type": "sale",
    "title": "高鐵早鳥優惠",
-   "desc": "提前預訂指定車次可享有購票折扣優惠",
+   "desc": "提早預訂指定車次即享有早鳥票價折扣。",
    "start": null,
    "end": null,
    "aud": [],
@@ -4748,7 +4615,7 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
    "item": "高鐵車票"
   },
@@ -4757,7 +4624,7 @@
    "store": "thsr",
    "type": "sale",
    "title": "高鐵大學生優惠",
-   "desc": "大學生預訂指定車次可享有專屬票價折扣",
+   "desc": "大學生購買指定車次乘車票可享專屬優惠折扣。",
    "start": null,
    "end": null,
    "aud": [
@@ -4767,16 +4634,33 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
    "item": "高鐵車票"
   },
   {
-   "id": "e05ce7ae49",
+   "id": "499ffb11b0",
+   "store": "thsr",
+   "type": "sale",
+   "title": "高鐵29天前預購優惠",
+   "desc": "行程於29天前預購可享指定車次預購買票優惠。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto",
+   "item": "高鐵車票"
+  },
+  {
+   "id": "f3c39e312b",
    "store": "thsr",
    "type": "event",
-   "title": "高鐵新會員限定禮",
-   "desc": "新註冊成為 TGo 會員享有專屬加入好禮與優惠",
+   "title": "高鐵新會員限定優惠",
+   "desc": "新註冊高鐵會員享有專屬新戶專屬禮遇與優惠。",
    "start": null,
    "end": null,
    "aud": [
@@ -4788,51 +4672,34 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto"
   },
   {
-   "id": "1a61bbe6b6",
+   "id": "7a492c5756",
    "store": "thsr",
-   "type": "plan",
-   "title": "高鐵假期租車0元起",
-   "desc": "購買高鐵假期指定專案可享加購租車優惠",
+   "type": "sale",
+   "title": "刷指定信用卡享高鐵優惠",
+   "desc": "刷合作銀行信用卡購票可享搭乘折扣或點數回饋。",
    "start": null,
    "end": null,
    "aud": [],
    "cond": [
-    "bundle"
+    "pay"
    ],
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
-   "item": "車票與租車"
+   "item": "高鐵車票"
   },
   {
-   "id": "08cfc4a8c9",
-   "store": "thsr",
-   "type": "plan",
-   "title": "高鐵回數票優惠",
-   "desc": "經常搭乘指定區間者購買回數票享票價優惠",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto",
-   "item": "高鐵回數票"
-  },
-  {
-   "id": "e3e1290857",
+   "id": "9bd4084dc9",
    "store": "thsr",
    "type": "cashback",
-   "title": "高鐵會員 TGo 點數轉換",
-   "desc": "TGo 會員點數可與合作夥伴進行點數互換與折抵",
+   "title": "高鐵會員TGo聰明轉點",
+   "desc": "TGo會員可將指定合作通路點數轉換為高鐵點數。",
    "start": null,
    "end": null,
    "aud": [],
@@ -4842,15 +4709,35 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto",
+   "item": "TGo點數"
   },
   {
-   "id": "499ffb11b0",
+   "id": "e5b45562da",
    "store": "thsr",
-   "type": "sale",
-   "title": "高鐵29天前預購優惠",
-   "desc": "提早29天前預訂指定旅遊專案享折扣",
+   "type": "plan",
+   "title": "高鐵假期加購租車0元起",
+   "desc": "購買高鐵假期專案，享專案加購租車最低0元優惠。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "bundle"
+   ],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto",
+   "item": "租車方案"
+  },
+  {
+   "id": "c6b77506b9",
+   "store": "thsr",
+   "type": "plan",
+   "title": "國旅指定車次優惠自由選",
+   "desc": "選擇國旅指定車次可享有自由搭配優惠價格。",
    "start": null,
    "end": null,
    "aud": [],
@@ -4858,16 +4745,32 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
-   "item": "高鐵行程"
+   "item": "國旅車票方案"
   },
   {
-   "id": "eebba8dc0d",
+   "id": "ecbaf58bf4",
    "store": "thsr",
-   "type": "sale",
-   "title": "台灣高鐵大學生指定車次優惠5折起",
-   "desc": "大專院校學生出示有效學生證或在學證明，搭乘高鐵指定車次標準車廂對號座，可享有5折、75折或88折優惠。",
+   "type": "event",
+   "title": "高鐵月月Go有禮",
+   "desc": "高鐵推出的每月搭乘與購票專屬獎勵優惠活動。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-21T09:25:55+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "8b7ba3e4d3",
+   "store": "thsr",
+   "type": "plan",
+   "title": "高鐵大學生指定車次優惠",
+   "desc": "大專院校學生搭乘高鐵指定車次標準車廂對號座，享有 5 折、75 折或 88 折優惠。乘車時需出示有效學生證。",
    "start": null,
    "end": null,
    "aud": [
@@ -4877,10 +4780,10 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-21T09:25:55+08:00",
    "origin": "auto",
    "price": 20,
-   "item": "高鐵指定車次車票"
+   "item": "高鐵指定車次對號座車票"
   },
   {
    "id": "77110d4754",
