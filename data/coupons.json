@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:34:28+08:00",
+ "updated_at": "2026-12-23T10:26:55+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -2467,77 +2467,6 @@
    "item": "掃拖機器人"
   },
   {
-   "id": "7027b4dfe0",
-   "store": "fami",
-   "type": "sale",
-   "title": "全家冬至咖啡茶飲寄杯買 5 送 5 起",
-   "desc": "透過全家 APP 並以全盈+PAY 結帳，享經典美式、拿鐵與指定茶飲買 5 送 5 至買 20 送 20。",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [
-    "app",
-    "pay"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/336565",
-   "redeem_url": "",
-   "checked_at": "2026-12-21T09:25:55+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 200,
-   "item": "指定茶飲10杯",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "babb498eac",
-   "store": "fami",
-   "type": "sale",
-   "title": "全家特濃咖啡與果茶第二杯 10 元",
-   "desc": "至門市或 APP 購買大杯特濃美式、特濃拿鐵或特大杯冰柳丁橙柚綠享同品項第二杯 10 元。",
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://applealmond.com/posts/336565",
-   "redeem_url": "",
-   "checked_at": "2026-12-21T09:25:55+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 65,
-   "item": "大杯特濃美式2杯",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "6fbaf3be83",
-   "store": "fami",
-   "type": "sale",
-   "title": "全家咖啡茶飲最高買20送20",
-   "desc": "透過APP使用全盈+PAY付款享指定經典美式、拿鐵及茶飲買送優惠",
-   "start": "2026-12-21",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [
-    "app",
-    "pay"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/363046",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "item": "咖啡茶飲寄杯",
-   "via": "食尚玩家"
-  },
-  {
    "id": "63c7818c48",
    "store": "fami",
    "type": "sale",
@@ -2586,6 +2515,28 @@
    "price": 29,
    "item": "Fami!ce霜淇淋",
    "via": "食尚玩家"
+  },
+  {
+   "id": "369597d13c",
+   "store": "fami",
+   "type": "cashback",
+   "title": "全盈+PAY買指定福袋滿299元送10000點Fa點",
+   "desc": "至全家實體門市用全盈+PAY購買指定福袋，單筆滿299元加贈1萬點Fa點，每位會員最高回饋5萬點，送完為止。",
+   "start": "2026-12-23",
+   "end": "2027-03-02",
+   "aud": [],
+   "cond": [
+    "member",
+    "pay",
+    "store"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/336835",
+   "redeem_url": "",
+   "checked_at": "2026-12-23T10:26:55+08:00",
+   "origin": "tip",
+   "item": "10000 Fa點",
+   "via": "蘋果仁"
   },
   {
    "id": "707e31cc03",
@@ -4503,88 +4454,6 @@
    "item": "一公尺派對盒"
   },
   {
-   "id": "45a4a62364",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-ELEVEN BEAMS周邊任選2件9折",
-   "desc": "購買BEAMS DESIGN指定學院風周邊商品，享任選2件9折優惠。",
-   "start": "2026-11-25",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362569",
-   "redeem_url": "",
-   "checked_at": "2026-11-24T14:03:31+08:00",
-   "origin": "tip",
-   "item": "BEAMS周邊",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "fd41a61f7b",
-   "store": "s711",
-   "type": "sale",
-   "title": "BEAMS DESIGN聯名商品任選2件9折",
-   "desc": "至指定門市購買BEAMS DESIGN美式學院風全系列品項，享任選2件9折。",
-   "start": "2026-11-25",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362668",
-   "redeem_url": "",
-   "checked_at": "2026-11-28T12:11:36+08:00",
-   "origin": "tip",
-   "item": "BEAMS聯名服飾配件",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "98d2aa4fec",
-   "store": "s711",
-   "type": "sale",
-   "title": "BEAMS DESIGN聯名系列任選兩件九折",
-   "desc": "門市販售BEAMS DESIGN美式學院風系列服飾與配件，全系列任選２件享９折優惠。",
-   "start": null,
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362789",
-   "redeem_url": "",
-   "checked_at": "2026-12-04T19:22:25+08:00",
-   "origin": "tip",
-   "item": "BEAMS聯名服飾配件",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "96572d81e3",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11 門市特選咖啡買 2 送 2 與精品 2 杯 99 元",
-   "desc": "門市購買特選美式、特選拿鐵享買 2 送 2，中杯精品美式及拿鐵任選 2 杯 99 元。",
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/336565",
-   "redeem_url": "",
-   "checked_at": "2026-12-21T09:25:55+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 99,
-   "item": "中杯精品咖啡2杯",
-   "via": "蘋果仁"
-  },
-  {
    "id": "ce82560c58",
    "store": "s711",
    "type": "sale",
@@ -4607,53 +4476,6 @@
    "price": 220,
    "item": "大杯卡布奇諾6杯",
    "via": "蘋果仁"
-  },
-  {
-   "id": "285b9566c2",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星巴克指定咖啡糕點組合 8 折",
-   "desc": "刷中國信託 uniopen 聯名卡享美式搭可頌或起司蛋糕優惠價，最低 164 元起。",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/336565",
-   "redeem_url": "",
-   "checked_at": "2026-12-21T09:25:55+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "drink"
-   ],
-   "price": 164,
-   "item": "大杯美式＋起司里肌可頌",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "a24f79602f",
-   "store": "sbux",
-   "type": "sale",
-   "title": "外送平台歲末平安好友分享",
-   "desc": "外送平台指定品項享好友分享優惠",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto",
-   "meal": [
-    "drink"
-   ],
-   "item": "外送指定飲料"
   },
   {
    "id": "ad2f4529df",
@@ -6619,11 +6441,11 @@
    "origin": "auto"
   },
   {
-   "id": "cd5cae7b64",
+   "id": "a40084d8fb",
    "store": "thsr",
-   "type": "sale",
-   "title": "高鐵大學生指定車次 5 折起",
-   "desc": "大專院校學生購買指定車次標準車廂對號座可享 5 折、75 折或 88 折優惠，乘車須帶實體學生證備查。",
+   "type": "plan",
+   "title": "大學生搭高鐵指定車次享5折起優惠",
+   "desc": "大專院校學生持有效學生證或在學證明，搭乘高鐵指定車次標準車廂對號座，可享 5 折、75 折或 88 折優惠。",
    "start": null,
    "end": null,
    "aud": [
@@ -6633,8 +6455,10 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-23T10:26:55+08:00",
+   "origin": "auto",
+   "price": 20,
+   "item": "高鐵指定車次對號座車票"
   },
   {
    "id": "70653f1e87",
@@ -7051,34 +6875,11 @@
    "origin": "demo"
   },
   {
-   "id": "d437016037",
+   "id": "fdb7f6ee39",
    "store": "uber",
    "type": "event",
-   "title": "Uber App 用戶限定王品瘋美食優惠",
-   "desc": "開啟 Uber App 即享王品瘋美食專屬活動與優惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.uber.com/tw/zh-tw/blog/ride/ride-promotions/",
-   "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "王品餐點"
-  },
-  {
-   "id": "2b45533849",
-   "store": "uber",
-   "type": "sale",
-   "title": "Uber x 路易莎買一送一與乘車優惠",
-   "desc": "推出路易莎指定商品買一送一優惠與 Uber 乘車折扣。",
+   "title": "華航 67 週年限定優惠",
+   "desc": "Uber 推出華航 67 週年慶限定搭乘優惠活動。",
    "start": null,
    "end": null,
    "aud": [],
@@ -7086,30 +6887,7 @@
    "code": "",
    "source": "https://www.uber.com/tw/zh-tw/blog/ride/ride-promotions/",
    "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
-   "origin": "auto",
-   "meal": [
-    "drink",
-    "snack"
-   ],
-   "item": "路易莎飲品"
-  },
-  {
-   "id": "57feace301",
-   "store": "uber",
-   "type": "event",
-   "title": "孕婦乘車補助兌換 Uber 乘車券",
-   "desc": "台北市好孕 2U 及台中市孕婦乘車補助，可在 App 內兌換使用。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.uber.com/tw/zh-tw/blog/ride/ride-promotions/",
-   "redeem_url": "",
-   "checked_at": "2026-12-19T09:31:23+08:00",
+   "checked_at": "2026-12-23T10:26:55+08:00",
    "origin": "auto"
   },
   {
