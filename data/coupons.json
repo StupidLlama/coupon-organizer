@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:26:55+08:00",
+ "updated_at": "2026-12-24T10:30:09+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -2839,6 +2839,29 @@
    "origin": "auto"
   },
   {
+   "id": "addbd23857",
+   "store": "kebuke",
+   "type": "sale",
+   "title": "可不可指定大杯飲品第2杯6折",
+   "desc": "大杯白玉紅豆烏龍歐蕾或燕麥奶，任選第2杯6折，限現場或電話與自取",
+   "start": "2026-12-22",
+   "end": "2027-01-03",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363107",
+   "redeem_url": "",
+   "checked_at": "2026-12-24T10:30:09+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "紅豆烏龍歐蕾2杯",
+   "via": "食尚玩家"
+  },
+  {
    "id": "89096d43ca",
    "store": "kebuke",
    "type": "sale",
@@ -2879,29 +2902,6 @@
     "snack"
    ],
    "item": "指定飲品第二杯6折"
-  },
-  {
-   "id": "97983a4a35",
-   "store": "kfc",
-   "type": "sale",
-   "title": "三商炸雞８塊滋汁腿排塊",
-   "desc": "黃金酥脆原價360元的８塊腿排塊特價供應",
-   "start": null,
-   "end": "2026-12-23",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/363046",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "dinner"
-   ],
-   "price": 179,
-   "item": "８塊滋汁腿排塊",
-   "via": "食尚玩家"
   },
   {
    "id": "965e17a85f",
@@ -6269,29 +6269,11 @@
    "origin": "demo"
   },
   {
-   "id": "9bd4084dc9",
-   "store": "thsr",
-   "type": "cashback",
-   "title": "高鐵會員TGo 聰明轉點",
-   "desc": "會員可透過點數互轉或聰明轉點享回饋",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
    "id": "1a3a8127a1",
    "store": "thsr",
    "type": "sale",
    "title": "早鳥優惠",
-   "desc": "提前預購指定車次享有票價優惠",
+   "desc": "提早預訂指定車次享有早鳥優惠票價",
    "start": null,
    "end": null,
    "aud": [],
@@ -6299,7 +6281,7 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
@@ -6307,7 +6289,7 @@
    "store": "thsr",
    "type": "sale",
    "title": "回數票優惠",
-   "desc": "購買回數票享有專屬乘車優惠",
+   "desc": "購買回數票享有對應的乘車折扣優惠",
    "start": null,
    "end": null,
    "aud": [],
@@ -6315,7 +6297,7 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
@@ -6323,7 +6305,7 @@
    "store": "thsr",
    "type": "sale",
    "title": "大學生優惠",
-   "desc": "大學生搭乘指定車次享有專屬折扣",
+   "desc": "符合資格的大專院校學生搭乘指定車次享有優惠",
    "start": null,
    "end": null,
    "aud": [
@@ -6333,23 +6315,7 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "f0cf9bb6dc",
-   "store": "thsr",
-   "type": "sale",
-   "title": "29天前預購優惠",
-   "desc": "於乘車日前29天預購指定車次享優惠",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
@@ -6357,7 +6323,7 @@
    "store": "thsr",
    "type": "sale",
    "title": "少年專案",
-   "desc": "針對青少年族群推出的乘車優惠專案",
+   "desc": "針對少年族群推出的乘車優惠專案",
    "start": null,
    "end": null,
    "aud": [],
@@ -6365,67 +6331,15 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
-   "id": "1b716f9d21",
+   "id": "cb38240596",
    "store": "thsr",
    "type": "event",
-   "title": "月月Go有禮",
-   "desc": "會員每月搭乘或參與活動可享專屬好禮",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "3cea4aa441",
-   "store": "thsr",
-   "type": "sale",
-   "title": "高假租車0元起",
-   "desc": "搭配高鐵假期訂房或套票享租車優惠",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "997836c699",
-   "store": "thsr",
-   "type": "sale",
-   "title": "刷指定銀行信用卡享優惠",
-   "desc": "使用指定銀行信用卡刷卡購票享折扣或回饋",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.thsrc.com.tw/",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "86da308e68",
-   "store": "thsr",
-   "type": "event",
-   "title": "新會員限定",
-   "desc": "新註冊高鐵會員可享專屬入會或首購好禮",
+   "title": "新會員限定優惠",
+   "desc": "新加入高鐵會員可享專屬限定好康",
    "start": null,
    "end": null,
    "aud": [
@@ -6437,28 +6351,48 @@
    "code": "",
    "source": "https://www.thsrc.com.tw/",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
-   "id": "a40084d8fb",
+   "id": "8035330692",
    "store": "thsr",
-   "type": "plan",
-   "title": "大學生搭高鐵指定車次享5折起優惠",
-   "desc": "大專院校學生持有效學生證或在學證明，搭乘高鐵指定車次標準車廂對號座，可享 5 折、75 折或 88 折優惠。",
+   "type": "sale",
+   "title": "信用卡優惠",
+   "desc": "刷指定銀行信用卡購買高鐵相關產品享更多優惠",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.thsrc.com.tw/",
+   "redeem_url": "",
+   "checked_at": "2026-12-24T10:30:09+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "cd5cae7b64",
+   "store": "thsr",
+   "type": "sale",
+   "title": "高鐵大學生指定車次 5 折起",
+   "desc": "符合資格的大專院校學生購買指定車次標準車廂對號座可享 5 折、75 折或 88 折優惠。",
    "start": null,
    "end": null,
    "aud": [
     "student"
    ],
-   "cond": [],
+   "cond": [
+    "app",
+    "store"
+   ],
    "code": "",
    "source": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
    "redeem_url": "",
-   "checked_at": "2026-12-23T10:26:55+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto",
-   "price": 20,
-   "item": "高鐵指定車次對號座車票"
+   "price": 20
   },
   {
    "id": "70653f1e87",
@@ -6929,11 +6863,11 @@
    "origin": "demo"
   },
   {
-   "id": "56ab299ddc",
+   "id": "1d12453cb9",
    "store": "wemo",
    "type": "coupon",
-   "title": "嘉義市管樂節日租包車優惠",
-   "desc": "2026 嘉義市國際管樂節期間，騎 WeMo 日租包車並輸入優惠碼，最高現折 100 元。",
+   "title": "管樂節日租包車現折100",
+   "desc": "嘉義市國際管樂節期間騎日租包車，輸入優惠碼最高現折100元",
    "start": "2026-12-18",
    "end": "2027-01-01",
    "aud": [],
@@ -6943,15 +6877,15 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
    "id": "c820477930",
    "store": "wemo",
    "type": "cashback",
-   "title": "銀行結帳最高 10% 回饋",
-   "desc": "騎車使用指定銀行結帳，可享最高 10% 騎乘回饋。",
+   "title": "銀行結帳最高10%回饋",
+   "desc": "使用指定銀行騎車結帳可享最高10%回饋",
    "start": null,
    "end": null,
    "aud": [],
@@ -6961,15 +6895,31 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
-   "id": "6987f34df6",
+   "id": "b643d3a7b6",
+   "store": "wemo",
+   "type": "event",
+   "title": "大台北及高雄停車免費",
+   "desc": "上千個車位在大台北及高雄享有獨家免費停車",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-12-24T10:30:09+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "f20ffc4c3c",
    "store": "wemo",
    "type": "trial",
-   "title": "新會員起步價 0 元",
-   "desc": "現在加入成為新會員，即可享趟趟起步價 0 元優惠。",
+   "title": "新加入會員起步價0元",
+   "desc": "現在加入會員即可享趟趟起步價0元優惠",
    "start": null,
    "end": null,
    "aud": [
@@ -6982,28 +6932,27 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
-   "id": "1e1778dd8d",
+   "id": "919ede6db9",
    "store": "wemo",
-   "type": "trial",
-   "title": "雀客聯名住宿新戶免費騎",
-   "desc": "活動期間入住全台雀客，新用戶可享首日免費騎，直接省下 349 元。",
+   "type": "coupon",
+   "title": "雀客新戶入住首日免費騎",
+   "desc": "入住全台雀客飯店，新戶可享首日免費騎乘價值349元好康",
    "start": null,
    "end": null,
    "aud": [
     "newbie"
    ],
    "cond": [
-    "bundle",
-    "app"
+    "bundle"
    ],
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
+   "checked_at": "2026-12-24T10:30:09+08:00",
    "origin": "auto"
   },
   {
