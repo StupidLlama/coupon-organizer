@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:30:09+08:00",
+ "updated_at": "2026-12-25T10:46:17+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -818,100 +818,6 @@
    "source": "https://claude.com/pricing",
    "redeem_url": "",
    "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "cb4eeb7d2e",
-   "store": "cosmed",
-   "type": "event",
-   "title": "LINE好友專屬優惠",
-   "desc": "LINE好友於活動期間享有專屬優惠折扣。",
-   "start": "2026-11-20",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "line"
-   ],
-   "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "3fda7203cb",
-   "store": "cosmed",
-   "type": "sale",
-   "title": "彩妝滿額贈時尚小包",
-   "desc": "活動期間購買彩妝滿1,288元即贈時尚小包盒玩一個。",
-   "start": "2026-12-14",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto",
-   "price": 1288,
-   "item": "時尚小包盒玩"
-  },
-  {
-   "id": "50a3d5653a",
-   "store": "cosmed",
-   "type": "event",
-   "title": "OPENPOINT點數加購",
-   "desc": "會員可使用OPENPOINT點數進行加購活動。",
-   "start": "2026-11-20",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "1183ce6ffd",
-   "store": "cosmed",
-   "type": "event",
-   "title": "LINE綁定會員送50元",
-   "desc": "LINE好友綁定會員帳號即可獲得50元。",
-   "start": "2026-11-20",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "member",
-    "line"
-   ],
-   "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "429e167c77",
-   "store": "cosmed",
-   "type": "event",
-   "title": "金卡專屬實體門市優惠",
-   "desc": "金卡會員於實體門市享專屬優惠活動。",
-   "start": "2026-11-20",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "member",
-    "store"
-   ],
-   "code": "",
-   "source": "https://www.cosmed.com.tw/news.aspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
    "origin": "auto"
   },
   {
@@ -4454,48 +4360,6 @@
    "item": "一公尺派對盒"
   },
   {
-   "id": "ce82560c58",
-   "store": "s711",
-   "type": "sale",
-   "title": "7-11 APP 冬至卡布奇諾 6 杯 220 元",
-   "desc": "行動隨時取購買大杯卡布奇諾 6 杯 220 元，燕麥拿鐵或可可 6 杯 300 元，限量售完為止。",
-   "start": "2026-12-20",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://applealmond.com/posts/336565",
-   "redeem_url": "",
-   "checked_at": "2026-12-21T09:25:55+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 220,
-   "item": "大杯卡布奇諾6杯",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "ad2f4529df",
-   "store": "sbux",
-   "type": "event",
-   "title": "聖誕星願雙倍贈星",
-   "desc": "星禮程會員專屬消費享雙倍贈星不含飲料",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-22T11:34:28+08:00",
-   "origin": "auto"
-  },
-  {
    "id": "bf95d1d5f9",
    "store": "sbux",
    "type": "event",
@@ -6863,11 +6727,11 @@
    "origin": "demo"
   },
   {
-   "id": "1d12453cb9",
+   "id": "96cef03700",
    "store": "wemo",
    "type": "coupon",
-   "title": "管樂節日租包車現折100",
-   "desc": "嘉義市國際管樂節期間騎日租包車，輸入優惠碼最高現折100元",
+   "title": "嘉義管樂節日租包車現折百元",
+   "desc": "活動期間騎乘 WeMo 日租包車暢遊嘉義，輸入指定優惠碼享日租最高現折 100 元。",
    "start": "2026-12-18",
    "end": "2027-01-01",
    "aud": [],
@@ -6877,49 +6741,15 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-24T10:30:09+08:00",
+   "checked_at": "2026-12-25T10:46:17+08:00",
    "origin": "auto"
   },
   {
-   "id": "c820477930",
+   "id": "dd27359c2a",
    "store": "wemo",
-   "type": "cashback",
-   "title": "銀行結帳最高10%回饋",
-   "desc": "使用指定銀行騎車結帳可享最高10%回饋",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-12-24T10:30:09+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "b643d3a7b6",
-   "store": "wemo",
-   "type": "event",
-   "title": "大台北及高雄停車免費",
-   "desc": "上千個車位在大台北及高雄享有獨家免費停車",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.wemoscooter.com/event-news",
-   "redeem_url": "",
-   "checked_at": "2026-12-24T10:30:09+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "f20ffc4c3c",
-   "store": "wemo",
-   "type": "trial",
-   "title": "新加入會員起步價0元",
-   "desc": "現在加入會員即可享趟趟起步價0元優惠",
+   "type": "sale",
+   "title": "新會員加入享趟趟起步價 0 元",
+   "desc": "新用戶註冊加入 WeMo，可享每趟騎乘起步價 0 元的乘車優惠。",
    "start": null,
    "end": null,
    "aud": [
@@ -6932,27 +6762,63 @@
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-24T10:30:09+08:00",
+   "checked_at": "2026-12-25T10:46:17+08:00",
    "origin": "auto"
   },
   {
-   "id": "919ede6db9",
+   "id": "80f3428459",
    "store": "wemo",
-   "type": "coupon",
-   "title": "雀客新戶入住首日免費騎",
-   "desc": "入住全台雀客飯店，新戶可享首日免費騎乘價值349元好康",
+   "type": "cashback",
+   "title": "銀行結帳騎乘最高享 10% 回饋",
+   "desc": "騎乘 WeMo 結帳使用指定銀行支付，享最高 10% 刷卡回饋。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-12-25T10:46:17+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "0db135938d",
+   "store": "wemo",
+   "type": "trial",
+   "title": "雀客住房新戶享首日免費騎",
+   "desc": "活動期間入住雀客飯店，新用戶可享 WeMo 首日免費騎乘優惠，現省 349 元。",
    "start": null,
    "end": null,
    "aud": [
     "newbie"
    ],
    "cond": [
-    "bundle"
+    "store"
    ],
    "code": "",
    "source": "https://www.wemoscooter.com/event-news",
    "redeem_url": "",
-   "checked_at": "2026-12-24T10:30:09+08:00",
+   "checked_at": "2026-12-25T10:46:17+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "2d6f803838",
+   "store": "wemo",
+   "type": "event",
+   "title": "十週年看騎乘回顧送騎乘券",
+   "desc": "將 App 更新至最新版並完整查看個人十年騎乘回顧，即可領取騎乘券並抽手機。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.wemoscooter.com/event-news",
+   "redeem_url": "",
+   "checked_at": "2026-12-25T10:46:17+08:00",
    "origin": "auto"
   },
   {
@@ -7373,54 +7239,6 @@
     "dinner"
    ],
    "item": "感蝦卡"
-  },
-  {
-   "id": "732c21efab",
-   "store": "wowprime",
-   "type": "sale",
-   "title": "青花驕光復南店內用生啤酒第2杯半價",
-   "desc": "店內內用選購生啤酒，即可享第2杯半價優惠。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362982",
-   "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "tip",
-   "meal": [
-    "dinner",
-    "late",
-    "drink"
-   ],
-   "item": "生啤酒",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "7bdabfa907",
-   "store": "wowprime",
-   "type": "event",
-   "title": "夏慕尼點單人套餐升級波士頓龍蝦",
-   "desc": "期間限定點購1,280元起單人套餐，可升級享用整隻波士頓龍蝦。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362982",
-   "redeem_url": "",
-   "checked_at": "2026-12-17T10:34:09+08:00",
-   "origin": "tip",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 1280,
-   "item": "波士頓龍蝦",
-   "via": "食尚玩家"
   },
   {
    "id": "f6ed76001b",
