@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:22:02+08:00",
+ "updated_at": "2026-12-29T12:33:05+08:00",
  "categories": {
   "food": {
    "name": "美食",
@@ -478,6 +478,26 @@
    "origin": "demo"
   },
   {
+   "id": "348be37861",
+   "store": "apple",
+   "type": "trial",
+   "title": "Lumacine 相機 App 7 天免費試用",
+   "desc": "下載 App 可免費試用 7 天完整功能，到期自動結束且不會自動扣款。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://applealmond.com/posts/337891",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "item": "7天完整功能試用",
+   "via": "蘋果仁"
+  },
+  {
    "id": "0fe1447e2d",
    "store": "bk",
    "type": "coupon",
@@ -668,6 +688,53 @@
    "via": "食尚玩家"
   },
   {
+   "id": "6cbac287ba",
+   "store": "bk",
+   "type": "sale",
+   "title": "漢堡王點心買一送一與銅板自由配",
+   "desc": "指定點心飲品買一送一，1+1 自由配 49 元起、指定堡搭薯條 69 元起。",
+   "start": null,
+   "end": "2027-01-01",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "snack",
+    "dinner"
+   ],
+   "price": 49,
+   "item": "點心飲品與漢堡套餐",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "e2bd6e283d",
+   "store": "bk",
+   "type": "sale",
+   "title": "漢堡王白雪乳酪堡系列特惠套餐",
+   "desc": "推出白雪乳酪堡套餐 199 元起，官網獨家雙人餐特價 379 元。",
+   "start": null,
+   "end": "2027-01-18",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 199,
+   "item": "白雪乳酪堡套餐",
+   "via": "食尚玩家"
+  },
+  {
    "id": "c784f3d703",
    "store": "bk",
    "type": "sale",
@@ -788,6 +855,44 @@
    "origin": "auto"
   },
   {
+   "id": "00340617fc",
+   "store": "cosmed",
+   "type": "cashback",
+   "title": "週二金卡會員消費點數30倍",
+   "desc": "金卡會員於指定週二在實體門市消費享點數 30 倍回饋。",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "aud": [],
+   "cond": [
+    "member",
+    "store"
+   ],
+   "code": "",
+   "source": "https://www.cosmed.com.tw/news.aspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "dfe1dcda48",
+   "store": "cosmed",
+   "type": "event",
+   "title": "金卡會員實體門市專屬優惠",
+   "desc": "金卡會員於實體門市享專屬優惠活動。",
+   "start": "2026-12-25",
+   "end": "2027-01-14",
+   "aud": [],
+   "cond": [
+    "member",
+    "store"
+   ],
+   "code": "",
+   "source": "https://www.cosmed.com.tw/news.aspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
+  },
+  {
    "id": "036c8b8ee7",
    "store": "elife",
    "type": "sale",
@@ -804,6 +909,51 @@
    "origin": "auto",
    "price": 2399,
    "item": "空調清洗服務"
+  },
+  {
+   "id": "2e024b3eea",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家跨年限定指定咖啡茶飲單杯 39 元",
+   "desc": "跨年限定指定特濃美式、特濃拿鐵及金桔揪喝檸單杯優惠價 39 元。",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363152",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "price": 39,
+   "item": "特濃咖啡或金桔檸檬",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "caed0d86ea",
+   "store": "fami",
+   "type": "sale",
+   "title": "全家元旦限定指定特濃咖啡買 30 送 30",
+   "desc": "元旦早上 10 點起於 APP 開賣指定特濃咖啡買 30 送 30 寄杯優惠。",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363152",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "特濃咖啡",
+   "via": "食尚玩家"
   },
   {
    "id": "63c7818c48",
@@ -1468,34 +1618,33 @@
    "via": "食尚玩家"
   },
   {
-   "id": "89096d43ca",
+   "id": "a8467b5830",
    "store": "kebuke",
    "type": "sale",
-   "title": "Uber Eats 指定飲品買一送一",
-   "desc": "透過 Uber Eats 訂購可不可指定飲品可享買一送一優惠",
+   "title": "可不可熟成紅茶白玉紅豆烏龍歐蕾第二杯 6 折",
+   "desc": "購買白玉紅豆烏龍歐蕾享同品項第 2 杯 6 折優惠。",
    "start": null,
-   "end": null,
+   "end": "2027-01-03",
    "aud": [],
    "cond": [],
    "code": "",
-   "source": "https://kebuke.com/news/",
+   "source": "https://supertaste.tvbs.com.tw/pack/363152",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
    "meal": [
     "drink",
-    "snack",
-    "lunch",
-    "dinner"
+    "snack"
    ],
-   "item": "指定飲品買一送一"
+   "item": "白玉紅豆烏龍歐蕾",
+   "via": "食尚玩家"
   },
   {
-   "id": "87186cf05f",
+   "id": "cfa6087035",
    "store": "kebuke",
    "type": "sale",
-   "title": "期間限定第二杯六折",
-   "desc": "購買可不可期間限定飲品享第二杯 6 折優惠",
+   "title": "可不可期間限定第二杯6折",
+   "desc": "活動期間點購指定飲品，享第二杯6折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -1503,15 +1652,32 @@
    "code": "",
    "source": "https://kebuke.com/news/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
-    "drink",
-    "snack",
-    "lunch",
-    "dinner"
+    "drink"
    ],
-   "item": "期間限定飲品"
+   "item": "指定飲品"
+  },
+  {
+   "id": "a5d6efa80b",
+   "store": "kebuke",
+   "type": "sale",
+   "title": "Uber Eats 指定飲品限時買一送一",
+   "desc": "在 Uber Eats 平台購買指定飲品，可享有限時買一送一折扣。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://kebuke.com/news/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定飲品"
   },
   {
    "id": "965e17a85f",
@@ -1584,6 +1750,52 @@
    "via": "食尚玩家"
   },
   {
+   "id": "631ca8f0d1",
+   "store": "kfc",
+   "type": "sale",
+   "title": "肯德基買炸雞送原味蛋撻桶",
+   "desc": "指定分享桶特價 399 元，含 6 塊炸雞及 6 顆原味蛋撻。",
+   "start": null,
+   "end": "2027-01-04",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 399,
+   "item": "炸雞與蛋撻分享桶",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "7a691336b0",
+   "store": "kfc",
+   "type": "coupon",
+   "title": "肯德基外送滿額輸入優惠碼送蛋撻",
+   "desc": "外送消費滿 800 元輸入指定優惠碼可獲贈原味蛋撻禮盒。",
+   "start": null,
+   "end": "2027-01-04",
+   "aud": [],
+   "cond": [],
+   "code": "800FREE",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "item": "原味蛋撻禮盒",
+   "via": "食尚玩家"
+  },
+  {
    "id": "c882cf561e",
    "store": "kkbox",
    "type": "plan",
@@ -1621,12 +1833,12 @@
    "origin": "auto"
   },
   {
-   "id": "cbeef184eb",
+   "id": "731ba4d3d3",
    "store": "laya",
    "type": "coupon",
-   "title": "新會員專屬優惠",
-   "desc": "新註冊會員可獲得專屬優惠代碼",
-   "start": null,
+   "title": "新會員限定專屬優惠代碼",
+   "desc": "加入拉亞漢堡新會員可獲得專屬優惠代碼享有消費折扣。",
+   "start": "2025-10-30",
    "end": null,
    "aud": [
     "newbie"
@@ -1637,56 +1849,15 @@
    "code": "",
    "source": "https://www.laya.com.tw/news/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "f0ea734713",
-   "store": "laya",
-   "type": "sale",
-   "title": "Laya Pass 隨行券早鳥預購",
-   "desc": "購買 Laya Pass 享買10送10優惠，跨店領取",
-   "start": "2026-01-20",
-   "end": null,
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.laya.com.tw/news/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "drink",
-    "breakfast"
-   ],
-   "item": "奶茶"
-  },
-  {
-   "id": "fcc2f3c1ee",
+   "id": "733ae04e04",
    "store": "linepay",
    "type": "cashback",
-   "title": "韓國旅遊最高25%回饋",
-   "desc": "韓國旅遊用LINE Pay年底前享最高25%回饋再抽666點",
-   "start": "2026-10-12",
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "",
-   "source": "https://pay.line.me/portal/tw/customer/press",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "6e99e26515",
-   "store": "linepay",
-   "type": "event",
-   "title": "愛心捐款滿額抽點數",
-   "desc": "LINE Pay愛心捐款滿額抽最高100點",
+   "title": "愛心捐款滿額抽最高100點",
+   "desc": "以LINE Pay參與愛心捐款並達滿額條件，有機會獲得最高100點LINE POINTS點數。",
    "start": "2026-12-07",
    "end": null,
    "aud": [],
@@ -1696,15 +1867,15 @@
    "code": "",
    "source": "https://pay.line.me/portal/tw/customer/press",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "56147f57a1",
+   "id": "2417c79536",
    "store": "linepay",
    "type": "cashback",
-   "title": "韓國星空圖書館消費回饋",
-   "desc": "韓國星空圖書館Starfield商場啟用LINE Pay支付最高享LINE POINTS 30%回饋",
+   "title": "韓國Starfield商場最高30%回饋",
+   "desc": "在韓國星空圖書館Starfield商場使用LINE Pay結帳，享有最高30%點數回饋。",
    "start": "2026-11-25",
    "end": null,
    "aud": [],
@@ -1714,15 +1885,15 @@
    "code": "",
    "source": "https://pay.line.me/portal/tw/customer/press",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "d9f3f80d3b",
+   "id": "e27d6c9fe3",
    "store": "linepay",
    "type": "cashback",
-   "title": "TPASS 2.0+ 雙北公車優惠",
-   "desc": "LINE Pay Money開放登錄TPASS 2.0+ 雙北公車最高享63%回饋再抽最高16,888點",
+   "title": "TPASS 2.0+搭公車最高享63%回饋",
+   "desc": "LINE Pay Money開放登錄TPASS 2.0+，搭乘雙北公車享最高63%回饋與抽16888點。",
    "start": "2026-11-16",
    "end": null,
    "aud": [],
@@ -1732,15 +1903,15 @@
    "code": "",
    "source": "https://pay.line.me/portal/tw/customer/press",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "48ae88982c",
+   "id": "a31f33ce75",
    "store": "linepay",
-   "type": "event",
-   "title": "第四季天天LINE Pay優惠",
-   "desc": "指定商圈夜市消費抽最高555點，找體驗最高18%點數回饋",
+   "type": "cashback",
+   "title": "第四季商圈夜市抽555點",
+   "desc": "於指定商圈夜市用LINE Pay消費可抽最高555點，找體驗產品最高獲18%點數回饋。",
    "start": "2026-10-19",
    "end": null,
    "aud": [],
@@ -1750,7 +1921,25 @@
    "code": "",
    "source": "https://pay.line.me/portal/tw/customer/press",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "ebf0d239b0",
+   "store": "linepay",
+   "type": "cashback",
+   "title": "韓國旅遊用LINE Pay享最高25%回饋",
+   "desc": "韓國旅遊使用LINE Pay付款，享最高25%點數回饋並可參加抽666點活動。",
+   "start": "2026-10-12",
+   "end": null,
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://pay.line.me/portal/tw/customer/press",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
@@ -1806,28 +1995,27 @@
    "via": "蘋果仁"
   },
   {
-   "id": "fe0e854f9f",
+   "id": "0fab3feb60",
    "store": "louisa",
    "type": "coupon",
-   "title": "LINE PAY 早餐咖啡現折 10 元",
-   "desc": "使用 LINE Pay 好康地圖領券，單筆消費滿 120 元可折抵 10 元。",
+   "title": "LINE Pay早餐領券滿額現折10元",
+   "desc": "每週至LINE Pay領取優惠券，單筆消費滿120元即可折抵10元。",
    "start": "2026-10-01",
    "end": "2026-12-31",
    "aud": [],
    "cond": [
-    "pay",
-    "line"
+    "line",
+    "pay"
    ],
    "code": "",
    "source": "https://www.louisacoffee.co/news",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "breakfast",
     "drink"
-   ],
-   "item": "早餐與咖啡"
+   ]
   },
   {
    "id": "875cfd12f9",
@@ -1854,11 +2042,58 @@
    "via": "蘋果仁"
   },
   {
-   "id": "5e9dbaa16d",
+   "id": "336962d44b",
    "store": "louisa",
    "type": "sale",
-   "title": "花漾天使藝妓手沖特價",
-   "desc": "衣索比亞花漾天使藝妓手沖咖啡享優惠價 110 元，定價 160 元。",
+   "title": "路易莎黑卡會員每日早鳥指定咖啡第二杯半價",
+   "desc": "黑卡會員每日 11 點前購買指定咖啡品項享第 2 杯半價。",
+   "start": null,
+   "end": "2027-02-28",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363152",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast",
+    "drink"
+   ],
+   "item": "指定咖啡",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "5c30915ae4",
+   "store": "louisa",
+   "type": "sale",
+   "title": "路易莎黑卡會員指定盒裝咖啡買二盒打五折",
+   "desc": "黑卡會員購買指定 8 款盒裝濾掛或浸泡咖啡 2 盒以上享 5 折。",
+   "start": null,
+   "end": "2027-02-28",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363152",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "盒裝濾掛咖啡",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "8e218827ee",
+   "store": "louisa",
+   "type": "sale",
+   "title": "超越精品花漾天使藝妓單杯特價",
+   "desc": "購買手沖精品衣索比亞花漾天使藝妓，每杯優惠價110元。",
    "start": "2026-12-01",
    "end": "2027-02-28",
    "aud": [],
@@ -1866,25 +2101,23 @@
    "code": "",
    "source": "https://www.louisacoffee.co/news",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
-    "drink",
     "breakfast",
     "lunch",
     "snack",
-    "dinner",
-    "late"
+    "drink"
    ],
    "price": 110,
-   "item": "手沖藝妓咖啡"
+   "item": "花漾天使藝妓咖啡"
   },
   {
-   "id": "73059d3d1b",
+   "id": "e412c6ad57",
    "store": "louisa",
-   "type": "event",
-   "title": "黑卡全飲品點數 9 折",
-   "desc": "出示黑卡並扣除 5 點，可享任一飲品 9 折優惠。",
+   "type": "sale",
+   "title": "黑卡會員早安咖啡第二杯半價",
+   "desc": "出示黑卡於上午11點前購買咖啡飲品，可享第二杯5折優惠。",
    "start": "2026-12-01",
    "end": "2027-02-28",
    "aud": [],
@@ -1894,47 +2127,20 @@
    "code": "",
    "source": "https://www.louisacoffee.co/news",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "drink",
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "late"
-   ],
-   "item": "飲品9折"
-  },
-  {
-   "id": "568fbc47dc",
-   "store": "louisa",
-   "type": "event",
-   "title": "黑卡咖啡飲品第二杯 5 折",
-   "desc": "早上 11 點前憑黑卡購買咖啡飲品，第二杯享 5 折優惠。",
-   "start": "2026-12-01",
-   "end": "2027-02-28",
-   "aud": [],
-   "cond": [
-    "member"
-   ],
-   "code": "",
-   "source": "https://www.louisacoffee.co/news",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "breakfast",
     "drink"
    ],
-   "item": "第二杯咖啡"
+   "item": "咖啡飲品"
   },
   {
-   "id": "761b00acc2",
+   "id": "ff88c9d1f3",
    "store": "louisa",
    "type": "sale",
-   "title": "黑卡陶瓷塗層系列 85 折",
-   "desc": "陶瓷塗層系列商品享 85 折優惠，不適用黑卡集點。",
+   "title": "黑卡獨享花漾天使藝妓半磅優惠",
+   "desc": "黑卡會員出示黑卡購買衣索比亞花漾天使藝妓半磅咖啡豆享優惠價。",
    "start": "2026-12-01",
    "end": "2027-02-28",
    "aud": [],
@@ -1944,16 +2150,17 @@
    "code": "",
    "source": "https://www.louisacoffee.co/news",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
-   "item": "陶瓷塗層系列"
+   "price": 383,
+   "item": "藝妓咖啡豆半磅"
   },
   {
-   "id": "d1f97d2e4a",
+   "id": "59d623bff2",
    "store": "louisa",
    "type": "sale",
-   "title": "黑卡單品咖啡豆任選兩包 7 折",
-   "desc": "單品咖啡豆 1/4 磅任選兩包享 7 折優惠，不適用黑卡集點。",
+   "title": "黑卡專屬盒裝咖啡任選兩盒半價",
+   "desc": "黑卡會員購買指定8款濾掛或浸泡咖啡盒裝系列，2盒以上享5折。",
    "start": "2026-12-01",
    "end": "2027-02-28",
    "aud": [],
@@ -1963,47 +2170,135 @@
    "code": "",
    "source": "https://www.louisacoffee.co/news",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
-   "item": "單品咖啡豆"
+   "item": "盒裝濾掛或浸泡咖啡"
   },
   {
-   "id": "6cb9354740",
-   "store": "louisa",
+   "id": "2a96420f54",
+   "store": "mcd",
    "type": "sale",
-   "title": "黑卡咖啡豆單包 75 折",
-   "desc": "半磅及 1/4 磅咖啡豆單包享 75 折優惠，不適用黑卡集點。",
-   "start": "2026-12-01",
-   "end": "2027-02-28",
+   "title": "麥當勞五七地瓜球特價 50 元",
+   "desc": "限時推出點心五七地瓜球優惠價 50 元。",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
    "aud": [],
    "cond": [
-    "member"
+    "app"
    ],
    "code": "",
-   "source": "https://www.louisacoffee.co/news",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "咖啡豆"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "snack"
+   ],
+   "price": 50,
+   "item": "五七地瓜球",
+   "via": "食尚玩家"
   },
   {
-   "id": "ca08fc4c7b",
-   "store": "louisa",
+   "id": "a73e5e8dff",
+   "store": "mcd",
    "type": "sale",
-   "title": "濾掛與浸泡咖啡任選 2 盒 5 折",
-   "desc": "8 款濾掛或浸泡咖啡盒裝系列，任選 2 盒含以上享 5 折優惠。",
-   "start": "2026-12-01",
-   "end": "2027-02-28",
+   "title": "麥當勞歡樂送滿額送大薯",
+   "desc": "使用歡樂送訂餐單筆消費滿 399 元即可免費獲得大薯 1 份。",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
    "aud": [],
    "cond": [
-    "member"
+    "app"
    ],
    "code": "",
-   "source": "https://www.louisacoffee.co/news",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "濾掛浸泡咖啡"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner",
+    "snack",
+    "late"
+   ],
+   "item": "大薯",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "5f2b6bc98d",
+   "store": "mcd",
+   "type": "sale",
+   "title": "麥當勞買超值全餐送小薯或飲料",
+   "desc": "透過 APP 領券購買超值全餐可免費獲贈小薯或中杯飲品。",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner",
+    "late"
+   ],
+   "item": "小薯或中杯飲品",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "69ba590550",
+   "store": "mcd",
+   "type": "sale",
+   "title": "麥當勞買早餐套餐送薯餅",
+   "desc": "透過 APP 領券購買指定早餐套餐免費贈送薯餅 1 份。",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "breakfast"
+   ],
+   "item": "薯餅",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "768b7beeb9",
+   "store": "mcd",
+   "type": "sale",
+   "title": "麥當勞歡樂送首購中薯買一送一",
+   "desc": "歡樂送新用戶首購享中薯買一送一優惠。",
+   "start": "2026-12-28",
+   "end": "2027-01-19",
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner",
+    "snack",
+    "late"
+   ],
+   "item": "中薯",
+   "via": "食尚玩家"
   },
   {
    "id": "1c1b2713bf",
@@ -2096,6 +2391,31 @@
    "via": "食尚玩家"
   },
   {
+   "id": "6d3d9fda17",
+   "store": "mos",
+   "type": "sale",
+   "title": "摩斯漢堡會員獨享新品組合餐特惠",
+   "desc": "會員購買極上天丼珍珠堡組合餐享 219 元、壽喜燒雙牛珍珠堡組合餐享 199 元。",
+   "start": "2026-12-28",
+   "end": "2027-01-15",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 199,
+   "item": "珍珠堡組合餐",
+   "via": "食尚玩家"
+  },
+  {
    "id": "5564be2132",
    "store": "ms365",
    "type": "trial",
@@ -2185,6 +2505,80 @@
    "redeem_url": "",
    "checked_at": "2026-12-27T09:42:10+08:00",
    "origin": "auto"
+  },
+  {
+   "id": "7115f0ef42",
+   "store": "napoli",
+   "type": "sale",
+   "title": "拿坡里跨年超值分享套餐",
+   "desc": "推出多款包含披薩、炸雞與點心的分享套餐，外帶特價 768 元起。",
+   "start": null,
+   "end": "2027-01-27",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 768,
+   "item": "披薩與炸雞套餐",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "98f42cfd85",
+   "store": "napoli",
+   "type": "coupon",
+   "title": "拿坡里憑中信 ATM 優惠券烤雞翅買一送一",
+   "desc": "憑中國信託 ATM 印製紙本券至門市外帶香草烤雞翅 4 入享買一送一。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner",
+    "snack"
+   ],
+   "price": 90,
+   "item": "香草烤雞翅",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "fcff4a4710",
+   "store": "napoli",
+   "type": "sale",
+   "title": "拿坡里新品披薩外帶買一送一",
+   "desc": "至門市外帶新品披薩享買一送一優惠價 490 元。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 490,
+   "item": "新品披薩",
+   "via": "食尚玩家"
   },
   {
    "id": "d5585a91aa",
@@ -2301,11 +2695,80 @@
    "via": "食尚玩家"
   },
   {
-   "id": "8b43996793",
+   "id": "0532835914",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-聖誕超級大餐",
-   "desc": "含紅酒嫩牛松露大蝦雙拼比薩、聖誕花圈嫩雞芝心比薩、海陸拼盤與飲料",
+   "title": "必勝客聖誕跨年享樂餐",
+   "desc": "外帶買大送大、外送買大送小搭 2 款副食特價 799 元起。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 799,
+   "item": "大披薩與副食",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "302103f1e8",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "必勝客聖誕跨年小套餐",
+   "desc": "內含紅酒嫩牛松露大蝦雙拼大比薩、烤雞與飲料，優惠價 659 元起。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 659,
+   "item": "雙拼大比薩、烤雞與飲料",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "9c22968863",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "必勝客四重濃起司鍋火山餐",
+   "desc": "免費升級火山餅皮大比薩搭配 2 個大比薩與副食飲料，特價 999 元起。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363153",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 999,
+   "item": "火山餅皮比薩與副食",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "a09e281fda",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "APP專屬 嫩牛大蝦雙拼大比薩單點54折加購火山再折59",
+   "desc": "外帶紅酒嫩牛松露大蝦雙拼大比薩單點享54折，加購濃起司火山餅皮再現折59元。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2315,21 +2778,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
-   "price": 1588,
-   "item": "聖誕超級大餐"
+   "price": 599,
+   "item": "嫩牛大蝦雙拼大比薩"
   },
   {
-   "id": "312c52557c",
+   "id": "b20eacc9fc",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-手工義式薄比薩2個$309",
-   "desc": "含豪享嫩牛鮮蝦1個及指定口味1個",
+   "title": "APP專屬 手工義式薄比薩2個309元起",
+   "desc": "內含豪享嫩牛鮮蝦1個與指定口味比薩1個，APP預訂專屬特價。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2339,7 +2802,7 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
@@ -2349,11 +2812,11 @@
    "item": "手工義式薄比薩2個"
   },
   {
-   "id": "8d12adabb2",
+   "id": "276394c49b",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-青花椒BBQ雙拼烤雞",
-   "desc": "青花椒口味與經典BBQ口味烤雞各4翅4腿",
+   "title": "APP專屬 青花椒BBQ雙拼烤雞449元起",
+   "desc": "包含青花椒烤雞4翅4腿與經典BBQ烤雞4翅4腿的雙拼組合。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2363,22 +2826,23 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
+    "snack",
     "dinner",
-    "snack"
+    "late"
    ],
    "price": 449,
-   "item": "青花椒BBQ烤雞"
+   "item": "青花椒BBQ雙拼烤雞8翅8腿"
   },
   {
-   "id": "d988800b19",
+   "id": "41661b7818",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-3個大比薩$888起",
-   "desc": "20種以上口味大比薩任選3個",
+   "title": "APP專屬 3個大比薩888元起送可樂",
+   "desc": "超過20種口味任選3個大比薩，限時加碼再贈送1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2388,43 +2852,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 888,
-   "item": "3個大比薩"
+   "item": "大比薩3個＋可樂"
   },
   {
-   "id": "2bdfb54396",
+   "id": "f3a126f98b",
    "store": "pizzahut",
    "type": "sale",
-   "title": "指定筆管麵套餐加$1送烤雞",
-   "desc": "購買指定口味筆管麵套餐加1元送BBQ或青花椒烤雞1腿1翅",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 190,
-   "item": "筆管麵加烤雞"
-  },
-  {
-   "id": "7b4f845aee",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "APP專屬-嫩牛大蝦火山雙拼比薩折$59",
-   "desc": "紅酒嫩牛松露大蝦雙拼大比薩搭配火山起司餅皮，外帶單點54折起",
+   "title": "APP專屬 個人比薩加1元多一件副食",
+   "desc": "透過APP點購個人比薩，只需加價1元即可額外獲得指定副食一份。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2434,21 +2876,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
+    "snack",
     "dinner"
    ],
-   "price": 599,
-   "item": "雙拼大比薩加火山起司"
+   "item": "個人比薩＋副食"
   },
   {
-   "id": "ffcd538fdb",
+   "id": "48d3ee1d70",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-個人比薩3個$259",
-   "desc": "指定口味個人比薩3個",
+   "title": "APP專屬 義大利麵或飯加1元多一件副食",
+   "desc": "使用APP訂購指定義大利麵或飯，加1元即享額外指定副食一件。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2458,21 +2900,45 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
+    "dinner"
+   ],
+   "item": "義大利麵或飯＋副食"
+  },
+  {
+   "id": "56f1e03b3e",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "APP專屬 個人比薩3個259元起",
+   "desc": "指定口味個人比薩3個特購組合優惠價259元起。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "snack",
     "dinner"
    ],
    "price": 259,
-   "item": "3個個人比薩"
+   "item": "個人比薩3個"
   },
   {
-   "id": "41889b0594",
+   "id": "841a0f9155",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-雙人開飯豪飽餐$449",
-   "desc": "小比薩1個加上紙包筆管麵或飯2份",
+   "title": "APP專屬 雙人開飯豪飽餐449元起送可樂",
+   "desc": "小比薩1個加紙包筆管麵或紙包飯2份，限時加贈1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2482,21 +2948,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 449,
-   "item": "小比薩與紙包筆管麵"
+   "item": "小比薩1個＋紙包飯麵2份＋可樂"
   },
   {
-   "id": "c7ac15f146",
+   "id": "e71c579186",
    "store": "pizzahut",
    "type": "sale",
-   "title": "APP專屬-全家開吃餐$499",
-   "desc": "大比薩1個、任選3樣副食及大瓶飲料",
+   "title": "APP專屬 全家開吃餐499元起送可樂",
+   "desc": "大比薩1個加3樣副食與大瓶飲料，限時額外再送1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2506,21 +2972,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 499,
-   "item": "大比薩全家餐"
+   "item": "大比薩1個＋副食3樣＋飲料"
   },
   {
-   "id": "e6e02a5789",
+   "id": "47b62e8ff2",
    "store": "pizzahut",
    "type": "sale",
-   "title": "紅酒嫩牛松露大蝦雙拼比薩半價",
-   "desc": "紅酒嫩牛松露大蝦雙拼大比薩外帶單點半價",
+   "title": "期間限定 紅酒嫩牛松露大蝦雙拼大比薩外帶半價",
+   "desc": "聖誕跨年特別優惠，紅酒嫩牛松露大蝦雙拼大比薩外帶單點半價。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2528,21 +2994,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 459,
-   "item": "紅酒嫩牛松露大蝦比薩"
+   "item": "紅酒嫩牛松露大蝦雙拼大比薩"
   },
   {
-   "id": "7975f7914f",
+   "id": "dfc06a6956",
    "store": "pizzahut",
    "type": "sale",
-   "title": "聖誕跨年小套餐$659",
-   "desc": "紅酒嫩牛松露大蝦雙拼比薩1個、人氣副食與飲料",
+   "title": "聖誕跨年小套餐659元起",
+   "desc": "紅酒嫩牛松露大蝦雙拼大比薩1個，搭配人氣副食6選1及飲料1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2550,21 +3016,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 659,
-   "item": "聖誕跨年小套餐"
+   "item": "雙拼大比薩＋副食＋飲料"
   },
   {
-   "id": "1c875d7701",
+   "id": "602a7d7e43",
    "store": "pizzahut",
    "type": "sale",
-   "title": "四重濃起司鍋火山大套餐$999",
-   "desc": "含火山雙拼大比薩、任選大比薩、副食與飲料",
+   "title": "四重濃起司鍋火山大套餐999元起",
+   "desc": "含紅酒嫩牛松露大蝦雙拼大比薩升級火山餅皮、全口味大比薩1個、副食與飲料。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2572,21 +3038,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 999,
-   "item": "火山大套餐"
+   "item": "火山大比薩＋大比薩＋副食＋飲料"
   },
   {
-   "id": "e0e7fd0a5a",
+   "id": "e29501fc4a",
    "store": "pizzahut",
    "type": "sale",
-   "title": "聖誕跨年大套餐$1049",
-   "desc": "含雙拼大比薩、第二個大或小比薩、副食與飲料",
+   "title": "聖誕跨年大套餐1049元起",
+   "desc": "紅酒嫩牛松露大蝦雙拼大比薩1個加外帶大/外送小比薩1個、副食及飲料。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2594,21 +3060,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 1049,
-   "item": "聖誕跨年大套餐"
+   "item": "雙拼大比薩＋大/小比薩＋副食＋飲料"
   },
   {
-   "id": "df55a7bac1",
+   "id": "493e464cf8",
    "store": "pizzahut",
    "type": "sale",
-   "title": "聖誕跨年拼盤樂享餐$1288",
-   "desc": "大比薩3個加上指定拼盤1份",
+   "title": "聖誕跨年拼盤樂享餐1288元起送可樂",
+   "desc": "大比薩3個搭配指定拼盤1份，限時再加送1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2616,21 +3082,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 1288,
-   "item": "3個大比薩與拼盤"
+   "item": "大比薩3個＋拼盤1份＋可樂"
   },
   {
-   "id": "9b8f87cb8e",
+   "id": "57ddd7f6a0",
    "store": "pizzahut",
    "type": "sale",
-   "title": "聖誕跨年拼盤豪華餐$1888",
-   "desc": "大比薩4個、指定拼盤2份再送網購好禮",
+   "title": "聖誕跨年拼盤豪華餐1888元起送可樂",
+   "desc": "大比薩4個加指定拼盤2份，送網購禮1份，再加贈1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2638,44 +3104,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 1888,
-   "item": "4個大比薩與雙拼盤"
+   "item": "大比薩4個＋拼盤2份＋可樂"
   },
   {
-   "id": "271ed28a28",
-   "store": "pizzahut",
-   "type": "event",
-   "title": "平日飯麵送湯與QQ球",
-   "desc": "周一到周四單點超值系列飯麵即送玉米濃湯與巧克力QQ球",
-   "start": null,
-   "end": null,
-   "aud": [
-    "worker"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "item": "飯麵送湯與QQ球"
-  },
-  {
-   "id": "851fcde97e",
+   "id": "b9a6c0432e",
    "store": "pizzahut",
    "type": "sale",
-   "title": "必勝雙人套餐$299",
-   "desc": "指定個人比薩或紙包系列2份、副食2份與飲料2杯",
+   "title": "必勝拼盤自由配 任選4樣88折",
+   "desc": "自由搭配人氣副食如烤雞、QQ球、雞軟骨等，任選四項即享88折。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2683,21 +3126,44 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "snack",
+    "lunch",
+    "dinner",
+    "late"
+   ],
+   "item": "副食任選4樣"
+  },
+  {
+   "id": "e2da3f59d7",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "必勝雙人餐299元起",
+   "desc": "指定個人比薩或飯麵2份、副食2份及飲料2杯組合價299元起。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 299,
-   "item": "雙人套餐"
+   "item": "個人比薩或飯麵2份＋副食2＋飲料2"
   },
   {
-   "id": "241a9f1b89",
+   "id": "6fb8c83b8d",
    "store": "pizzahut",
    "type": "sale",
-   "title": "手工義式薄比薩雙人餐$419",
-   "desc": "手工義式薄比薩2個、副食2份與飲料2杯",
+   "title": "手工義式薄比薩雙人餐419元起",
+   "desc": "手工義式薄比薩2個搭指定副食2份與指定飲料2杯特價419元起。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2705,21 +3171,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 419,
-   "item": "薄比薩雙人餐"
+   "item": "薄比薩2個＋副食2＋飲料2"
   },
   {
-   "id": "aa59e4780f",
+   "id": "05ed5206f2",
    "store": "pizzahut",
    "type": "sale",
-   "title": "Hot任選小比薩餐$398",
-   "desc": "小比薩1個搭配熱烤類1份",
+   "title": "副食買A送B自由選",
+   "desc": "購買A區指定熱門副食1份，即可免費獲得B區品項1份。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2727,21 +3193,85 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "snack",
+    "lunch",
+    "dinner"
+   ],
+   "item": "A區副食＋B區品項"
+  },
+  {
+   "id": "f60fc4c7bb",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "外帶限定 單點13吋大比薩半價",
+   "desc": "外帶單點13吋大比薩享半價，含霸王雙雞等10種超值口味任選。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "13吋大比薩1個"
+  },
+  {
+   "id": "f98ecaef1a",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "外帶限定 人氣大比薩單點6折",
+   "desc": "外帶經典及私廚系列13吋大比薩單點享6折優惠。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "13吋大比薩1個"
+  },
+  {
+   "id": "448c7809ce",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "Hot任選小比薩餐398元起送可樂",
+   "desc": "小比薩1個加熱烤類1份，限時加碼贈送1.25L可樂1瓶。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 398,
-   "item": "小比薩熱烤餐"
+   "item": "小比薩1個＋熱烤類1份＋可樂"
   },
   {
-   "id": "219e90795a",
+   "id": "96a8b67e9c",
    "store": "pizzahut",
    "type": "sale",
-   "title": "Hot任選大比薩餐$558",
-   "desc": "大比薩1個搭配熱烤類1份",
+   "title": "Hot任選大比薩餐558元起送可樂",
+   "desc": "大比薩1個搭配熱烤類1份，限時加碼送1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2749,45 +3279,21 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
    "price": 558,
-   "item": "大比薩熱烤餐"
+   "item": "大比薩1個＋熱烤類1份＋可樂"
   },
   {
-   "id": "7a02540abd",
+   "id": "8468486fa5",
    "store": "pizzahut",
    "type": "sale",
-   "title": "Hot拼盤經典餐$999",
-   "desc": "外帶大比薩2個與指定拼盤1份",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "store"
-   ],
-   "code": "",
-   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "lunch",
-    "dinner"
-   ],
-   "price": 999,
-   "item": "2大比薩與拼盤"
-  },
-  {
-   "id": "cf0a69dc99",
-   "store": "pizzahut",
-   "type": "sale",
-   "title": "一公尺派對盒$2199",
-   "desc": "方形帕瑪森鬆厚大比薩3個與指定副食組合",
+   "title": "Hot拼盤經典餐999元起送可樂",
+   "desc": "外帶大比薩2個搭指定拼盤1份，限時加碼送1.25L可樂1瓶。",
    "start": null,
    "end": null,
    "aud": [],
@@ -2795,14 +3301,54 @@
    "code": "",
    "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
-   "price": 2199,
-   "item": "一公尺派對盒"
+   "price": 999,
+   "item": "外帶大比薩2個＋拼盤1份＋可樂"
+  },
+  {
+   "id": "b429dccb1b",
+   "store": "pizzahut",
+   "type": "sale",
+   "title": "一公尺派對盒2349元起",
+   "desc": "內含方形帕瑪森鬆厚餅皮大比薩3個及指定副食組合。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "price": 2349,
+   "item": "大比薩3個＋副食組合"
+  },
+  {
+   "id": "b2f0a8ee21",
+   "store": "pizzahut",
+   "type": "event",
+   "title": "滿20元加購比薩造型購物袋159元",
+   "desc": "消費滿20元以上，即可以159元優惠價加購比薩造型購物袋1件。",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=1&fm=hp",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "price": 159,
+   "item": "比薩造型購物袋"
   },
   {
    "id": "93b5138b00",
@@ -2830,201 +3376,13 @@
    "via": "食尚玩家"
   },
   {
-   "id": "fa3ebdafcd",
+   "id": "25a9d8f8a1",
    "store": "sbux",
-   "type": "sale",
-   "title": "星巴克特大杯星沁爽特價 99 元",
-   "desc": "活動期間至門市購買指定星沁爽特大杯享特價 99 元。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://applealmond.com/posts/335196",
-   "redeem_url": "",
-   "checked_at": "2026-12-12T20:10:03+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 99,
-   "item": "特大杯星沁爽",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "4fb6ba06c3",
-   "store": "sbux",
-   "type": "sale",
-   "title": "買指定大杯星冰樂送棉花糖餅乾",
-   "desc": "購買指定大杯星冰樂，即可免費獲得１片比利時巧克力棉花糖餅乾。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/362923",
-   "redeem_url": "",
-   "checked_at": "2026-12-16T18:06:17+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "drink"
-   ],
-   "item": "大杯星冰樂＋餅乾",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "7aa56c1ce1",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星巴克指定星沁爽特大杯 99 元",
-   "desc": "活動期間至門市購買指定星沁爽飲品特大杯享單杯特價 99 元。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://applealmond.com/posts/336565",
-   "redeem_url": "",
-   "checked_at": "2026-12-21T09:25:55+08:00",
-   "origin": "tip",
-   "meal": [
-    "drink"
-   ],
-   "price": 99,
-   "item": "特大杯星沁爽",
-   "via": "蘋果仁"
-  },
-  {
-   "id": "6a1595eaa4",
-   "store": "sbux",
-   "type": "coupon",
-   "title": "星巴克115點OPENPOINT換大杯咖啡",
-   "desc": "以115點OPENPOINT可兌換1杯指定大杯美式咖啡。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [
-    "member",
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/363036",
-   "redeem_url": "",
-   "checked_at": "2026-12-27T09:42:10+08:00",
-   "origin": "tip",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "drink"
-   ],
-   "item": "指定大杯美式",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "4d5614863d",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星巴克星沁爽特大杯特價99元",
-   "desc": "點購指定草莓巴西莓檸檬或椰奶風味星沁爽，特大杯享優惠價99元。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/363036",
-   "redeem_url": "",
-   "checked_at": "2026-12-27T09:42:10+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "drink"
-   ],
-   "price": 99,
-   "item": "特大杯星沁爽",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "2970f2cf74",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星巴克外送指定大杯飲品雙杯250元起",
-   "desc": "於foodomo外送平台點購指定大杯飲品，享雙杯優惠價250元起。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/363036",
-   "redeem_url": "",
-   "checked_at": "2026-12-27T09:42:10+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "drink"
-   ],
-   "price": 250,
-   "item": "指定大杯飲品２杯",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "4d7f984316",
-   "store": "sbux",
-   "type": "sale",
-   "title": "星巴克買指定星冰樂送巧克力棉花糖餅乾",
-   "desc": "購買指定大杯星冰樂，即可免費獲贈比利時巧克力棉花糖餅乾１片。",
-   "start": null,
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://supertaste.tvbs.com.tw/pack/363036",
-   "redeem_url": "",
-   "checked_at": "2026-12-27T09:42:10+08:00",
-   "origin": "tip",
-   "meal": [
-    "snack",
-    "drink"
-   ],
-   "item": "大杯星冰樂＋餅乾",
-   "via": "食尚玩家"
-  },
-  {
-   "id": "c44e304347",
-   "store": "sbux",
-   "type": "coupon",
-   "title": "OPENPOINT點數兌換美式",
-   "desc": "使用115點可兌換大杯蛋白雲朵美式咖啡乙杯",
-   "start": "2026-12-18",
-   "end": "2026-12-28",
-   "aud": [],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "drink"
-   ],
-   "item": "大杯蛋白雲朵美式"
-  },
-  {
-   "id": "756680a70a",
-   "store": "sbux",
-   "type": "cashback",
-   "title": "星禮程煥新星選歲末臻禮",
-   "desc": "單筆消費滿1,000元贈15星",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
+   "type": "event",
+   "title": "星禮程會員 紫耀系列新品搶先喝",
+   "desc": "星禮程會員獨享特權，可於正式上市前搶先點購紫耀系列等指定新品飲料。",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
    "aud": [],
    "cond": [
     "member"
@@ -3032,10 +3390,50 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
-   "price": 1000,
-   "item": "贈送星星"
+   "meal": [
+    "drink"
+   ],
+   "item": "紫耀系列飲料"
+  },
+  {
+   "id": "ea1585790e",
+   "store": "sbux",
+   "type": "cashback",
+   "title": "星禮程會員 紫耀迎新單筆滿千贈15星",
+   "desc": "星禮程會員單筆消費金額滿1,000元，即可額外獲贈15顆星星。",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "0c1a25dfe7",
+   "store": "sbux",
+   "type": "sale",
+   "title": "foodpanda 外送快閃指定飲品雙杯優惠",
+   "desc": "外送平台foodpanda限定快閃活動，點購指定星巴克飲品享雙杯特別優惠。",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定飲品2杯"
   },
   {
    "id": "f760b5dba9",
@@ -3269,12 +3667,12 @@
    "via": "食尚玩家"
   },
   {
-   "id": "4e2918e1fb",
+   "id": "2af91f806c",
    "store": "sbux",
    "type": "sale",
-   "title": "JCB專屬指定飲品半價",
-   "desc": "JCB專屬權益指定飲品半價優惠",
-   "start": "2026-01-01",
+   "title": "uniopen聯名卡週一買一送一與週二套餐折扣",
+   "desc": "每週一刷uniopen聯名卡享飲料好友分享，每週二指定飲料糕點組合享8折。",
+   "start": "2026-07-01",
    "end": "2026-12-31",
    "aud": [],
    "cond": [
@@ -3283,50 +3681,20 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "drink"
-   ],
-   "item": "指定飲品"
-  },
-  {
-   "id": "351dc279f1",
-   "store": "sbux",
-   "type": "sale",
-   "title": "uniopen聯名卡週一、二優惠",
-   "desc": "每週一飲料好友分享、每週二指定飲料糕點組合8折",
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay",
-    "store"
-   ],
-   "code": "",
-   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "drink"
+    "drink",
+    "snack"
    ],
    "item": "指定飲料糕點"
   },
   {
-   "id": "a6318a03af",
+   "id": "4c9b04f908",
    "store": "sbux",
    "type": "cashback",
-   "title": "uniopen聯名卡高額回饋",
-   "desc": "指定實體門市消費或儲值最高享7% OPENPOINT點數回饋",
+   "title": "uniopen聯名卡門市消費最高7%點數回饋",
+   "desc": "於指定實體門市持uniopen聯名卡消費或儲值，最高可獲7% OPENPOINT點數回饋。",
    "start": "2026-07-01",
    "end": "2026-12-31",
    "aud": [],
@@ -3337,15 +3705,37 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "8a031c3843",
+   "id": "2607388d07",
+   "store": "sbux",
+   "type": "coupon",
+   "title": "金星級會員 30星兌換中杯飲料或個人化服務",
+   "desc": "金星級會員可用30顆星兌換免費中杯飲料乙杯或指定門市個人化客製服務。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "中杯飲料"
+  },
+  {
+   "id": "205c47f73c",
    "store": "sbux",
    "type": "cashback",
-   "title": "循環杯租借多贈3星",
-   "desc": "使用循環杯租借服務可額外獲贈3顆星星",
+   "title": "租借循環杯加碼贈3星",
+   "desc": "星禮程會員活動期間內租借循環杯點購飲料，可額外獲得3顆星星。",
    "start": "2026-12-01",
    "end": "2026-12-31",
    "aud": [],
@@ -3355,15 +3745,36 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ]
+  },
+  {
+   "id": "5215211208",
+   "store": "sbux",
+   "type": "sale",
+   "title": "Mastercard海外卡友專屬消費禮遇",
+   "desc": "持Mastercard海外信用卡於台灣星巴克門市消費，享專屬星享甜蜜禮遇。",
+   "start": "2026-11-04",
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "8693dc70b0",
+   "id": "841db82896",
    "store": "sbux",
    "type": "cashback",
-   "title": "國泰世華CUBE卡回饋",
-   "desc": "切換樂饗購權益方案最高享3.3%回饋",
+   "title": "國泰世華CUBE卡樂饗購方案最高3.3%回饋",
+   "desc": "國泰世華CUBE卡切換「樂饗購」權益，於門市消費或線上儲值最高享3.3%回饋。",
    "start": "2026-07-01",
    "end": "2026-12-31",
    "aud": [],
@@ -3373,15 +3784,15 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "2052195fd2",
+   "id": "76d1402513",
    "store": "sbux",
    "type": "cashback",
-   "title": "uniopen聯名卡 icash Pay回饋",
-   "desc": "指定日最高回饋16%",
+   "title": "uniopen聯名卡綁定icash Pay最高回饋16%",
+   "desc": "使用icash Pay綁定uniopen聯名卡於指定日消費，最高可享16%點數回饋。",
    "start": "2026-07-01",
    "end": "2026-12-31",
    "aud": [],
@@ -3391,16 +3802,16 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "7dbeef6f50",
+   "id": "1fd6684241",
    "store": "sbux",
-   "type": "cashback",
-   "title": "街口支付第四季合作活動",
-   "desc": "街口支付第四季合作優惠活動",
-   "start": "2026-10-01",
+   "type": "sale",
+   "title": "JCB信用卡指定飲品享半價優惠",
+   "desc": "持有指定JCB信用卡刷卡購買星巴克指定飲料，可享半價折扣。",
+   "start": "2026-01-01",
    "end": "2026-12-31",
    "aud": [],
    "cond": [
@@ -3409,8 +3820,94 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "指定飲品"
+  },
+  {
+   "id": "fdf6cfebd1",
+   "store": "sbux",
+   "type": "cashback",
+   "title": "星禮程會員 新品飲料多贈3星",
+   "desc": "星禮程會員購買指定的冬季新品飲料，每杯可額外獲得3顆星星回饋。",
+   "start": "2026-12-30",
+   "end": "2027-01-03",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "新品飲料"
+  },
+  {
+   "id": "9c1d2b4552",
+   "store": "sbux",
+   "type": "cashback",
+   "title": "星禮程會員 購買達摩招財貓禮加贈10星",
+   "desc": "星禮程會員於活動期間購買達摩招財貓星運禮指定商品，加碼多贈10顆星星。",
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "達摩招財貓星運禮"
+  },
+  {
+   "id": "92a7b72685",
+   "store": "sbux",
+   "type": "cashback",
+   "title": "春節禮盒享OPENPOINT點數10倍回饋",
+   "desc": "購買指定春節禮盒並使用OPENPOINT結帳，可享點數10倍回饋。",
+   "start": "2026-12-30",
+   "end": "2027-01-06",
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "春節禮盒"
+  },
+  {
+   "id": "f63bff5ed7",
+   "store": "sbux",
+   "type": "coupon",
+   "title": "金星禮線上兌換 30星換西西里風氣泡美式",
+   "desc": "金星級會員於線上金星禮系統，可用30顆星星兌換大杯冰特選西西里風氣泡美式。",
+   "start": "2026-12-18",
+   "end": "2027-01-10",
+   "aud": [],
+   "cond": [
+    "member"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "西西里風氣泡美式"
   },
   {
    "id": "a19c76e974",
@@ -3433,11 +3930,94 @@
    "via": "食尚玩家"
   },
   {
-   "id": "d6f08089ab",
+   "id": "93b717c03d",
    "store": "sbux",
    "type": "event",
-   "title": "早午餐贈中杯典藏美式",
-   "desc": "購買早午餐即贈中杯典藏美式咖啡",
+   "title": "LINE貼圖可愛登場抽好禮",
+   "desc": "購買或參與LINE貼圖活動，有機會獲得爆米花或星格脆乙包。",
+   "start": "2026-12-15",
+   "end": "2027-01-14",
+   "aud": [],
+   "cond": [
+    "line"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "snack"
+   ],
+   "item": "爆米花或星格脆"
+  },
+  {
+   "id": "4939236342",
+   "store": "sbux",
+   "type": "plan",
+   "title": "冬日下午茶套餐優惠",
+   "desc": "活動期間每日13:00至18:00限定提供冬日下午茶套餐優惠組合。",
+   "start": "2026-12-29",
+   "end": "2027-01-24",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "snack"
+   ],
+   "item": "下午茶套餐"
+  },
+  {
+   "id": "ea537c79b8",
+   "store": "sbux",
+   "type": "plan",
+   "title": "指定門市 品味咖啡/抹茶三式體驗優惠",
+   "desc": "前往指定門市點購「咖啡三式」或「抹茶三式」體驗組合可享專屬星亮優惠。",
+   "start": "2026-12-15",
+   "end": "2027-01-31",
+   "aud": [],
+   "cond": [
+    "store"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink"
+   ],
+   "item": "咖啡三式或抹茶三式"
+  },
+  {
+   "id": "4cb3f38939",
+   "store": "sbux",
+   "type": "sale",
+   "title": "DREAM PLAZA台北 uniopen聯名卡專屬優惠",
+   "desc": "於星巴克典藏DREAM PLAZA台北門市刷uniopen聯名卡享獨家卡友優惠。",
+   "start": "2026-12-01",
+   "end": "2027-02-28",
+   "aud": [],
+   "cond": [
+    "pay",
+    "store"
+   ],
+   "code": "",
+   "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "14a48ce70c",
+   "store": "sbux",
+   "type": "sale",
+   "title": "DREAM PLAZA台北 點早午餐送中杯典藏美式",
+   "desc": "於DREAM PLAZA台北門市點購早午餐系列，免費贈送中杯典藏美式咖啡乙杯。",
    "start": null,
    "end": "2027-02-28",
    "aud": [],
@@ -3447,21 +4027,21 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "breakfast",
     "lunch",
     "drink"
    ],
-   "item": "早午餐搭美式"
+   "item": "早午餐與美式咖啡"
   },
   {
-   "id": "200784d85e",
+   "id": "36f93587bb",
    "store": "sbux",
    "type": "sale",
-   "title": "內用飲料續杯5折",
-   "desc": "內用飲料可享續杯半價優惠",
+   "title": "內用飲料續杯享5折優惠",
+   "desc": "於門市內用購買任一飲料，當日續杯同一飲料可享半價優惠。",
    "start": "2025-02-12",
    "end": null,
    "aud": [],
@@ -3471,24 +4051,19 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "late",
     "drink"
    ],
    "item": "續杯飲料"
   },
   {
-   "id": "24700cb215",
+   "id": "cdeacb025a",
    "store": "sbux",
    "type": "sale",
-   "title": "珍食計畫晚間7點七折",
-   "desc": "每日19:00過後指定糕點享七折優惠",
+   "title": "珍食計畫晚間7點後指定糕點7折",
+   "desc": "響應環保永續，每日晚間7點後購買指定面臨賞味期的糕點享7折優惠。",
    "start": "2023-01-01",
    "end": null,
    "aud": [],
@@ -3498,79 +4073,62 @@
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
+    "snack",
     "dinner",
     "late"
    ],
    "item": "指定糕點"
   },
   {
-   "id": "f7062acb97",
+   "id": "23ace57ee4",
    "store": "sbux",
-   "type": "plan",
-   "title": "LINE會員咖啡月享方案",
-   "desc": "星巴克咖啡訂閱服務LINE訂閱方案登場",
+   "type": "cashback",
+   "title": "星禮程綁定uniopen雙向累積點數",
+   "desc": "星禮程會員綁定uniopen會員後，於門市消費可同步累積星星與OPENPOINT。",
    "start": null,
    "end": null,
    "aud": [],
    "cond": [
-    "line"
+    "member",
+    "store"
    ],
    "code": "",
    "source": "https://www.starbucks.com.tw/stores/allevent.jspx",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "drink"
-   ],
-   "item": "咖啡月享方案"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
   },
   {
-   "id": "04245635f1",
+   "id": "56ecd6390e",
    "store": "showba",
-   "type": "sale",
-   "title": "換季收納神器7折起",
-   "desc": "精選24款收納神器最低享7折優惠。",
-   "start": "2026-10-08",
+   "type": "event",
+   "title": "小北百貨 愛心年菜認購公益活動",
+   "desc": "攜手伊甸基金會認購愛心年菜，送美味至失能家庭做公益。",
+   "start": "2026-12-03",
    "end": null,
    "aud": [],
    "cond": [],
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "4f52aae13d",
-   "store": "showba",
-   "type": "cashback",
-   "title": "凱基銀行刷卡最高20%回饋",
-   "desc": "速還金完成啟額刷凱基卡最高20%回饋，魔BUY卡綁行動支付最高4%回饋。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [
-    "pay"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
    ],
-   "code": "",
-   "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
+   "item": "愛心年菜"
   },
   {
-   "id": "4a3bb6a9a7",
+   "id": "4b9ce0dc24",
    "store": "showba",
    "type": "sale",
-   "title": "年菜預購最高現省500元",
-   "desc": "會員單筆消費滿千即贈100元折價券並享免運送到家。",
-   "start": null,
+   "title": "小北百貨 年菜預購最高折500",
+   "desc": "預購年菜最高省500元，會員單筆滿千送百元折價券兼享免運。",
+   "start": "2026-12-03",
    "end": null,
    "aud": [],
    "cond": [
@@ -3579,15 +4137,20 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "年菜"
   },
   {
-   "id": "bce12a1f76",
+   "id": "e4eefca89c",
    "store": "showba",
    "type": "sale",
-   "title": "年末大掃除清潔用品6折起",
-   "desc": "精選23款清潔用品最低享6折優惠。",
+   "title": "小北百貨 年末清潔用品6折起",
+   "desc": "精選23款大掃除清潔用品，享最低6折起優惠。",
    "start": "2026-12-01",
    "end": null,
    "aud": [],
@@ -3595,15 +4158,32 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "清潔用品"
+  },
+  {
+   "id": "339c53ee06",
+   "store": "showba",
+   "type": "event",
+   "title": "小北百貨 歲末感謝季抽獎",
+   "desc": "消費可享折抵優惠，還能參加抽獎獲得雙重大獎。",
+   "start": "2026-12-01",
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "d1734e33cf",
+   "id": "c4b9c87d42",
    "store": "showba",
    "type": "event",
-   "title": "滿額贈桌日曆活動",
-   "desc": "消費滿500元或1,500元可分別獲贈不同款式之日曆或月曆。",
+   "title": "小北百貨 滿額贈2027桌日曆",
+   "desc": "滿500元送桌曆或週曆，滿1500元贈月曆或日曆等贈品。",
    "start": "2026-11-05",
    "end": null,
    "aud": [],
@@ -3611,8 +4191,65 @@
    "code": "",
    "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "桌日曆"
+  },
+  {
+   "id": "3bd06a7952",
+   "store": "showba",
+   "type": "sale",
+   "title": "小北百貨 收納神器特價7折起",
+   "desc": "精選24款換季收納商品，享最低7折起優惠。",
+   "start": "2026-10-08",
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "收納用品"
+  },
+  {
+   "id": "64e8534a0b",
+   "store": "showba",
+   "type": "cashback",
+   "title": "小北百貨 凱基銀行刷卡回饋",
+   "desc": "刷凱基卡最高享20%回饋，魔BUY卡綁指定支付最高4%回饋。",
+   "start": "2026-09-14",
+   "end": null,
+   "aud": [],
+   "cond": [
+    "pay"
+   ],
+   "code": "",
+   "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
+  },
+  {
+   "id": "a0d9630eb7",
+   "store": "showba",
+   "type": "sale",
+   "title": "小北百貨 精選酒品特價優惠",
+   "desc": "酒類冰箱專區，多款精選酒品供挑選優惠。",
+   "start": "2026-09-11",
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.showba.com.tw/news_list?newsType=2&menuid=2",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "drink",
+    "late"
+   ],
+   "item": "精選酒品"
   },
   {
    "id": "3fac9deafd",
@@ -3669,11 +4306,11 @@
    "origin": "auto"
   },
   {
-   "id": "fa48564b3a",
+   "id": "b7198afda0",
    "store": "steam",
    "type": "sale",
-   "title": "沙堡特價 30% 折扣",
-   "desc": "沙堡遊戲限時優惠，打7折只要 6.99 美元。",
+   "title": "Steam 經典遊戲 1 折起特價",
+   "desc": "多款經典熱門遊戲推出超低折扣，優惠低至 1 折或更低。",
    "start": null,
    "end": null,
    "aud": [],
@@ -3681,16 +4318,15 @@
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Sandcastle"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
   },
   {
-   "id": "5846de5980",
+   "id": "a72245a0cc",
    "store": "steam",
-   "type": "sale",
-   "title": "One More Lawn 特價 40% 折扣",
-   "desc": "One More Lawn 遊戲限時優惠，打6折只要 4.19 美元。",
+   "type": "event",
+   "title": "2026 Steam 大獎投票活動",
+   "desc": "邀請玩家為 2026 年度的各式 Steam 遊戲獎項進行投票。",
    "start": null,
    "end": null,
    "aud": [],
@@ -3698,594 +4334,33 @@
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "One More Lawn"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
   },
   {
-   "id": "15f676ab47",
+   "id": "4780f91f72",
    "store": "steam",
-   "type": "sale",
-   "title": "MONOMOON: 幻月迷蹤特價",
-   "desc": "幻月迷蹤限時 85 折優惠，特價 10.19 美元。",
+   "type": "event",
+   "title": "2026 年 Steam 年度回顧",
+   "desc": "可登入查看個人在 2026 年於 Steam 平台上的遊戲歷程與統計數據。",
    "start": null,
    "end": null,
    "aud": [],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://store.steampowered.com/?l=tchinese",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "MONOMOON"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
   },
   {
-   "id": "eac5a1dcc6",
-   "store": "steam",
-   "type": "sale",
-   "title": "Lightyear Frontier 8折特價",
-   "desc": "Lightyear Frontier 限時特價 23.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Lightyear Frontier"
-  },
-  {
-   "id": "ce56945540",
-   "store": "steam",
-   "type": "sale",
-   "title": "Potato Please 9折特價",
-   "desc": "Potato Please 限時特價 8.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Potato Please"
-  },
-  {
-   "id": "881ac3e5cf",
-   "store": "steam",
-   "type": "sale",
-   "title": "Godzilla 重製版 8 折優惠",
-   "desc": "怪獸對決重製版限時優惠價 23.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Godzilla"
-  },
-  {
-   "id": "90fed0e60e",
-   "store": "steam",
-   "type": "sale",
-   "title": "Queen's Domain 8折特價",
-   "desc": "Queen's Domain 限時特價 15.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Queen's Domain"
-  },
-  {
-   "id": "8b3d40026f",
-   "store": "steam",
-   "type": "sale",
-   "title": "破殼行動 8折特價",
-   "desc": "破殼行動遊戲限時 8 折優惠價 6.39 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "破殼行動"
-  },
-  {
-   "id": "f167ebbe75",
-   "store": "steam",
-   "type": "sale",
-   "title": "Moon Sweepers 8折優惠",
-   "desc": "Moon Sweepers 遊戲限時特價 7.19 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Moon Sweepers"
-  },
-  {
-   "id": "e23f380404",
-   "store": "steam",
-   "type": "sale",
-   "title": "霧鎖王國 8折特價",
-   "desc": "霧鎖王國限時特價 31.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "霧鎖王國"
-  },
-  {
-   "id": "7c3cfbc517",
-   "store": "steam",
-   "type": "sale",
-   "title": "Brick by Brick 特價",
-   "desc": "小鎮打掃模擬遊戲限時特價 4.95 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Brick by Brick"
-  },
-  {
-   "id": "6ff7e443e1",
-   "store": "steam",
-   "type": "sale",
-   "title": "over the hill 8折特價",
-   "desc": "over the hill 越野駕駛遊戲特價 19.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "over the hill"
-  },
-  {
-   "id": "ac1ec1b896",
-   "store": "steam",
-   "type": "sale",
-   "title": "戰鎚 40K: Boltgun 2 特價",
-   "desc": "戰鎚 40K 續作限時 8 折優惠價 19.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Boltgun 2"
-  },
-  {
-   "id": "81fa289dff",
-   "store": "steam",
-   "type": "sale",
-   "title": "Dub Night Live 75折特價",
-   "desc": "派對音樂遊戲 Dub Night Live 特價 2.24 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Dub Night Live"
-  },
-  {
-   "id": "eda7b14b42",
-   "store": "steam",
-   "type": "sale",
-   "title": "Silver Pines 48折大特價",
-   "desc": "恐怖生存遊戲 Silver Pines 限時特價 19.33 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Silver Pines"
-  },
-  {
-   "id": "61f7529612",
-   "store": "steam",
-   "type": "sale",
-   "title": "Gears of War: E-Day 7折特價",
-   "desc": "戰爭機器系列新作限時 7 折特價 48.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Gears of War"
-  },
-  {
-   "id": "422c7cd80e",
-   "store": "steam",
-   "type": "sale",
-   "title": "星際大戰：銀河賽車手 7折特價",
-   "desc": "星際大戰賽車遊戲限時特價 41.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "星際大戰賽車手"
-  },
-  {
-   "id": "32705d8c25",
-   "store": "steam",
-   "type": "sale",
-   "title": "空戰奇兵8 希孚之翼 7折特價",
-   "desc": "空戰奇兵8 限時特價 48.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "空戰奇兵8"
-  },
-  {
-   "id": "c6c9533295",
-   "store": "steam",
-   "type": "sale",
-   "title": "夜城狂想 8折特價",
-   "desc": "生活模擬遊戲夜城狂想限時特價 19.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "夜城狂想"
-  },
-  {
-   "id": "bca7a190fd",
-   "store": "steam",
-   "type": "sale",
-   "title": "控制: 共振 47折特價",
-   "desc": "控制系列最新作限時特價 46.78 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "控制: 共振"
-  },
-  {
-   "id": "414e83b2c3",
-   "store": "steam",
-   "type": "sale",
-   "title": "Call of Duty: Modern Warfare 4 7折特價",
-   "desc": "決勝時刻新作限時特價 48.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Call of Duty"
-  },
-  {
-   "id": "7e4f18dc56",
-   "store": "steam",
-   "type": "sale",
-   "title": "Escape from Tarkov 75折特價",
-   "desc": "逃離塔科夫限時特價 37.49 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Escape from Tarkov"
-  },
-  {
-   "id": "9986098a50",
-   "store": "steam",
-   "type": "sale",
-   "title": "艾爾登法環 65折特價",
-   "desc": "人氣開放世界大作艾爾登法環特價 38.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "艾爾登法環"
-  },
-  {
-   "id": "f81591aa31",
-   "store": "steam",
-   "type": "sale",
-   "title": "Bodycam 75折特價",
-   "desc": "擬真戰術射擊遊戲 Bodycam 特價 24.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Bodycam"
-  },
-  {
-   "id": "7d6dd99c0e",
-   "store": "steam",
-   "type": "sale",
-   "title": "柏德之門3 65折特價",
-   "desc": "年度最佳角色扮演遊戲柏德之門3特價 38.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "柏德之門3"
-  },
-  {
-   "id": "2481cdf210",
-   "store": "steam",
-   "type": "sale",
-   "title": "Cyberpunk 2077 3折大特價",
-   "desc": "電馭叛客2077限時超低特價 17.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Cyberpunk 2077"
-  },
-  {
-   "id": "b86e9caac7",
-   "store": "steam",
-   "type": "sale",
-   "title": "HELLDIVERS 2 75折特價",
-   "desc": "絕地戰兵2多人合作射擊遊戲特價 29.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "HELLDIVERS 2"
-  },
-  {
-   "id": "f55eb55ec8",
-   "store": "steam",
-   "type": "sale",
-   "title": "Ready or Not 4折特價",
-   "desc": "擬真戰術射擊 Ready or Not 特價 19.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Ready or Not"
-  },
-  {
-   "id": "09587f3cbc",
-   "store": "steam",
-   "type": "sale",
-   "title": "Red Dead Redemption 2 25折特價",
-   "desc": "碧血狂殺2開放世界鉅作限時特價 14.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Red Dead Redemption 2"
-  },
-  {
-   "id": "19186dd659",
-   "store": "steam",
-   "type": "sale",
-   "title": "翼星求生 1折超狂特價",
-   "desc": "翼星求生 ICARUS 生存遊戲限時打一折只要 3.74 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "翼星求生"
-  },
-  {
-   "id": "486bc052d3",
-   "store": "steam",
-   "type": "sale",
-   "title": "Slay the Spire 2 8折特價",
-   "desc": "殺戮尖塔續作限時特價 19.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Slay the Spire 2"
-  },
-  {
-   "id": "befbab19f4",
-   "store": "steam",
-   "type": "sale",
-   "title": "赤血沙漠：強化版 8折特價",
-   "desc": "赤血沙漠強化版限時特價 55.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "赤血沙漠"
-  },
-  {
-   "id": "58485fb0dc",
-   "store": "steam",
-   "type": "sale",
-   "title": "Dead by Daylight 4折特價",
-   "desc": "黎明死線非對稱競技遊戲特價 7.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Dead by Daylight"
-  },
-  {
-   "id": "345d522e28",
-   "store": "steam",
-   "type": "sale",
-   "title": "Rust 半價特價",
-   "desc": "生存遊戲 Rust 限時半價 19.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Rust"
-  },
-  {
-   "id": "e9ece07deb",
-   "store": "steam",
-   "type": "sale",
-   "title": "Resident Evil Requiem 57折特價",
-   "desc": "惡靈古堡最新作限時特價 39.89 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Resident Evil Requiem"
-  },
-  {
-   "id": "3e2934d39f",
-   "store": "steam",
-   "type": "sale",
-   "title": "Dune: Awakening 半價特價",
-   "desc": "沙丘覺醒開放世界生存遊戲半價 24.99 美元。",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://store.steampowered.com/?l=tchinese",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "item": "Dune: Awakening"
-  },
-  {
-   "id": "2a2c1b7dfe",
+   "id": "dc9d571d20",
    "store": "sushiro",
    "type": "event",
-   "title": "進擊的巨人聯名加價購與滿額贈",
-   "desc": "活動期間內用消費滿額即可加價購兵團披風收納袋、兵長捲尺或獲贈雙層資料夾。",
+   "title": "壽司郎ｘ進擊的巨人聯名活動",
+   "desc": "限內用，單筆消費滿額可免費獲得雙層資料夾，或加價購買兵團披風收納袋與捲尺。",
    "start": "2026-12-01",
    "end": "2027-01-03",
    "aud": [],
@@ -4295,21 +4370,20 @@
    "code": "",
    "source": "https://www.sushiro.com.tw/Announcement/List",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
     "dinner"
    ],
-   "price": 500,
-   "item": "進擊的巨人周邊"
+   "item": "進擊的巨人聯名周邊"
   },
   {
-   "id": "84d7b76a4d",
+   "id": "8f25038863",
    "store": "sushiro",
    "type": "sale",
-   "title": "多蟹款待全新檔期",
-   "desc": "壽司郎推出多蟹款待活動，包含生松葉蟹、帝王蟹及多款期間限定海味新品。",
+   "title": "壽司郎多蟹款待期間限定活動",
+   "desc": "推出生松葉蟹、北海道帝王蟹等多款螃蟹新品與限定壽司，數量有限售完為止。",
    "start": "2026-12-23",
    "end": "2027-01-17",
    "aud": [],
@@ -4317,21 +4391,20 @@
    "code": "",
    "source": "https://www.sushiro.com.tw/Announcement/List",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
     "lunch",
-    "dinner",
-    "snack"
+    "dinner"
    ],
-   "item": "多蟹款待限定壽司"
+   "item": "螃蟹新品與期間限定壽司"
   },
   {
-   "id": "14af5fa75e",
+   "id": "81299af205",
    "store": "sushiro",
    "type": "sale",
-   "title": "壽司郎x明治聯名聖代",
-   "desc": "推出香菇派香草焦糖聖代與竹筍派抹茶草莓聖代兩款限定聯名甜點。",
+   "title": "壽司郎ｘ明治聯名聖代",
+   "desc": "推出香草焦糖聖代與抹茶草莓聖代兩款明治聯名聖代，每款售價 140 元。",
    "start": "2026-10-19",
    "end": null,
    "aud": [],
@@ -4339,12 +4412,10 @@
    "code": "",
    "source": "https://www.sushiro.com.tw/Announcement/List",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "meal": [
-    "snack",
-    "lunch",
-    "dinner"
+    "snack"
    ],
    "price": 140,
    "item": "明治聯名聖代"
@@ -4705,11 +4776,11 @@
    "origin": "auto"
   },
   {
-   "id": "2251fe6b76",
+   "id": "ead47df65b",
    "store": "trip",
    "type": "sale",
-   "title": "星宇航空釜山來回優惠",
-   "desc": "星宇航空釜山來回機票特價，限指定活動期間預訂。",
+   "title": "星宇航空釜山來回機票促銷",
+   "desc": "預訂星宇航空釜山來回機票，促銷優惠價 NT$4,999 起。",
    "start": "2026-12-25",
    "end": "2026-12-30",
    "aud": [],
@@ -4717,17 +4788,17 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto",
    "price": 4999,
-   "item": "星宇釜山來回機票"
+   "item": "釜山來回機票"
   },
   {
-   "id": "6d09466457",
+   "id": "9a73184d11",
    "store": "trip",
    "type": "coupon",
-   "title": "新用戶首次租車8%優惠",
-   "desc": "新用戶首次租車輸入優惠碼享最高8%折扣。",
+   "title": "新用戶首次租車優惠碼",
+   "desc": "租車新用戶預訂時輸入折扣碼，享最高 8% 租車優惠。",
    "start": null,
    "end": "2026-12-31",
    "aud": [
@@ -4737,71 +4808,15 @@
    "code": "TRIPCAR8",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "d19f1d4736",
-   "store": "trip",
-   "type": "coupon",
-   "title": "新戶首購訂房最高10%優惠",
-   "desc": "僅限首次訂房新戶領取及使用，享全球訂房最高10%優惠。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [
-    "newbie"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "a5df16cbb4",
-   "store": "trip",
-   "type": "coupon",
-   "title": "第二次新房用戶訂房5%優惠",
-   "desc": "僅限第二次新房用戶領取及使用，享全球訂房最高5%優惠。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [
-    "newbie"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "14dce0aa4b",
-   "store": "trip",
-   "type": "coupon",
-   "title": "大陸高鐵新戶3%折扣",
-   "desc": "大陸高鐵新戶透過指定頁面或App領取可享3%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [
-    "newbie"
-   ],
-   "cond": [
-    "app"
-   ],
-   "code": "",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "3296777769",
+   "id": "9494685f87",
    "store": "trip",
    "type": "sale",
-   "title": "玉山Wallet機票飯店折1,000",
-   "desc": "使用玉山Wallet專屬優惠，預訂全球機票飯店最高折1,000元。",
+   "title": "Visa 卡友釜山機票特惠",
+   "desc": "Visa 卡友每週一搶購釜山來回或單程機票，限時優惠 999 元起。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -4811,15 +4826,53 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "price": 999,
+   "item": "釜山機票"
   },
   {
-   "id": "4030380ec2",
+   "id": "dcb4071ff8",
+   "store": "trip",
+   "type": "sale",
+   "title": "大陸火車與飯店優惠大禮包",
+   "desc": "支付 49 元起即可購買中國大陸火車票與飯店折扣優惠大禮包。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "price": 49,
+   "item": "火車飯店優惠禮包"
+  },
+  {
+   "id": "e28244e648",
+   "store": "trip",
+   "type": "sale",
+   "title": "韓國自由行機票特價",
+   "desc": "韓國來回機票特價 4,500 元起，預訂熱門體驗再享額外 3% 折扣。",
+   "start": null,
+   "end": "2026-12-31",
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "price": 4500,
+   "item": "韓國來回機票"
+  },
+  {
+   "id": "13c8945258",
    "store": "trip",
    "type": "coupon",
-   "title": "國泰世華信用卡機票飯店優惠",
-   "desc": "使用國泰世華指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
+   "title": "國泰世華卡訂機票折扣碼",
+   "desc": "刷國泰世華信用卡預訂機票，結帳輸入優惠碼最高可折抵 400 元。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
@@ -4829,231 +4882,33 @@
    "code": "CUB26F",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "edc1491eca",
+   "id": "21868e8b95",
    "store": "trip",
    "type": "coupon",
-   "title": "台新銀行信用卡機票飯店優惠",
-   "desc": "使用台新指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
+   "title": "國泰世華卡訂飯店折扣碼",
+   "desc": "刷國泰世華信用卡預訂飯店，結帳輸入優惠碼最高享 7% 折扣。",
    "start": null,
    "end": "2026-12-31",
    "aud": [],
    "cond": [
     "pay"
    ],
-   "code": "TSB26F",
+   "code": "CUB26H",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "63163d94e2",
+   "id": "dc5464a739",
    "store": "trip",
    "type": "coupon",
-   "title": "台新Richart卡機票最高折1,000",
-   "desc": "使用台新Richart卡專屬優惠碼訂機票最高折1,000元。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "TSRICHART26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "3bb6f1608f",
-   "store": "trip",
-   "type": "coupon",
-   "title": "中國信託信用卡機票飯店優惠",
-   "desc": "使用中信指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "CTBC26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "e63638bea0",
-   "store": "trip",
-   "type": "coupon",
-   "title": "玉山銀行信用卡機票飯店優惠",
-   "desc": "使用玉山指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "ESUN26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "257f1fe1b8",
-   "store": "trip",
-   "type": "coupon",
-   "title": "玉山Unicard機票最高折1,000",
-   "desc": "使用玉山Unicard專屬優惠碼預訂機票最高折1,000元。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "ESUNUNICARD26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "51b58bb86a",
-   "store": "trip",
-   "type": "coupon",
-   "title": "滙豐銀行信用卡機票飯店優惠",
-   "desc": "使用滙豐指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "HSBCTW26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "d3dc3e1dab",
-   "store": "trip",
-   "type": "coupon",
-   "title": "樂天信用卡機票飯店優惠",
-   "desc": "使用樂天指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "RAKUTENTW26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "75034f5741",
-   "store": "trip",
-   "type": "coupon",
-   "title": "彰化銀行信用卡機票飯店優惠",
-   "desc": "使用彰銀指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "CHB26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "46bfe98507",
-   "store": "trip",
-   "type": "coupon",
-   "title": "兆豐銀行信用卡機票飯店優惠",
-   "desc": "使用兆豐指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "MEGA26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "638a0eead3",
-   "store": "trip",
-   "type": "coupon",
-   "title": "台北富邦信用卡機票飯店優惠",
-   "desc": "使用富邦指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "FUBON26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "eedd131bb6",
-   "store": "trip",
-   "type": "coupon",
-   "title": "遠東商銀信用卡機票飯店優惠",
-   "desc": "使用遠銀指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "FEIB26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "edb9c1aa2a",
-   "store": "trip",
-   "type": "coupon",
-   "title": "星展銀行信用卡機票飯店優惠",
-   "desc": "使用星展指定優惠碼，訂機票最高折400元，飯店最高7%折扣。",
-   "start": null,
-   "end": "2026-12-31",
-   "aud": [],
-   "cond": [
-    "pay"
-   ],
-   "code": "DBSTW26F",
-   "source": "https://tw.trip.com/blog/tw-promo-code/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "cb05320a7b",
-   "store": "trip",
-   "type": "coupon",
-   "title": "聯邦Visa機票折2,000元",
-   "desc": "使用聯邦Visa信用卡並輸入優惠碼，預訂全球機票可享滿額現折。",
+   "title": "聯邦 Visa 機票滿額折價券",
+   "desc": "刷聯邦 Visa 信用卡並輸入優惠碼，預訂全球機票最高折 2,000 元。",
    "start": null,
    "end": "2027-01-06",
    "aud": [],
@@ -5063,15 +4918,15 @@
    "code": "VGJZAWXIKV",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "a23d787d15",
+   "id": "44ff3ea8dd",
    "store": "trip",
    "type": "coupon",
-   "title": "聯邦Visa亞洲航線折800元",
-   "desc": "輸入專屬優惠碼並刷聯邦Visa卡，預訂亞洲精選航線機票可折抵。",
+   "title": "聯邦 Visa 亞洲航線機票折扣碼",
+   "desc": "結帳刷聯邦 Visa 卡並輸入折扣碼，預訂亞洲指定航線機票現折 800 元。",
    "start": null,
    "end": "2027-01-06",
    "aud": [],
@@ -5081,15 +4936,15 @@
    "code": "SFNHDFLRSA",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "de9864eede",
+   "id": "fb99845f52",
    "store": "trip",
    "type": "sale",
-   "title": "LINE Bank日日韓泰15%優惠",
-   "desc": "每週三享有日本、泰國、韓國機票與飯店15%折扣。",
+   "title": "LINE Bank 日機票飯店 15% 折扣",
+   "desc": "每週三使用 LINE Bank 卡支付，預訂日韓泰機票或飯店享 15% 折扣。",
    "start": null,
    "end": "2027-06-30",
    "aud": [],
@@ -5099,15 +4954,15 @@
    "code": "",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "296c9c7abc",
+   "id": "f0e7e47f5c",
    "store": "trip",
-   "type": "sale",
-   "title": "台灣景點票券95折",
-   "desc": "購買台灣景點票券與活動體驗享有95折優惠。",
+   "type": "coupon",
+   "title": "台灣景點體驗 95 折優惠碼",
+   "desc": "預訂台灣地區景點門票與活動體驗，輸入優惠碼享 95 折優惠。",
    "start": null,
    "end": null,
    "aud": [],
@@ -5115,7 +4970,28 @@
    "code": "TWHOT5",
    "source": "https://tw.trip.com/blog/tw-promo-code/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
+  },
+  {
+   "id": "7fb646c232",
+   "store": "trip",
+   "type": "cashback",
+   "title": "新用戶 App 註冊禮包",
+   "desc": "下載 App 並註冊成為新會員，即可免費領取價值 264 元禮包與折扣。",
+   "start": null,
+   "end": null,
+   "aud": [
+    "newbie"
+   ],
+   "cond": [
+    "member",
+    "app"
+   ],
+   "code": "",
+   "source": "https://tw.trip.com/blog/tw-promo-code/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
@@ -5213,28 +5089,45 @@
    "item": "王品餐點"
   },
   {
-   "id": "35ea8626bb",
+   "id": "50b5331830",
    "store": "ubereats",
    "type": "sale",
-   "title": "Uber One 訂閱優惠",
-   "desc": "使用 Uber One 訂購即可享 0 元外送費優惠。",
+   "title": "Uber Eats 五桐號指定飲品買一送一",
+   "desc": "於 Uber Eats 外送平台購買五桐號老鹽梅子與鐵觀音奶茶享買一送一。",
+   "start": null,
+   "end": "2026-12-29",
+   "aud": [],
+   "cond": [
+    "app"
+   ],
+   "code": "",
+   "source": "https://supertaste.tvbs.com.tw/pack/363152",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "tip",
+   "meal": [
+    "drink"
+   ],
+   "item": "老鹽梅子或鐵觀音奶茶",
+   "via": "食尚玩家"
+  },
+  {
+   "id": "afd38512ba",
+   "store": "ubereats",
+   "type": "plan",
+   "title": "Uber One 會員享 $0 外送費",
+   "desc": "訂閱 Uber One 會員，消費訂單即可享有免外送費優惠。",
    "start": null,
    "end": null,
    "aud": [],
-   "cond": [],
+   "cond": [
+    "member"
+   ],
    "code": "",
    "source": "https://www.ubereats.com/tw",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto",
-   "meal": [
-    "breakfast",
-    "lunch",
-    "snack",
-    "dinner",
-    "late",
-    "drink"
-   ]
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto"
   },
   {
    "id": "f65e464da4",
@@ -5762,29 +5655,11 @@
    "via": "食尚玩家"
   },
   {
-   "id": "5982b404f3",
-   "store": "xiaomi",
-   "type": "coupon",
-   "title": "新用戶 100 元現金券",
-   "desc": "新用戶專屬，全商品可用且每日限量，領取後 7 天內有效，不含運費",
-   "start": null,
-   "end": null,
-   "aud": [
-    "newbie"
-   ],
-   "cond": [],
-   "code": "",
-   "source": "https://www.mi.com/tw/new-user/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
    "id": "95bc1fe603",
    "store": "xiaomi",
    "type": "coupon",
    "title": "新用戶 95 折折價券",
-   "desc": "新用戶專屬 95 折，最高可省 500 元，部分指定商品除外，7 天內有效",
+   "desc": "新用戶專用，最高省 500 元，部分指定商品不適用，不含免運，7 天內有效",
    "start": null,
    "end": null,
    "aud": [
@@ -5794,23 +5669,7 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
-  },
-  {
-   "id": "7b595ef2f5",
-   "store": "xiaomi",
-   "type": "trial",
-   "title": "Google One 100GB 雲端空間 6 個月",
-   "desc": "使用符合資格的小米裝置即可取得長達 6 個月的 Google One 100GB 雲端空間",
-   "start": null,
-   "end": null,
-   "aud": [],
-   "cond": [],
-   "code": "",
-   "source": "https://www.mi.com/tw/new-user/",
-   "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
@@ -5818,7 +5677,7 @@
    "store": "xiaomi",
    "type": "trial",
    "title": "Spotify Premium 4個月免費",
-   "desc": "使用符合資格的小米裝置可享有長達 4 個月的無廣告音樂聆聽體驗",
+   "desc": "享有長達 4 個月的無廣告音樂聆聽體驗",
    "start": null,
    "end": null,
    "aud": [],
@@ -5826,15 +5685,34 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "Spotify Premium"
+  },
+  {
+   "id": "d21fccce3e",
+   "store": "xiaomi",
+   "type": "coupon",
+   "title": "新用戶專屬百元現金券",
+   "desc": "新用戶專用，全商品可用，不含免運，領取後 7 天內有效",
+   "start": null,
+   "end": null,
+   "aud": [
+    "newbie"
+   ],
+   "cond": [],
+   "code": "",
+   "source": "https://www.mi.com/tw/new-user/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "3d10712031",
+   "id": "11d99df817",
    "store": "xiaomi",
    "type": "coupon",
-   "title": "APP 下載 98 折優惠碼",
-   "desc": "下載小米商城 App 即可領取 98 折專屬優惠",
+   "title": "App 專屬 98 折優惠碼",
+   "desc": "下載小米商城 App 即可獲得 98 折優惠券",
    "start": null,
    "end": null,
    "aud": [],
@@ -5844,15 +5722,15 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
+   "checked_at": "2026-12-29T12:33:05+08:00",
    "origin": "auto"
   },
   {
-   "id": "201a09373a",
+   "id": "c67be4bab8",
    "store": "xiaomi",
    "type": "trial",
-   "title": "小米 & Google AI Pro 3個月",
-   "desc": "購買符合資格的小米裝置即可享有長達 3 個月的 Google AI Pro",
+   "title": "Google AI Pro 3個月試用",
+   "desc": "購買符合資格的小米裝置可享長達 3 個月的 Google AI Pro",
    "start": null,
    "end": null,
    "aud": [],
@@ -5860,15 +5738,16 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "Google AI Pro"
   },
   {
-   "id": "56d369c2af",
+   "id": "946b9c8a54",
    "store": "xiaomi",
    "type": "trial",
-   "title": "YouTube Premium 免費 3 個月",
-   "desc": "購買指定小米裝置即可免費獲得最多 3 個月的 YouTube Premium",
+   "title": "YouTube Premium 3個月免費",
+   "desc": "購買指定小米裝置免費獲得最多 3 個月 YouTube Premium",
    "start": null,
    "end": null,
    "aud": [],
@@ -5876,8 +5755,68 @@
    "code": "",
    "source": "https://www.mi.com/tw/new-user/",
    "redeem_url": "",
-   "checked_at": "2026-12-28T10:22:02+08:00",
-   "origin": "auto"
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "YouTube Premium"
+  },
+  {
+   "id": "48b3d13d0e",
+   "store": "xiaomi",
+   "type": "trial",
+   "title": "Google One 6個月免費雲端空間",
+   "desc": "使用符合資格的小米裝置取得長達 6 個月 Google One 100GB 雲端空間",
+   "start": null,
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://www.mi.com/tw/new-user/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "item": "Google One 100GB"
+  },
+  {
+   "id": "594e8e91a4",
+   "store": "yoshinoya",
+   "type": "sale",
+   "title": "吉野家X去哪吃票券優惠",
+   "desc": "至去哪吃平台購買吉野家美食票券，享現買現省優惠。",
+   "start": "2026-07-23",
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://yoshinoya.com.tw/news/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "美食票券"
+  },
+  {
+   "id": "dbdc60ce24",
+   "store": "yoshinoya",
+   "type": "plan",
+   "title": "吉野家夏季超值套餐",
+   "desc": "推出夏季優惠套餐，提供想吃飽又想省錢的套餐選擇。",
+   "start": "2026-07-18",
+   "end": null,
+   "aud": [],
+   "cond": [],
+   "code": "",
+   "source": "https://yoshinoya.com.tw/news/",
+   "redeem_url": "",
+   "checked_at": "2026-12-29T12:33:05+08:00",
+   "origin": "auto",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "item": "夏季套餐"
   },
   {
    "id": "2d77c8855a",
